@@ -12,9 +12,7 @@
 <meta name="description" content="Associação sem fins lucrativos em São Luís (MA). Educação, cultura, patrimônio, meio ambiente, cidadania e educação comunitária.">
 <link rel="canonical" href="https://institutobm.org.br/">
 
-<!-- Open Graph: é o que aparece ao colar o link no WhatsApp, e-mail ou rede
-     social. A imagem precisa de endereço absoluto; o arquivo og.png está na
-     raiz do site, ao lado deste index.html. -------------------------------->
+<!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://institutobm.org.br/">
 <meta property="og:title" content="Instituto Batista Matos">
@@ -36,174 +34,271 @@
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<!-- Navegação por âncoras. Site de página única: cada link rola até a seção. -->
-<nav class="nav" aria-label="Seções do site"><ul>
-  <li><a href="#instituto">O Instituto</a></li>
-  <li><a href="#eixos">Eixos</a></li>
-  <li><a href="#propostas">Propostas</a></li>
-  <li><a href="#rede">Rede</a></li>
-  <li><a href="#transparencia">Transparência</a></li>
-  <li><a href="#contato">Contato</a></li>
-</ul></nav>
+<!-- Topo fixo com marca e navegação por âncoras -->
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand-link" href="#inicio" aria-label="Instituto Batista Matos — início">
+      <img class="brand-mark brand-mark--light" src="assets/logo-ibm-horizontal.svg" alt="Instituto Batista Matos" width="210" height="46">
+      <img class="brand-mark brand-mark--dark" src="assets/logo-ibm-negativa.svg" alt="Instituto Batista Matos" width="210" height="46">
+    </a>
+    <nav class="nav" aria-label="Seções do site">
+      <ul>
+        <li><a href="#instituto">O Instituto</a></li>
+        <li><a href="#eixos">Eixos</a></li>
+        <li><a href="#propostas">Propostas</a></li>
+        <li><a href="#rede">Rede</a></li>
+        <li><a href="#transparencia">Transparência</a></li>
+        <li><a class="nav__cta" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
 <main id="conteudo" tabindex="-1">
 
-<!-- 1. INÍCIO ============================================================== -->
-<header class="hero" id="inicio"><div class="wrap">
-  <img class="brand-mark brand-mark--light" src="assets/logo-ibm-horizontal.svg" alt="Instituto Batista Matos" width="247" height="54">
-  <img class="brand-mark brand-mark--dark" src="assets/logo-ibm-negativa.svg" alt="Instituto Batista Matos" width="247" height="54">
-  <p class="eyebrow">Organização da sociedade civil · São Luís – MA</p>
-  <h1>Instituto Batista Matos</h1>
-  <p class="lead">Atuamos em desenvolvimento social, educação, cultura, patrimônio, meio ambiente e promoção educativa em saúde, com finalidade pública.</p>
-  <p>
-    <a class="btn" href="#propostas">Conhecer propostas</a>
-    <a class="btn btn--ghost" href="#contato">Falar com o Instituto</a>
-  </p>
-</div></header>
-
-<!-- 2. O INSTITUTO ======================================================== -->
-<section class="section" id="instituto"><div class="wrap">
-  <p class="eyebrow">Quem somos</p>
-  <h2>O Instituto</h2>
-  <p>O Instituto Batista Matos (IBM) é uma associação privada sem fins econômicos. Realiza projetos e apoia organizações e órgãos públicos em áreas afins.</p>
-  <p class="note">Jornalista e vereador de São Luís, Batista Matos (1975–2021) atuou na imprensa e em movimentos comunitários.</p>
-  <div class="card mv">
-    <p><b>Missão.</b> Promover desenvolvimento social, educação, cultura, patrimônio, meio ambiente e promoção educativa em saúde.</p>
-    <p><b>Visão.</b> Ser referência em projetos de interesse público feitos em cooperação.</p>
-    <p><b>Valores.</b> Legalidade, impessoalidade, moralidade, publicidade, economicidade e eficiência.</p>
-  </div>
-  <p class="meta">Fundação: 07/08/2021 · Associação privada sem fins econômicos (OSC, Lei nº 13.019/2014) · Sede: São Luís – MA · Abrangência nacional</p>
-</div></section>
-
-<!-- 3. EIXOS ============================================================== -->
-<!-- Ícones: SVG inline, sem biblioteca externa. Marcados aria-hidden por
-     serem decorativos — o título do cartão já nomeia o eixo. -->
-<section class="section" id="eixos"><div class="wrap">
-  <p class="eyebrow">Onde atuamos</p>
-  <h2>Eixos de atuação</h2>
-  <div class="grid">
-
-    <div class="card">
-      <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.4 2.7-6.1 6-6.1s6 2.7 6 6.1"/>
-        <circle cx="17.5" cy="9.5" r="2.2"/><path d="M17.5 14c2.5 0 3.5 1.9 3.5 4.3"/>
-      </svg>
-      <h3>Educação Comunitária e Prevenção</h3>
-      <p>Ações educativas gratuitas sobre prevenção e cuidado, unindo pessoas, animais e meio ambiente.</p>
+  <!-- 1. ABERTURA (ASSIMETRIA 4 / 8) -->
+  <section class="hero" id="inicio">
+    <div class="wrap asymmetric">
+      <div class="aside hero__meta">
+        <p class="eyebrow">Organização da sociedade civil · São Luís – MA</p>
+        <ul class="fact-list">
+          <li>OSC · Lei nº 13.019/2014</li>
+          <li>Fundação: 07/08/2021</li>
+          <li>Abrangência nacional</li>
+        </ul>
+      </div>
+      <div class="content hero__content">
+        <h1>Instituto Batista Matos</h1>
+        <p class="lead">Atuamos em desenvolvimento social, educação, cultura, patrimônio, meio ambiente e promoção educativa em saúde, com finalidade pública.</p>
+        <div class="actions">
+          <a class="btn" href="#propostas">Conhecer propostas</a>
+          <a class="btn btn--ghost" href="#contato">Falar com o Instituto</a>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="card">
-      <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M12 3 3 8h18L12 3z"/><path d="M3 8h18"/>
-        <path d="M6 11v7M10 11v7M14 11v7M18 11v7"/><path d="M3 21h18"/>
-      </svg>
-      <h3>Cultura e Patrimônio</h3>
-      <p>Promoção da cultura e defesa do patrimônio histórico e artístico.</p>
+  <!-- 2. O INSTITUTO -->
+  <section class="section" id="instituto">
+    <div class="wrap asymmetric">
+      <div class="aside">
+        <p class="eyebrow">Quem somos</p>
+        <h2>O Instituto</h2>
+        <p class="side-note">Jornalista e vereador de São Luís, Batista Matos (1975–2021) atuou na imprensa e em movimentos comunitários.</p>
+      </div>
+      <div class="content">
+        <p class="lead-body">O Instituto Batista Matos (IBM) é uma associação privada sem fins econômicos. Realiza projetos e apoia organizações e órgãos públicos em áreas afins.</p>
+        <div class="mv-grid">
+          <div class="card card--compact">
+            <h3>Missão</h3>
+            <p>Promover desenvolvimento social, educação, cultura, patrimônio, meio ambiente e promoção educativa em saúde.</p>
+          </div>
+          <div class="card card--compact">
+            <h3>Visão</h3>
+            <p>Ser referência em projetos de interesse público feitos em cooperação.</p>
+          </div>
+          <div class="card card--compact">
+            <h3>Valores</h3>
+            <p>Legalidade, impessoalidade, moralidade, publicidade, economicidade e eficiência.</p>
+          </div>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="card">
-      <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M4.5 20C4 11 9.5 4.5 20 4.5 20 15 13.5 20.5 4.5 20z"/>
-        <path d="M4.5 20C7 14.5 11 11 15.5 9.3"/>
-      </svg>
-      <h3>Meio Ambiente e Desenvolvimento Sustentável</h3>
-      <p>Preservação ambiental e promoção do desenvolvimento sustentável.</p>
+  <!-- 3. EIXOS DE ATUAÇÃO -->
+  <section class="section" id="eixos">
+    <div class="wrap asymmetric">
+      <div class="aside">
+        <p class="eyebrow">Onde atuamos</p>
+        <h2>Eixos de atuação</h2>
+        <p class="side-note">O IBM atua por educação e mobilização. Não presta atendimento clínico nem faz pesquisa laboratorial.</p>
+      </div>
+      <div class="content">
+        <div class="axes-grid">
+          <article class="axis">
+            <svg class="axis__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.4 2.7-6.1 6-6.1s6 2.7 6 6.1"/>
+              <circle cx="17.5" cy="9.5" r="2.2"/><path d="M17.5 14c2.5 0 3.5 1.9 3.5 4.3"/>
+            </svg>
+            <h3>Educação Comunitária e Prevenção</h3>
+            <p>Ações educativas gratuitas sobre prevenção e cuidado, unindo pessoas, animais e meio ambiente.</p>
+          </article>
+
+          <article class="axis">
+            <svg class="axis__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3 3 8h18L12 3z"/><path d="M3 8h18"/>
+              <path d="M6 11v7M10 11v7M14 11v7M18 11v7"/><path d="M3 21h18"/>
+            </svg>
+            <h3>Cultura e Patrimônio</h3>
+            <p>Promoção da cultura e defesa do patrimônio histórico e artístico.</p>
+          </article>
+
+          <article class="axis">
+            <svg class="axis__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4.5 20C4 11 9.5 4.5 20 4.5 20 15 13.5 20.5 4.5 20z"/>
+              <path d="M4.5 20C7 14.5 11 11 15.5 9.3"/>
+            </svg>
+            <h3>Meio Ambiente e Desenvolvimento Sustentável</h3>
+            <p>Preservação ambiental e promoção do desenvolvimento sustentável.</p>
+          </article>
+
+          <article class="axis">
+            <svg class="axis__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 20.5 4.9 13.2a4.4 4.4 0 0 1 6.2-6.2l.9.9.9-.9a4.4 4.4 0 0 1 6.2 6.2L12 20.5z"/>
+            </svg>
+            <h3>Assistência Social e Cidadania</h3>
+            <p>Assistência social, combate à pobreza e educação para a cidadania.</p>
+          </article>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="card">
-      <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M12 20.5 4.9 13.2a4.4 4.4 0 0 1 6.2-6.2l.9.9.9-.9a4.4 4.4 0 0 1 6.2 6.2L12 20.5z"/>
-      </svg>
-      <h3>Assistência Social e Cidadania</h3>
-      <p>Assistência social, combate à pobreza e educação para a cidadania.</p>
+  <!-- 4. PROPOSTAS E PARCERIAS -->
+  <section class="section" id="propostas">
+    <div class="wrap asymmetric">
+      <div class="aside">
+        <p class="eyebrow">Projetos e cooperação</p>
+        <h2>Propostas e parcerias</h2>
+        <p class="side-intro">Propostas abertas a parcerias. O portfólio recebe novas frentes em todos os eixos do Instituto.</p>
+        <p class="side-note">MROSC: Marco Regulatório das Organizações da Sociedade Civil (OSC), Lei nº 13.019/2014.</p>
+      </div>
+      <div class="content stack">
+        <article class="card proposal-card">
+          <div class="proposal-card__head">
+            <p class="eyebrow eyebrow--brand">Proposta em destaque</p>
+            <h3 class="proposal-title">Enfrentamento da Hanseníase no Maranhão</h3>
+          </div>
+
+          <p><b>Problema.</b> Medo, estigma e desinformação atrasam o diagnóstico. O atraso pode deixar sequelas evitáveis.</p>
+
+          <div class="solution-split">
+            <div class="solution-split__item">
+              <h4>Livro <i>O Mapa da Pele: identificando e vencendo a hanseníase</i></h4>
+              <p>De Leonardo Bastos e Pedro Neto. Livro educativo com conteúdos digitais acessados por QR Code: vídeos, entrevistas e material de apoio.</p>
+            </div>
+            <div class="solution-split__item">
+              <h4>DES-MANCHAR · aplicativo em desenvolvimento</h4>
+              <p>A proposta é orientar a observação do próprio corpo e a procura da unidade de saúde. O projeto prevê três percursos: para quem apresenta sinais, teve contato ou tem ou teve a doença.</p>
+            </div>
+          </div>
+
+          <div class="proposal-meta-grid">
+            <p><b>Público-alvo.</b> Governo do Estado do Maranhão, prefeituras e secretarias de Saúde e de Educação.</p>
+            <p><b>Status atual.</b> Proposta aberta a parcerias. Conheça o livro no link abaixo. O aplicativo está em desenvolvimento e ainda não está disponível neste site.</p>
+          </div>
+
+          <div class="proposal-card__foot">
+            <p class="proposal-disclaimer">Material educativo. Não faz diagnóstico nem substitui a avaliação do serviço de saúde.</p>
+            <div class="actions actions--tight">
+              <a class="btn" href="https://livro.omapadapele.com.br">Conhecer o livro</a>
+              <a class="btn btn--ghost" href="#contato">Iniciar diálogo</a>
+            </div>
+          </div>
+        </article>
+
+        <div class="partnership-block">
+          <h3 class="partnership-title">Como firmar parceria</h3>
+          <div class="mrosc-grid">
+            <div class="card card--soft">
+              <h4>Termo de Fomento</h4>
+              <p>A OSC propõe. Há repasse de recursos.</p>
+            </div>
+            <div class="card card--soft">
+              <h4>Termo de Colaboração</h4>
+              <p>O governo propõe. Há repasse de recursos.</p>
+            </div>
+            <div class="card card--soft">
+              <h4>Acordo de Cooperação</h4>
+              <p>Parceria sem repasse de recursos.</p>
+            </div>
+          </div>
+          <div class="partnership-foot">
+            <p class="side-note">A formalização de cada parceria depende da análise do objeto, dos requisitos legais e da documentação das instituições envolvidas.</p>
+            <a class="btn" href="#contato">Iniciar diálogo institucional</a>
+          </div>
+        </div>
+      </div>
     </div>
+  </section>
 
-  </div>
-  <!-- Escopo apresentado nesta página; deve refletir a atuação real da entidade. -->
-  <p class="note">O IBM atua por educação e mobilização. Não presta atendimento clínico nem faz pesquisa laboratorial.</p>
-</div></section>
+  <!-- 5. ATUAÇÃO EM REDE -->
+  <section class="section" id="rede">
+    <div class="wrap asymmetric">
+      <div class="aside">
+        <p class="eyebrow">Com quem cooperamos</p>
+        <h2>Atuação em rede</h2>
+        <p class="side-note">São instituições independentes. Cada uma tem personalidade jurídica, gestão e responsabilidades próprias.</p>
+      </div>
+      <div class="content">
+        <p>O IBM apoia organizações sem fins lucrativos e órgãos públicos que atuam em áreas afins.</p>
+        <div class="card partner-card">
+          <h3>Instituto Mearim de Saúde Única e Patrimônio</h3>
+          <p class="meta partner-location">Arari – MA · Organização parceira independente</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<!-- 4. PROPOSTAS ========================================================== -->
-<section class="section" id="propostas"><div class="wrap">
-  <p class="eyebrow">Projetos e cooperação</p>
-  <h2>Propostas e parcerias</h2>
-  <p>Propostas abertas a parcerias. O portfólio recebe novas frentes em todos os eixos do Instituto.</p>
+  <!-- 6. TRANSPARÊNCIA & CONTATO -->
+  <section class="section" id="transparencia-contato">
+    <div class="wrap asymmetric">
+      <div class="aside">
+        <p class="eyebrow">Acesso público e diálogo</p>
+        <h2>Transparência e Contato</h2>
+      </div>
+      <div class="content dual-grid">
+        <article class="card dual-card" id="transparencia">
+          <div>
+            <h3>Transparência</h3>
+            <p>Esta seção reúne os canais de acesso à documentação institucional. Os documentos e relatórios ainda não estão disponíveis para download nesta versão do site.</p>
+            <p class="doc-summary">Estatuto Social, Cartão CNPJ e Apresentação Institucional.</p>
+            <p class="card-note">Para consultar estatuto, comprovante de CNPJ, relatórios de atividades ou informações sobre parcerias e contas, entre em contato pelo e-mail institucional.</p>
+          </div>
+          <div class="dual-card__action">
+            <a class="btn btn--ghost" href="kit/">Consultar documentos institucionais</a>
+          </div>
+        </article>
 
-  <article class="card">
-    <p class="eyebrow eyebrow--brand">Proposta em destaque</p>
-    <h3 class="proposal-title">Enfrentamento da Hanseníase no Maranhão</h3>
-    <p><b>Problema.</b> Medo, estigma e desinformação atrasam o diagnóstico. O atraso pode deixar sequelas evitáveis.</p>
-    <p><b>Solução.</b> Dois instrumentos educativos que se completam.</p>
-    <p class="sub"><b>Livro <i>O Mapa da Pele: identificando e vencendo a hanseníase</i></b><br>
-      De Leonardo Bastos e Pedro Neto. Livro educativo com conteúdos digitais acessados por QR Code: vídeos, entrevistas e material de apoio.</p>
-    <p class="sub"><b>DES-MANCHAR · aplicativo em desenvolvimento</b><br>
-      A proposta é orientar a observação do próprio corpo e a procura da unidade de saúde. O projeto prevê três percursos: para quem apresenta sinais, teve contato ou tem ou teve a doença.</p>
-    <p><b>Público-alvo.</b> Governo do Estado do Maranhão, prefeituras e secretarias de Saúde e de Educação.</p>
-    <p><b>Status atual.</b> Proposta aberta a parcerias. Conheça o livro no link abaixo. O aplicativo está em desenvolvimento e ainda não está disponível neste site.</p>
-    <p class="note">Material educativo. Não faz diagnóstico nem substitui a avaliação do serviço de saúde.</p>
-    <p>
-      <a class="btn" href="https://livro.omapadapele.com.br">Conhecer o livro</a>
-      <a class="btn btn--ghost" href="#contato">Iniciar diálogo</a>
-    </p>
-  </article>
-
-  <h3 class="partnership-title">Como firmar parceria</h3>
-  <p class="meta partnership-caption">MROSC: Marco Regulatório das Organizações da Sociedade Civil (OSC), Lei nº 13.019/2014.</p>
-  <div class="card">
-    <p><b>Termo de Fomento.</b> A OSC propõe. Há repasse de recursos.</p>
-    <p><b>Termo de Colaboração.</b> O governo propõe. Há repasse de recursos.</p>
-    <p><b>Acordo de Cooperação.</b> Parceria sem repasse de recursos.</p>
-  </div>
-  <p class="note">A formalização de cada parceria depende da análise do objeto, dos requisitos legais e da documentação das instituições envolvidas.</p>
-  <p><a class="btn" href="#contato">Iniciar diálogo institucional</a></p>
-</div></section>
-
-<!-- 5. REDE =============================================================== -->
-<section class="section" id="rede"><div class="wrap">
-  <p class="eyebrow">Com quem cooperamos</p>
-  <h2>Atuação em rede</h2>
-  <p>O IBM apoia organizações sem fins lucrativos e órgãos públicos que atuam em áreas afins.</p>
-  <div class="card">
-    <h3>Instituto Mearim de Saúde Única e Patrimônio</h3>
-    <p class="meta partner-location">Arari – MA · Organização parceira independente</p>
-  </div>
-  <p class="note">São instituições independentes. Cada uma tem personalidade jurídica, gestão e responsabilidades próprias.</p>
-</div></section>
-
-<!-- 6. TRANSPARÊNCIA ====================================================== -->
-<section class="section" id="transparencia"><div class="wrap">
-  <p class="eyebrow">Documentos e informações</p>
-  <h2>Transparência</h2>
-  <p>Esta seção reúne os canais de acesso à documentação institucional. Os documentos e relatórios ainda não estão disponíveis para download nesta versão do site.</p>
-  <p><a class="btn" href="kit/">Consultar documentos institucionais</a></p>
-  <p class="meta">Estatuto Social, Cartão CNPJ e Apresentação Institucional.</p>
-  <p class="note">Para consultar estatuto, comprovante de CNPJ, relatórios de atividades ou informações sobre parcerias e contas, entre em contato pelo e-mail institucional.</p>
-</div></section>
-
-<!-- 7. CONTATO ============================================================ -->
-<section class="section" id="contato"><div class="wrap">
-  <p class="eyebrow">Fale conosco</p>
-  <h2>Contato institucional</h2>
-  <p>Gestores públicos, parceiros e redes de apoio: escreva para apresentar uma demanda ou conhecer nossas propostas.</p>
-  <p>
-    <a class="btn" href="mailto:contato@institutobm.org.br">Enviar e-mail</a>
-  </p>
-  <p class="meta"><a href="mailto:contato@institutobm.org.br">contato@institutobm.org.br</a></p>
-  <p class="note">Ao escrever, informe nome, instituição e assunto da parceria. Para tratar de documentos institucionais, indique quais deseja consultar.</p>
-</div></section>
+        <article class="card dual-card" id="contato">
+          <div>
+            <h3>Contato institucional</h3>
+            <p>Gestores públicos, parceiros e redes de apoio: escreva para apresentar uma demanda ou conhecer nossas propostas.</p>
+            <p class="mono-email"><a href="mailto:contato@institutobm.org.br">contato@institutobm.org.br</a></p>
+            <p class="card-note">Ao escrever, informe nome, instituição e assunto da parceria. Para tratar de documentos institucionais, indique quais deseja consultar.</p>
+          </div>
+          <div class="dual-card__action">
+            <a class="btn" href="mailto:contato@institutobm.org.br">
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>
+              </svg>
+              Enviar e-mail
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
 </main>
 
-<!-- RODAPÉ ================================================================ -->
-<footer class="footer"><div class="wrap">
-  <address class="footer-address"><b>Instituto Batista Matos (IBM)</b><br>
-    CNPJ 44.417.225/0001-13<br>
-    Rua Dr. Carlos Macieira, nº 381, Caratatiua<br>
-    CEP 65036-645, São Luís – MA<br>
-    <a href="mailto:contato@institutobm.org.br">contato@institutobm.org.br</a></address>
-  <p class="privacy-note">Esta página não possui formulários, cookies próprios ou scripts de análise de acesso. O provedor de hospedagem pode registrar dados técnicos de conexão. O contato por e-mail envolve o envio dos dados incluídos na mensagem; evite encaminhar informações pessoais de saúde. Para dúvidas sobre privacidade, use o contato institucional.</p>
-  <p><a href="#inicio">Voltar ao início</a></p>
-</div></footer>
+<!-- RODAPÉ -->
+<footer class="footer">
+  <div class="wrap asymmetric">
+    <address class="aside footer-address">
+      <b>Instituto Batista Matos (IBM)</b><br>
+      CNPJ 44.417.225/0001-13<br>
+      Rua Dr. Carlos Macieira, nº 381, Caratatiua<br>
+      CEP 65036-645, São Luís – MA<br>
+      <a href="mailto:contato@institutobm.org.br">contato@institutobm.org.br</a>
+    </address>
+    <div class="content footer__meta">
+      <p class="privacy-note">Esta página não possui formulários, cookies próprios ou scripts de análise de acesso. O provedor de hospedagem pode registrar dados técnicos de conexão. O contato por e-mail envolve o envio dos dados incluídos na mensagem; evite encaminhar informações pessoais de saúde. Para dúvidas sobre privacidade, use o contato institucional.</p>
+      <p class="back-top"><a href="#inicio">Voltar ao início ↑</a></p>
+    </div>
+  </div>
+</footer>
 
 </body>
 </html>

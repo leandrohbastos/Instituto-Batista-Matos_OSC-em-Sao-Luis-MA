@@ -1,217 +1,308 @@
 /* ==========================================================================
    Instituto Batista Matos — folha de estilo única
-   Site estático para Cloudflare Pages. Sem dependências externas:
-   nenhuma fonte, biblioteca ou script de terceiros é carregado.
-   Mobile first: as regras base valem para celular; o bloco @media no fim
-   amplia o layout a partir de 620px.
+   Layout: Opção C — Assimetria Limpa em 2 Colunas (4/8 no desktop)
+   Site estático para Cloudflare Pages. Zero JS, zero dependências externas.
+   Mobile first: base para celular; breakpoints em 620px e 900px.
    ========================================================================== */
 
-/* --------------------------------------------------------------------------
-   1. VARIÁVEIS DE COR E MEDIDA
-   Trocar a identidade visual do site = trocar os valores deste bloco.
-   O segundo bloco responde ao modo escuro do aparelho do visitante.
-   -------------------------------------------------------------------------- */
+/* 1. VARIÁVEIS DE COR E MEDIDA --------------------------------------------- */
 :root {
-  --ink:    #17211f;  /* texto principal          */
-  --ink2:   #52615e;  /* texto secundário         */
-  --bg:     #f8f4ec;  /* fundo da página          */
-  --card:   #ffffff;  /* fundo dos cartões        */
-  --line:   #ddd5c7;  /* linhas e bordas          */
-  --brand:  #0f4c47;  /* verde institucional      */
-  --brand2: #1d6b64;  /* verde claro, apoio       */
-  --sand:   #8c4a1c;  /* dourado, rótulos         */
-  --max:    820px;    /* largura máxima de leitura */
+  --ink:     #17211f;  /* texto principal          */
+  --ink2:    #52615e;  /* texto secundário         */
+  --bg:      #f8f4ec;  /* fundo creme/areia        */
+  --card:    #ffffff;  /* superfície elevada       */
+  --soft:    #f1ece1;  /* superfície sutil         */
+  --line:    #ddd5c7;  /* divisórias finas         */
+  --brand:   #0f4c47;  /* verde petróleo           */
+  --brand2:  #1d6b64;  /* verde apoio              */
+  --sand:    #8c4a1c;  /* ocre terroso / rótulos   */
+  --max:     1180px;   /* largura máxima desktop   */
+  --max-doc: 820px;    /* leitura de /kit e 404    */
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --ink:    #eceae4;
-    --ink2:   #a9b5b3;
-    --bg:     #111816;
-    --card:   #1a2321;
-    --line:   #2e3936;
-    --brand:  #7fcfc5;
-    --brand2: #9ddbd2;
-    --sand:   #edb876;
+    --ink:   #eceae4;
+    --ink2:  #a9b5b3;
+    --bg:    #111816;
+    --card:  #1a2321;
+    --soft:  #161f1d;
+    --line:  #2e3936;
+    --brand: #7fcfc5;
+    --brand2:#9ddbd2;
+    --sand:  #edb876;
   }
 }
 
-/* --------------------------------------------------------------------------
-   2. BASE
-   -------------------------------------------------------------------------- */
-* { box-sizing: border-box; }
-/* Folga para que a navegação fixa não encubra o destino das âncoras. */
-html { scroll-behavior: smooth; scroll-padding-top: 9rem; }
-.section, .hero { scroll-margin-top: 1rem; }
-
+/* 2. BASE ------------------------------------------------------------------ */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 7rem; }
+.section, .hero, #transparencia, #contato { scroll-margin-top: 1.5rem; }
 
 body {
   margin: 0;
   background: var(--bg);
   color: var(--ink);
-  /* Fonte do próprio sistema: carrega instantaneamente e não depende de CDN. */
-  font: 400 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font: 400 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   -webkit-text-size-adjust: 100%;
+  overflow-wrap: break-word;
 }
 
-h1, h2, h3 {
-  font-family: Georgia, "Times New Roman", serif;  /* serifa = tom institucional */
+h1, h2, h3, h4 {
+  font-family: Georgia, "Times New Roman", serif;
   font-weight: 600;
-  line-height: 1.25;
-  letter-spacing: -.01em;
+  line-height: 1.22;
+  letter-spacing: -.012em;
   margin: 0;
 }
 
-p { margin: 0 0 .9em; }
-a { color: var(--brand); }
+p { margin: 0 0 .85em; }
+p:last-child { margin-bottom: 0; }
+a { color: var(--brand); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; border-radius: 3px; }
+main:focus { outline: none; }
 
-/* Container de leitura, centralizado. Mantém a linha curta mesmo em
-   monitores ultrawide, onde texto corrido de ponta a ponta fica ilegível. */
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 22px; }
 
-/* --------------------------------------------------------------------------
-   3. NAVEGAÇÃO FIXA
-   Os links se distribuem em linhas no celular, sem esconder seções.
-   -------------------------------------------------------------------------- */
-.nav {
-  position: sticky; top: 0; z-index: 9;
+/* 3. SKIP LINK & TOPO FIXO ------------------------------------------------- */
+.skip-link {
+  position: fixed; left: 16px; top: 8px; z-index: 30;
+  padding: 10px 16px; background: var(--card); color: var(--ink);
+  border: 2px solid var(--brand); border-radius: 6px;
+  transform: translateY(-180%);
+}
+.skip-link:focus { transform: translateY(0); }
+
+.site-header {
+  position: sticky; top: 0; z-index: 20;
   background: var(--bg);
   border-bottom: 1px solid var(--line);
-
 }
-.nav ul {
-  display: flex; flex-wrap: wrap; gap: 2px 10px; list-style: none;
-  margin: 0 auto; padding: 6px 16px;
-  max-width: var(--max);
-}
-.nav a { display: flex; align-items: center; min-height: 44px; padding: 5px 6px; font-size: 14px; text-decoration: none; color: var(--ink2); font-weight: 500; }
-.nav a:hover, .nav a:focus-visible { color: var(--brand); }
-
-/* --------------------------------------------------------------------------
-   4. ESTRUTURA DE SEÇÕES
-   -------------------------------------------------------------------------- */
-.hero { padding: 60px 0 54px; }
-.hero h1 { font-size: clamp(2rem, 6vw, 3rem); margin-bottom: 18px; }
-
-.section { padding: 56px 0; border-top: 1px solid var(--line); }
-.section h2 { font-size: 27px; margin-bottom: 22px; }
-
-/* Rótulo pequeno acima de cada título. */
-.eyebrow {
-  font: 600 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  letter-spacing: .14em; text-transform: uppercase;
-  color: var(--sand); margin: 0 0 14px;
+.site-header__inner {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px 24px;
+  padding-top: 10px; padding-bottom: 10px;
 }
 
-.lead { font-size: 19px; color: var(--ink2); }
-
-/* --------------------------------------------------------------------------
-   5. COMPONENTES
-   -------------------------------------------------------------------------- */
-
-/* Botões ------------------------------------------------------------------ */
-.btn {
-  display: inline-flex; align-items: center; justify-content: center; min-height: 48px; max-width: 100%; text-align: center; padding: 13px 22px;
-  border: 1px solid var(--brand); border-radius: 7px;
-  background: var(--brand); color: #fff;
-  font-weight: 600; font-size: 16px; text-decoration: none;
-  margin: 0 10px 10px 0;
-}
-.btn--ghost { background: transparent; color: var(--brand); }
-@media (prefers-color-scheme: dark) {
-  .btn { color: #111816; }
-  .btn--ghost { color: var(--brand); }
-}
-
-/* Cartões ----------------------------------------------------------------- */
-.card {
-  background: var(--card); border: 1px solid var(--line);
-  border-radius: 11px; padding: 22px; margin: 0 0 14px;
-}
-.card h3 { font-size: 19px; margin-bottom: 7px; }
-.card p:last-child { margin-bottom: 0; }
-
-/* Ícone dos eixos: SVG inline, herda a cor do texto. */
-.card__icon { display: block; width: 26px; height: 26px; margin-bottom: 12px; color: var(--brand2); }
-
-/* Destaque lateral — usado em avisos e notas de ressalva. */
-.note {
-  font-size: 15px; color: var(--ink2);
-  border-left: 3px solid var(--sand);
-  padding: 4px 0 4px 15px; margin: 18px 0;
-}
-
-/* Linha de dados legais e legendas. */
-.meta { font-size: 14px; color: var(--ink2); line-height: 1.8; }
-
-/* Bloco Missão / Visão / Valores. */
-.mv p { margin-bottom: .5em; }
-.mv b { color: var(--ink); }
-
-/* Recuo dos dois instrumentos dentro do cartão da proposta. */
-.sub { margin-left: 14px; }
-
-.footer {
-  border-top: 1px solid var(--line);
-  padding: 38px 0 50px;
-  font-size: 14px; color: var(--ink2); line-height: 1.8;
-}
-
-/* --------------------------------------------------------------------------
-   6. TELAS MAIORES
-   Única quebra do site: os quatro eixos passam a duas colunas.
-   -------------------------------------------------------------------------- */
-@media (min-width: 620px) {
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  .grid .card { margin: 0; }
-}
-
-/* Revisão de acessibilidade e navegação — 22/12/2026. */
-body { overflow-wrap: break-word; }
-.meta, .footer a { overflow-wrap: anywhere; }
-.footer-address { font-style: normal; margin: 0 0 .9em; }
-a { text-underline-offset: .2em; }
-a:hover { text-decoration-thickness: 2px; }
-a:focus-visible { outline: 3px solid var(--brand); outline-offset: 4px; border-radius: 3px; }
-main:focus { outline: none; }
-.skip-link { position: fixed; left: 16px; top: 8px; z-index: 20; padding: 12px 18px; background: var(--card); color: var(--ink); transform: translateY(-180%); border: 2px solid var(--brand); }
-.skip-link:focus { transform: translateY(0); }
-.hero { background: linear-gradient(150deg, var(--card), var(--bg)); border-bottom: 4px solid var(--brand); }
-.btn:hover { box-shadow: 0 0 0 2px var(--brand); }
-.eyebrow--brand { color: var(--brand2); }
-.card .proposal-title { font-size: 1.5rem; margin-bottom: 14px; }
-.partnership-title { font-size: 1.3rem; margin: 36px 0 8px; }
-.partnership-caption { margin-bottom: 16px; }
-.partner-location { margin: 0; }
-.privacy-note { margin-top: 22px; }
-.documents { border: 0; }
-.documents h1 { font-size: clamp(1.8rem, 6vw, 2.3rem); margin-bottom: 22px; }
-.document-list { list-style: none; padding: 0; }
-.document-list h2 { font-size: 1.3rem; margin-bottom: 10px; }
-.status { color: var(--brand); font-size: .9rem; font-weight: 600; }
-@media (min-width: 620px) { html { scroll-padding-top: 5rem; } }
-@media (max-width: 380px) { .btn { display: flex; width: 100%; margin-right: 0; } }
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-  html { scroll-behavior: auto; }
-}
-@media print {
-  .nav, .skip-link { display: none; }
-  body { background: #fff; color: #000; font-size: 12pt; }
-  .hero, .section { padding: 20px 0; background: #fff; }
-  .card { break-inside: avoid; }
-  a, .meta, .note, .eyebrow, .lead, .footer, .status { color: #000; }
-  .btn { background: #fff; color: #000; border: 1px solid #000; }
-}
-
-/* Identidade visual aprovada — Direção 3 (Opção 3D) */
-.brand-mark { display: block; height: 54px; width: auto; margin-bottom: 18px; }
+.brand-link { display: inline-flex; align-items: center; text-decoration: none; }
+.brand-mark { display: block; height: 42px; width: auto; }
 .brand-mark--dark { display: none; }
 @media (prefers-color-scheme: dark) {
   .brand-mark--light { display: none; }
   .brand-mark--dark { display: block; }
 }
+
+.nav ul {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px;
+  list-style: none; margin: 0; padding: 0;
+}
+.nav a {
+  display: inline-flex; align-items: center; min-height: 40px; padding: 4px 2px;
+  font-size: 14px; font-weight: 500; text-decoration: none; color: var(--ink2);
+}
+.nav a:hover, .nav a:focus-visible { color: var(--brand); }
+.nav .nav__cta { color: var(--brand); font-weight: 600; }
+
+/* 4. GRID ASSIMÉTRICO 4 / 8 ------------------------------------------------ */
+.asymmetric {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  align-items: start;
+}
+.aside { display: flex; flex-direction: column; gap: 8px; }
+.content { min-width: 0; }
+.stack { display: flex; flex-direction: column; gap: 28px; }
+
+/* 5. SEÇÕES E TIPOGRAFIA --------------------------------------------------- */
+.hero { padding: 44px 0 42px; }
+.hero h1 { font-size: clamp(2rem, 5vw, 3.1rem); margin-bottom: 14px; }
+.lead { font-size: 18px; line-height: 1.55; color: var(--ink2); max-width: 58ch; margin-bottom: 22px; }
+.lead-body { font-size: 17.5px; line-height: 1.6; color: var(--ink); max-width: 64ch; margin-bottom: 22px; }
+
+.section { padding: 44px 0; border-top: 1px solid var(--line); }
+.section h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); }
+
+.eyebrow {
+  font: 600 12px/1.35 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  letter-spacing: .12em; text-transform: uppercase;
+  color: var(--sand); margin: 0;
+}
+.eyebrow--brand { color: var(--brand2); }
+
+.fact-list {
+  list-style: none; margin: 6px 0 0; padding: 12px 0 0;
+  border-top: 1px solid var(--line);
+  display: flex; flex-direction: column; gap: 4px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12.5px; color: var(--ink2); font-variant-numeric: tabular-nums;
+}
+
+.side-intro { font-size: 15px; color: var(--ink2); margin: 4px 0 0; }
+.side-note { font-size: 14px; line-height: 1.55; color: var(--ink2); margin: 4px 0 0; }
+.meta { font-size: 14px; color: var(--ink2); line-height: 1.6; }
+.note {
+  font-size: 15px; color: var(--ink2);
+  border-left: 3px solid var(--sand);
+  padding: 4px 0 4px 14px; margin: 16px 0;
+}
+
+/* 6. BOTÕES E AÇÕES -------------------------------------------------------- */
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; }
+.actions--tight { gap: 10px; }
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px; padding: 10px 20px; max-width: 100%; text-align: center;
+  border: 1px solid var(--brand); border-radius: 6px;
+  background: var(--brand); color: #fff;
+  font-weight: 600; font-size: 15px; text-decoration: none;
+}
+.btn:hover { box-shadow: 0 0 0 2px var(--brand); }
+.btn--ghost { background: transparent; color: var(--brand); }
+.btn__icon { width: 17px; height: 17px; flex-shrink: 0; }
+
+@media (prefers-color-scheme: dark) {
+  .btn { color: #111816; }
+  .btn--ghost { color: var(--brand); }
+}
+
+/* 7. CARTÕES E BLOCOS ------------------------------------------------------ */
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 20px;
+}
+.card--compact { padding: 18px; }
+.card--soft { background: var(--soft); padding: 16px; }
+.card h3 { font-size: 18px; margin-bottom: 8px; }
+.card h4 { font-size: 15.5px; margin-bottom: 6px; color: var(--brand); }
+.card--compact h3 { color: var(--brand); font-size: 16.5px; margin-bottom: 6px; }
+.card--compact p, .card--soft p { font-size: 14.5px; color: var(--ink2); line-height: 1.55; }
+
+/* Missão / Visão / Valores */
+.mv-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+
+/* Eixos de atuação — sem caixas pesadas, apenas filete superior */
+.axes-grid { display: grid; grid-template-columns: 1fr; gap: 22px 26px; }
+.axis {
+  border-top: 2px solid var(--brand);
+  padding-top: 14px;
+}
+.axis__icon { display: block; width: 22px; height: 22px; margin-bottom: 10px; color: var(--brand2); }
+.axis h3 { font-size: 17.5px; margin-bottom: 6px; }
+.axis p { font-size: 15px; color: var(--ink2); line-height: 1.55; }
+
+/* Proposta em destaque */
+.proposal-card { display: flex; flex-direction: column; gap: 16px; padding: 24px; }
+.proposal-card__head { border-bottom: 1px solid var(--line); padding-bottom: 14px; }
+.proposal-title { font-size: clamp(1.3rem, 2.6vw, 1.55rem); margin-top: 6px; }
+
+.solution-split {
+  display: grid; grid-template-columns: 1fr; gap: 16px;
+  background: var(--soft); border: 1px solid var(--line);
+  border-radius: 6px; padding: 16px;
+}
+.solution-split__item h4 { font-size: 15.5px; color: var(--ink); margin-bottom: 6px; }
+.solution-split__item p { font-size: 14.5px; color: var(--ink2); line-height: 1.55; }
+
+.proposal-meta-grid { display: grid; grid-template-columns: 1fr; gap: 12px 20px; font-size: 14.5px; color: var(--ink2); }
+.proposal-meta-grid b { color: var(--ink); }
+
+.proposal-card__foot {
+  border-top: 1px solid var(--line); padding-top: 16px;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+}
+.proposal-disclaimer { font-size: 13.5px; color: var(--ink2); margin: 0; max-width: 44ch; }
+
+/* Como firmar parceria (MROSC) */
+.partnership-block { display: flex; flex-direction: column; gap: 14px; }
+.partnership-title { font-size: 1.25rem; }
+.mrosc-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.partnership-foot {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+}
+.partnership-foot .side-note { max-width: 48ch; margin: 0; }
+
+/* Rede */
+.partner-card { margin-top: 14px; }
+.partner-location { margin: 0; }
+
+/* Transparência e Contato lado a lado */
+.dual-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.dual-card { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 22px; }
+.dual-card h3 { font-size: 1.25rem; margin-bottom: 10px; }
+.dual-card p { font-size: 14.5px; color: var(--ink2); }
+.doc-summary { color: var(--ink) !important; font-weight: 500; }
+.card-note { font-size: 13.5px !important; margin-bottom: 0; }
+.mono-email { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; }
+.mono-email a { overflow-wrap: anywhere; }
+.dual-card__action { padding-top: 4px; }
+
+/* 8. RODAPÉ ---------------------------------------------------------------- */
+.footer {
+  background: var(--soft);
+  border-top: 1px solid var(--line);
+  padding: 36px 0 42px;
+  font-size: 14px; color: var(--ink2); line-height: 1.7;
+}
+.footer-address { font-style: normal; display: block; color: var(--ink); font-variant-numeric: tabular-nums; }
+.footer-address a { overflow-wrap: anywhere; }
+.privacy-note { font-size: 13.5px; color: var(--ink2); max-width: 68ch; margin-bottom: 14px; }
+.back-top { margin: 0; font-weight: 600; font-size: 14px; }
+.back-top a { text-decoration: none; }
+.back-top a:hover { text-decoration: underline; }
+
+/* 9. PÁGINAS AUXILIARES (/kit e 404) --------------------------------------- */
+.documents { border: 0; }
+.documents .wrap { max-width: var(--max-doc); }
+.documents h1 { font-size: clamp(1.8rem, 5vw, 2.3rem); margin: 10px 0 18px; }
+.document-list { list-style: none; padding: 0; margin: 18px 0 22px; display: flex; flex-direction: column; gap: 12px; }
+.document-list h2 { font-size: 1.2rem; margin-bottom: 6px; }
+.status { color: var(--brand); font-size: .9rem; font-weight: 600; }
+
+/* 10. BREAKPOINTS ---------------------------------------------------------- */
+@media (min-width: 620px) {
+  html { scroll-padding-top: 5.5rem; }
+  .axes-grid, .dual-grid, .proposal-meta-grid, .solution-split { grid-template-columns: 1fr 1fr; }
+  .solution-split__item + .solution-split__item {
+    border-left: 1px solid var(--line);
+    padding-left: 16px;
+  }
+  .mv-grid, .mrosc-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (min-width: 900px) {
+  .asymmetric {
+    grid-template-columns: minmax(220px, 4fr) 8fr;
+    gap: 24px 56px;
+  }
+  .hero { padding: 64px 0 56px; }
+  .section { padding: 54px 0; }
+  .hero__meta { padding-top: 10px; }
+  .nav ul { gap: 4px 20px; }
+  .brand-mark { height: 46px; }
+}
+
+@media (max-width: 380px) {
+  .actions .btn, .dual-card__action .btn { width: 100%; }
+}
+
+/* 11. ACESSIBILIDADE E IMPRESSÃO ------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}
+
 @media print {
+  .site-header, .skip-link { display: none; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .hero, .section, .footer { padding: 18px 0; background: #fff; }
+  .card, .axis, .solution-split { break-inside: avoid; background: #fff; }
+  a, .meta, .note, .eyebrow, .lead, .side-note, .footer, .status, .fact-list { color: #000; }
+  .btn { background: #fff; color: #000; border: 1px solid #000; }
   .brand-mark--light { display: block !important; }
   .brand-mark--dark { display: none !important; }
 }
