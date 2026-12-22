@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /kit/
+
+Sitemap: https://institutobm.org.br/sitemap.xml
