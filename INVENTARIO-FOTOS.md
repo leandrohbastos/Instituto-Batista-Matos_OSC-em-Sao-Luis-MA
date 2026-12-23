@@ -47,6 +47,19 @@ imagem publicada. Isso é o mínimo, não é o ideal: ver "Pendências" no fim.
 
 ---
 
+## Ilustrações do livro
+
+Não são fotografias. São desenhos da obra *O Mapa da Pele*, de Leonardo Bastos e
+Safyra Bastos, reproduzidos com autorização do autor em 23/12/2026.
+
+| Arquivo | Origem | O que mostra | Base para o uso |
+|---|---|---|---|
+| `ilustracao-abertura-livro.webp` | Página 10 do miolo da obra | Personagem fictício José Bento, de costas, diante de um campo alagado da Baixada Maranhense | Autorização do autor e coilustrador, 23/12/2026 |
+
+A figura é um desenho de personagem fictício, visto de costas. Não é fotografia de
+criança real, e por isso não recai na regra que proíbe criança identificável. A
+legenda credita os ilustradores e não atribui a obra ao Instituto.
+
 ## Pendências
 
 - [ ] **Autorização de uso de imagem** de quem aparece nas fotos do lançamento, se

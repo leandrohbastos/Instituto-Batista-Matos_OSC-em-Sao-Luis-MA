@@ -96,6 +96,18 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-23 · Claude · ilustração de abertura na página do livro
+
+- Entra `public/assets/fotos/ilustracao-abertura-livro.webp`, extraída da página 10
+  do miolo (760 px de largura, 119 KB). Leonardo autorizou a capa e essa página.
+- Nova classe `.ilustracao` no CSS: retrato, 420 px, porque a `.foto-solo` de
+  560 px tomaria a tela inteira no celular.
+- A legenda credita Leonardo Bastos e Safyra Bastos. O Instituto não é autor.
+- Registrada em `INVENTARIO-FOTOS.md`, em seção própria de ilustrações.
+- As demais ilustrações (p. 16 e 32–33) seguem fora, sem pedido do responsável.
+- "Obra de autoria independente" vira "Edição custeada pelos autores": a ficha
+  catalográfica nomeia a Filos Editora, e as duas frases se contradiziam.
+
 ### 2026-12-23 · Claude · QR Code único e leitura do livro
 
 - O responsável enviou o miolo do livro (104 p.; o PDF não entra no repositório).

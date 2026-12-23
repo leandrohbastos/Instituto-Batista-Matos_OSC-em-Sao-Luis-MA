@@ -508,6 +508,18 @@ main:focus { outline: none; }
   font-size: 13px; margin-top: 2px;
 }
 
+/* Ilustração do livro reproduzida na página. Formato retrato, por isso é mais
+   estreita que a .foto-solo: a 560 px ela ocuparia uma tela inteira no celular.
+   A autoria vai na legenda, porque a obra é dos autores, não do Instituto. --- */
+.ilustracao { margin: 4px 0 20px; max-width: 420px; }
+.ilustracao img {
+  width: 100%; height: auto; display: block;
+  border-radius: 8px; border: 1px solid var(--line);
+}
+.ilustracao figcaption {
+  font-size: 13.5px; color: var(--ink2); margin-top: 7px;
+}
+
 /* Capa do livro na abertura da página. Fica com sombra discreta, para o
    objeto se ler como livro e não como foto. ----------------------------- */
 .capa {
