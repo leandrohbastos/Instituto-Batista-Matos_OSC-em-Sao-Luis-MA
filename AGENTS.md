@@ -324,9 +324,8 @@ Estas não são tarefas de assistente. Estão aqui para que nenhum dos dois as
   `INVENTARIO-FOTOS.md`.
 - **Ficha do livro.** ISBN 978-65-02-02794-3. O impresso tem **um** QR Code, no
   fim do livro, que aponta para `https://livro.omapadapele.com.br/`. O endereço
-  está impresso e não muda. O responsável informa que a edição é independente, mas
-  a ficha catalográfica da obra traz "Filos Editora": o site não cita editora nem
-  o termo "independente" para a edição até ele esclarecer.
+  está impresso e não muda. Editora: Filos Editora. Conforme o responsável, os autores custearam 100% da
+  impressão, sem ajuda externa.
 - **Número de WhatsApp.** Não informado. Enquanto não houver, o site não exibe botão
   de WhatsApp, e a nota de privacidade fala apenas em e-mail.
 - **Documentos do Kit.** Estatuto registrado, Cartão CNPJ e Apresentação
