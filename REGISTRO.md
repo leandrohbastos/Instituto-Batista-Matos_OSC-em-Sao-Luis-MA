@@ -70,8 +70,8 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 - [ ] Consultar advogado sobre o art. 39, III da Lei nº 13.019/2014 e demais vedações
 - [ ] Consultar contador sobre regularidade cadastral e fiscal
 - [ ] Confirmar a natureza da relação com o Instituto Mearim
-- [ ] Confirmar a editora do livro, ou que é edição independente, e o número real
-      de QR Codes na obra impressa (o ISBN veio da capa: 978-65-02-02794-3)
+- [ ] Ficha do livro: esclarecer a "Filos Editora" que consta na ficha catalográfica
+      (um só QR Code, confirmado; ISBN 978-65-02-02794-3)
 - [ ] Informar o número de WhatsApp, se o botão for desejado
 - [ ] Produzir os documentos do Kit em arquivo liberado para publicação
 - [ ] Decidir prazo de guarda das mensagens, para constar da página de privacidade
@@ -96,6 +96,16 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 ## Histórico
 
 Mais recente primeiro.
+
+### 2026-12-23 · Claude · QR Code único e leitura do livro
+
+- O responsável enviou o miolo do livro (104 p.; o PDF não entra no repositório).
+- Site corrigido: "QR Codes" passa a um só QR Code (6 trechos).
+- O QR impresso (p. 103) aponta para `https://livro.omapadapele.com.br/`.
+  Esse endereço precisa continuar no ar; o conteúdo pode mudar de hospedagem.
+- Pendente: ficha catalográfica cita "Filos Editora"; confirmar como descrever.
+- Pendente: ilustrações do livro no site dependem de aprovação.
+- Registro atrasado: o commit 2f2d4ce aplicou as correções de texto da Rodada 3.
 
 ### 2026-12-23 · Claude · capa do livro, ISBN e autores
 

@@ -322,9 +322,11 @@ Estas não são tarefas de assistente. Estão aqui para que nenhum dos dois as
   antes de o site chamar de parceria.
 - **Fotografias.** Autoria, data e autorização de uso de imagem, conforme o
   `INVENTARIO-FOTOS.md`.
-- **Ficha do livro.** ISBN confirmado na capa: 978-65-02-02794-3, registrado pela
-  CBL. Faltam a editora, ou a confirmação de que é edição independente, e o
-  número real de QR Codes na obra impressa.
+- **Ficha do livro.** ISBN 978-65-02-02794-3. O impresso tem **um** QR Code, no
+  fim do livro, que aponta para `https://livro.omapadapele.com.br/`. O endereço
+  está impresso e não muda. O responsável informa que a edição é independente, mas
+  a ficha catalográfica da obra traz "Filos Editora": o site não cita editora nem
+  o termo "independente" para a edição até ele esclarecer.
 - **Número de WhatsApp.** Não informado. Enquanto não houver, o site não exibe botão
   de WhatsApp, e a nota de privacidade fala apenas em e-mail.
 - **Documentos do Kit.** Estatuto registrado, Cartão CNPJ e Apresentação
