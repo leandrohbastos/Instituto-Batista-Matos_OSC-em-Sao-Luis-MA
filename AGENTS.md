@@ -230,7 +230,20 @@ Maranhão e O Imparcial e nas rádios Mirante e FM Esperança. Atuou em moviment
 comunitários do bairro da Alemanha e na defesa da criança. Foi eleito vereador em
 2020, tomou posse em 2021 e morreu em 31/03/2021.
 
-O portfólio é a fonte dessa biografia. Ele é memória institucional, não checagem
+**Os autores de O Mapa da Pele**, conforme as orelhas da obra, que é a fonte:
+José Leonardo Bastos Júnior é médico formado pela UFMA, atua na rede pública e
+privada do Maranhão, com formação complementar em Saúde da Família, Dermatologia,
+Gestão Executiva em Saúde e Segurança do Paciente, e estudos junto à Fiocruz e à
+FGV; atua na Baixada Maranhense, em Arari, Vitória do Mearim e Penalva; é autor e
+coautor de "Hanseníase em tempos de Covid-19: alternativas para uma busca ativa em
+Vitória do Mearim – MA", primeiro lugar na Mostra "O Sucesso do Teu SUS, Maranhão"
+em 2022, depois reconhecido em âmbito nacional como experiência exitosa do SUS.
+Pedro Oliveira Dutra Neto nasceu em Vitória do Mearim, cresceu em Arari, é
+graduado em Geografia pela UFMA e pós-graduado em Gestão Ambiental pelo IESF, tem
+dezesseis livros publicados e preside a Academia Arariense de Letras, Artes e
+Ciências (ALAC).
+
+O portfólio é a fonte da biografia de Batista Matos. Ele é memória institucional, não checagem
 independente: o que ele afirma sobre terceiros e sobre resultados de obra entra no
 site como relato, com a devida cautela. **Não acrescente fatos biográficos fora
 desta lista sem fonte**, e não transforme "aprovado no curso" em "formado", nem
@@ -309,7 +322,9 @@ Estas não são tarefas de assistente. Estão aqui para que nenhum dos dois as
   antes de o site chamar de parceria.
 - **Fotografias.** Autoria, data e autorização de uso de imagem, conforme o
   `INVENTARIO-FOTOS.md`.
-- **Ficha do livro.** Edição, ISBN, editora e número de QR Codes a confirmar.
+- **Ficha do livro.** ISBN confirmado na capa: 978-65-02-02794-3, registrado pela
+  CBL. Faltam a editora, ou a confirmação de que é edição independente, e o
+  número real de QR Codes na obra impressa.
 - **Número de WhatsApp.** Não informado. Enquanto não houver, o site não exibe botão
   de WhatsApp, e a nota de privacidade fala apenas em e-mail.
 - **Documentos do Kit.** Estatuto registrado, Cartão CNPJ e Apresentação

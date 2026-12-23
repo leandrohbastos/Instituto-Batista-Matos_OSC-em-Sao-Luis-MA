@@ -317,6 +317,8 @@ main:focus { outline: none; }
     padding-left: 16px;
   }
   .mv-grid, .mrosc-grid { grid-template-columns: repeat(3, 1fr); }
+  /* Dois cartões largos, para texto corrido de biografia. */
+  .mv-grid--duo { grid-template-columns: 1fr 1fr; }
 }
 
 @media (min-width: 900px) {
@@ -504,4 +506,12 @@ main:focus { outline: none; }
 .contato-lista small {
   display: block; font-weight: 400; color: var(--ink2);
   font-size: 13px; margin-top: 2px;
+}
+
+/* Capa do livro na abertura da página. Fica com sombra discreta, para o
+   objeto se ler como livro e não como foto. ----------------------------- */
+.capa {
+  display: block; width: 100%; max-width: 260px; height: auto;
+  border-radius: 3px; margin: 0 0 18px;
+  box-shadow: 0 1px 2px rgba(23,33,31,.14), 0 10px 24px -12px rgba(23,33,31,.4);
 }

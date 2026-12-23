@@ -70,7 +70,8 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 - [ ] Consultar advogado sobre o art. 39, III da Lei nº 13.019/2014 e demais vedações
 - [ ] Consultar contador sobre regularidade cadastral e fiscal
 - [ ] Confirmar a natureza da relação com o Instituto Mearim
-- [ ] Confirmar a ficha do livro: edição, ISBN, editora e número de QR Codes
+- [ ] Confirmar a editora do livro, ou que é edição independente, e o número real
+      de QR Codes na obra impressa (o ISBN veio da capa: 978-65-02-02794-3)
 - [ ] Informar o número de WhatsApp, se o botão for desejado
 - [ ] Produzir os documentos do Kit em arquivo liberado para publicação
 - [ ] Decidir prazo de guarda das mensagens, para constar da página de privacidade
@@ -95,6 +96,29 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 ## Histórico
 
 Mais recente primeiro.
+
+### 2026-12-23 · Claude · capa do livro, ISBN e autores
+
+Mesmo ramo `revisao-pos-auditoria`. Leonardo enviou o PDF da capa completa, com
+frente, lombada, quarta capa e as duas orelhas. Dali saíram três coisas que o site
+não tinha e que estavam na lista de pendências:
+
+- **ISBN: 978-65-02-02794-3**, lido do código de barras, registrado pela CBL. Entra
+  na ficha técnica. Continua faltando a editora, ou a confirmação de que é edição
+  independente.
+- **A capa**, recortada da frente, sem lombada nem orelha, agora abre a página do
+  livro.
+- **As biografias dos autores**, das orelhas, em uma seção nova.
+
+O achado que mais importa está na orelha direita: Leonardo Bastos é autor e coautor
+de um trabalho de busca ativa de hanseníase em Vitória do Mearim que ganhou o
+primeiro lugar na Mostra "O Sucesso do Teu SUS, Maranhão" em 2022 e foi depois
+reconhecido em âmbito nacional como experiência exitosa do SUS, com a metodologia
+incorporada a materiais de formação de Agentes Comunitários de Saúde.
+
+Isso é prova de entrega anterior no exato tema da proposta do Instituto, e não
+estava em lugar nenhum do site. Vale mais, para uma secretaria, do que qualquer
+descrição de intenção.
 
 ### 2026-12-23 · Claude · prioridade 1: acessibilidade, navegação e testes
 
