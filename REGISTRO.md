@@ -96,6 +96,13 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-23 · Claude · domínio do livro registrado
+
+- Leonardo confirmou que comprou `omapadapele.com.br` em nome dele, para o livro.
+- Anotado no `AGENTS.md`: é domínio dos autores, não do Instituto, e a renovação
+  passa a ser obrigação permanente enquanto houver exemplar impresso.
+- Um site do livro, se feito, não entra neste repositório.
+
 ### 2026-12-23 · Claude · ilustração de abertura na página do livro
 
 - Entra `public/assets/fotos/ilustracao-abertura-livro.webp`, extraída da página 10

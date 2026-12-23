@@ -324,8 +324,14 @@ Estas não são tarefas de assistente. Estão aqui para que nenhum dos dois as
   `INVENTARIO-FOTOS.md`.
 - **Ficha do livro.** ISBN 978-65-02-02794-3. O impresso tem **um** QR Code, no
   fim do livro, que aponta para `https://livro.omapadapele.com.br/`. O endereço
-  está impresso e não muda. Editora: Filos Editora. Conforme o responsável, os autores custearam 100% da
-  impressão, sem ajuda externa.
+  está impresso e não muda. Editora: Filos Editora. Conforme o responsável, os
+  autores custearam 100% da impressão, sem ajuda externa.
+- **Domínio `omapadapele.com.br`.** Comprado por Leonardo, em nome dele, para o
+  livro. É domínio dos autores, não do Instituto, e fica fora deste repositório:
+  se virar site, precisa de repositório e projeto próprios no Cloudflare. Enquanto
+  houver exemplar impresso em circulação, **a renovação do registro é obrigação
+  permanente**: o QR Code do livro não pode ser corrigido depois de impresso, e
+  domínio vencido pode ser registrado por terceiro.
 - **Número de WhatsApp.** Não informado. Enquanto não houver, o site não exibe botão
   de WhatsApp, e a nota de privacidade fala apenas em e-mail.
 - **Documentos do Kit.** Estatuto registrado, Cartão CNPJ e Apresentação
