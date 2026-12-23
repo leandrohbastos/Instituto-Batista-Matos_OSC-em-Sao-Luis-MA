@@ -1,0 +1,316 @@
+# Instituto Batista Matos — regras do projeto
+
+Fonte única de regras deste repositório. Vale para qualquer assistente que trabalhe
+aqui: Claude, Antigravity, Cursor, Codex.
+
+**Não duplique estas regras em outro arquivo.** `CLAUDE.md`, `GEMINI.md` e
+`.antigravity/rules.md` apenas apontam para cá. Regra que vale para o projeto
+inteiro entra neste arquivo; só o que for específico de uma ferramenta fica no
+arquivo dela.
+
+O andamento do trabalho entre os assistentes é registrado em **`REGISTRO.md`**.
+Leia-o antes de começar e escreva nele antes de terminar.
+
+---
+
+## 1. O que é este projeto
+
+Site institucional do **Instituto Batista Matos (IBM)**, associação privada sem fins
+econômicos sediada em São Luís – MA, enquadrada como organização da sociedade civil
+pela Lei nº 13.019/2014.
+
+- **Endereço de produção:** https://institutobm.org.br
+- **Hospedagem:** Cloudflare Pages, com **`public/`** como diretório publicado.
+- **Leitores do site:** gestores públicos, secretarias, parceiros institucionais e
+  avaliadores de programas de benefício para entidades sem fins lucrativos.
+
+O site existe para abrir diálogo de parceria com o poder público. Cada decisão de
+texto ou de código deve ser avaliada por essa régua.
+
+---
+
+## 2. Arquitetura e restrições técnicas
+
+- **Tipo:** site estático. HTML5 semântico + CSS puro. **Zero JavaScript**, zero
+  etapa de compilação, zero framework, zero dependência externa.
+- **Folha de estilo única:** `public/assets/style.css`, escrita primeiro para celular.
+- **Caminhos:** relativos (`assets/...` na raiz publicada, `../assets/...` em
+  subpastas).
+
+**Proibido:** servidor contínuo (Node, Python, PHP, Ruby), Docker, banco de dados,
+upload para o servidor, e qualquer script, fonte ou folha de estilo carregada de
+terceiros.
+
+A última proibição não é preferência estética. O rodapé afirma ao visitante que o
+site não carrega conteúdo de terceiros, e o arquivo `_headers` impõe isso pela
+política de segurança do navegador. Adicionar um recurso externo quebra as três
+coisas ao mesmo tempo: a promessa, a política e o carregamento.
+
+### Só entra em `public/` o que pode ser visto por qualquer pessoa
+
+Tudo o que está em `public/` fica acessível por endereço direto assim que o site
+entrar no ar, mesmo sem link apontando para o arquivo. Não basta não citar: quem
+souber o caminho abre.
+
+Portanto: **regras, registro de trabalho, rascunho, documento interno e qualquer
+mídia sem liberação ficam fora de `public/`.** Em caso de dúvida sobre uma foto ou
+um documento, ele fica fora até o responsável liberar.
+
+### O arquivo `public/_headers`
+
+Define política de segurança de conteúdo, HSTS e proteções de cabeçalho. A política
+bloqueia por padrão script, imagem externa, fonte externa e envio de formulário.
+
+**Consequência prática:** não use atributo `style="..."` solto no HTML nem etiqueta
+`<style>` dentro da página. O navegador os descarta em silêncio, sem erro visível.
+Todo estilo vai para `public/assets/style.css`.
+
+O cabeçalho HSTS vale hoje para o domínio e seus subdomínios. Antes de ampliar,
+inscrever em lista de pré-carregamento ou alterar essa política, confirme com o
+responsável quais subdomínios existem — a inscrição é difícil de desfazer.
+
+---
+
+## 3. Estrutura de arquivos
+
+| Caminho | Função |
+|---|---|
+| `public/` | **Diretório publicado.** Só o que pode ser público |
+| `public/index.html` | Página institucional |
+| `public/livro/index.html` | O Mapa da Pele |
+| `public/legado/index.html` | Memória de Batista Matos |
+| `public/kit/index.html` | Documentos institucionais |
+| `public/404.html` | Endereço não encontrado |
+| `public/assets/style.css` | Folha de estilo única |
+| `public/assets/fotos/` | Fotografias liberadas para publicação |
+| `public/_headers` | Segurança e cache no Cloudflare |
+| `public/robots.txt`, `public/sitemap.xml` | Orientação a buscadores |
+| `AGENTS.md`, `REGISTRO.md`, `CLAUDE.md`, `GEMINI.md` | **Internos.** Fora do ar |
+| `INVENTARIO-FOTOS.md` | **Interno.** Origem e situação de cada fotografia |
+
+Ao chamar um arquivo com sufixo de versão (`?v=...`), **use o mesmo sufixo para o
+mesmo arquivo em todas as páginas**. Sufixos diferentes fazem o navegador guardar
+cópias duplicadas do mesmo recurso.
+
+---
+
+## 4. Identidade visual
+
+Definida em variáveis no topo de `public/assets/style.css`. Para mudar a identidade,
+mude os valores lá — nunca escreva cor fixa no HTML.
+
+A paleta é o **azulejo de São Luís**: o azul dos azulejos portugueses do centro
+histórico, com a telha e o barro como cor de apoio.
+
+| Variável | Valor | Uso |
+|---|---|---|
+| `--brand` | `#1f6e8c` | Azul azulejo. Botões, links, marca |
+| `--brand2` | `#3b8ca8` | Azul de apoio. **Não use em texto pequeno sobre branco** |
+| `--sand` | `#9a5e32` | Telha e barro. Rótulos e destaques |
+| `--heading` | `#0f4c47` | Títulos |
+| `--bg` | `#fafbfd` | Fundo |
+| `--card` | `#ffffff` | Superfície elevada |
+| `--soft` | `#eff4f7` | Superfície sutil |
+| `--line` | `#d8e3e8` | Divisórias |
+| `--ink` | `#17211f` | Texto |
+| `--ink2` | `#52615e` | Texto secundário |
+
+- **Larguras:** `--max` 1180 px na página institucional, `--max-doc` 820 px em
+  `/kit` e no 404, onde a leitura é corrida.
+- **Tipografia:** títulos em serifa (Georgia), texto em fonte do sistema,
+  endereços de e-mail em fonte monoespaçada. Nenhuma fonte baixada da internet.
+- **Modo escuro:** o site é **claro apenas**, por decisão de projeto. O HTML
+  declara `color-scheme: light`. Não reintroduza regras de modo escuro, e não peça
+  verificação em modo escuro: não existe.
+- **Marca:** retrato em círculo com arco de telha aberto à direita.
+  `logo-ibm-horizontal.svg` é a versão em uso. `logo-ibm-negativa.svg` existe
+  para fundo escuro e hoje fica oculta.
+- **Ícones de interface:** SVG escrito dentro da página, com `aria-hidden="true"`
+  quando decorativo. Nenhuma biblioteca de ícones.
+- **Ícones do navegador:** `favicon.svg` e os PNG de 16 e 32 px usam a marca
+  simplificada, só o anel com o arco, porque o retrato não se lê nesses tamanhos.
+  O retrato fica no `apple-touch-icon.png`, a 180 px, e no `og.png`.
+- **Prévia do link:** `og.png`, 1200×630. Ao mudar a paleta, **regere também o
+  `og.png` e o `apple-touch-icon.png`** — são imagens, não herdam as variáveis do
+  CSS, e representam o Instituto fora do site.
+
+**Acessibilidade, a preservar sempre:** link "Pular para o conteúdo", foco visível
+(`focus-visible`), `prefers-reduced-motion`, alvo de toque confortável e contraste
+de 4,5:1 para texto comum. A referência é a WCAG 2.2, nível AA. Nenhum assistente
+declara conformidade: o que se faz é testar e relatar o que foi testado.
+
+---
+
+## 5. Fotografias
+
+Antes de publicar qualquer foto, ela precisa constar do `INVENTARIO-FOTOS.md` com
+origem, data, o que mostra, quem aparece e qual a base para o uso.
+
+Três regras que não se discutem:
+
+1. **Nenhuma criança ou adolescente identificável**, em nenhuma página.
+2. **Nenhuma pessoa identificável sem autorização registrada.** Enquanto não
+   houver autorização, a foto fica fora de `public/`. Recortar a imagem para
+   deixar de fora quem aparece é solução aceitável quando o assunto da foto é a
+   obra, não a pessoa.
+3. **Legenda confere com a fonte.** Antes de escrever "antes" e "depois", compare
+   a foto com a página do portfólio de onde ela veio. Semelhança visual não basta:
+   duas fotos parecidas podem ser de lugares diferentes.
+
+Fotografia de obra pública mostra o que mudou no território. Não prova que o
+Instituto executou a obra, e a legenda não pode sugerir isso.
+
+---
+
+## 6. Regras de texto
+
+### O enquadramento institucional é o ponto mais sensível do projeto
+
+**Nunca descreva o IBM como hospital, clínica, laboratório, prestador de serviço de
+saúde ou instituição de pesquisa científica.** Programas de benefício para entidades
+sem fins lucrativos, como o Google para ONGs e o da Microsoft, avaliam a instituição
+e a atividade real, e excluem certas categorias. Descrição imprecisa atrapalha a
+análise.
+
+O caminho não é maquiar o objeto do Estatuto, que inclui saúde gratuita entre as
+finalidades. É descrever com honestidade o que o Instituto faz: educação e
+mobilização comunitária.
+
+Pelo mesmo motivo, a nota ao fim dos eixos **não sai da página**:
+
+> O IBM atua por educação e mobilização. Não presta atendimento clínico nem faz
+> pesquisa laboratorial.
+
+O termo "Saúde Única" foi retirado do site por decisão do responsável. O eixo
+correspondente chama-se **Educação Comunitária e Prevenção**. O termo permanece em
+um único lugar: a razão social do Instituto Mearim de Saúde Única e Patrimônio, que
+é outra pessoa jurídica e não pode ter o nome alterado.
+
+### Separe o que o Estatuto autoriza do que já foi feito
+
+O Estatuto autoriza abrangência nacional e um conjunto largo de finalidades. Isso é
+autorização, não realização. No site, diga onde o Instituto tem sede, o que está em
+proposta e o que já aconteceu — cada coisa com seu rótulo.
+
+Vale para parcerias: só chame de parceira a organização cuja relação esteja
+formalizada e confirmada pelo responsável.
+
+### Não prometa o que o site não entrega
+
+Enquanto um documento não estiver publicado, a página diz que ele **não está
+disponível** e encaminha ao e-mail. Não escreva que relatórios "ficam à disposição"
+antes de estarem. Não crie botão que leve a arquivo inexistente nem a página
+externa incompleta: quando o destino estiver em construção, diga isso no site.
+
+### Material educativo sobre hanseníase
+
+Toda menção ao livro ou ao aplicativo carrega o aviso:
+
+> Material educativo. Não faz diagnóstico nem substitui a avaliação do serviço de saúde.
+
+O aplicativo DES-MANCHAR está em desenvolvimento e não é oferecido pelo site.
+
+### Tom
+
+Sóbrio, claro, institucional. Frases curtas, pensadas para leitura em celular. Sem
+clichê de campanha ("transformando vidas", "realizando sonhos") e sem exagero
+publicitário. A primeira frase de cada seção diz a que ela veio.
+
+### Dados que não se inventam
+
+CNPJ, datas, endereço, nomes e números de lei são verificados na fonte, nunca
+estimados. Quando faltar o dado, deixe a lacuna marcada e avise — não preencha com
+aproximação. O mesmo vale para data de evento: data de arquivo não é data de evento.
+
+**Batista Matos (1975–2021):** jornalista e vereador de São Luís. Nome de registro
+João Batista Matos Viana Pereira. Nasceu em São Luís em 1975, estudou em escolas
+públicas da capital, foi aprovado para o curso de Comunicação Social da UFMA
+(radialismo), foi professor de inglês, trabalhou nas redações de O Estado do
+Maranhão e O Imparcial e nas rádios Mirante e FM Esperança. Atuou em movimentos
+comunitários do bairro da Alemanha e na defesa da criança. Foi eleito vereador em
+2020, tomou posse em 2021 e morreu em 31/03/2021.
+
+O portfólio é a fonte dessa biografia. Ele é memória institucional, não checagem
+independente: o que ele afirma sobre terceiros e sobre resultados de obra entra no
+site como relato, com a devida cautela. **Não acrescente fatos biográficos fora
+desta lista sem fonte**, e não transforme "aprovado no curso" em "formado", nem
+estime duração de atuação que a fonte não traz.
+
+### A página de legado é memória, não campanha
+
+A trajetória de Batista Matos está no site porque explica a origem do Instituto.
+Isso pede contenção: nada de placar eleitoral, número de votos, partido, detalhe de
+campanha ou linguagem de propaganda. A nota que separa as realizações dele das
+ações do Instituto fica **no alto da página**, não no fim.
+
+---
+
+## 7. Como trabalhamos juntos
+
+Dois assistentes atuam neste repositório: **Claude**, pela interface web, e
+**Antigravity**, no computador do responsável. O repositório é o único ponto de
+encontro. Nenhum dos dois enxerga a sessão do outro.
+
+1. **Nada vai direto para o `main`.** Toda alteração nasce em um ramo com nome
+   descritivo em português, como `ajuste-rodape-cnpj`.
+2. **Uma proposta de alteração por assunto.** Misturar temas num mesmo ramo torna a
+   revisão impossível.
+3. **Quem aprova é o responsável**, Leonardo. Nenhum assistente incorpora o próprio
+   trabalho ao `main`, publica o site, altera configuração de domínio nem envia
+   candidatura a programa de benefício.
+4. **Antes de começar:** leia `REGISTRO.md` para saber o que o outro fez por último.
+5. **Antes de terminar:** escreva em `REGISTRO.md` o que foi feito, o que ficou
+   pendente e o que o outro precisa saber.
+6. **Mensagem de commit** em português, no formato `tipo: descrição`, por exemplo
+   `fix: corrige endereço do rodapé conforme Cartão CNPJ`.
+
+Fotografia de pessoa não identificada, documento não liberado e dado não confirmado
+nunca entram num ramo enviado ao GitHub. Ramo enviado fica acessível a quem tiver o
+endereço do repositório, mesmo sem a proposta ser aprovada.
+
+### Verificação local
+
+Não há compilação nem testes automatizados. Para olhar o site:
+
+```
+python3 -m http.server 8080 --directory public
+```
+
+Confira em tela estreita e larga, teste os links do menu e a navegação por teclado.
+O site é claro apenas: não há modo escuro a conferir.
+
+---
+
+## 8. Pendências que dependem de decisão humana
+
+Estas não são tarefas de assistente. Estão aqui para que nenhum dos dois as
+"resolva" por conta própria, inventando dado.
+
+- **Cartão CNPJ.** Documento ainda não apresentado. Dele dependem três coisas: o
+  endereço do rodapé, a data de abertura e a situação cadastral.
+- **Endereço no rodapé.** O site usa o do Estatuto (Rua Dr. Carlos Macieira, 381,
+  Caratatiua). Há relato de endereço diferente em base cadastral, não confirmado em
+  documento. Vale o do Cartão CNPJ, quando emitido.
+- **Datas.** O Estatuto registra constituição em 07/08/2021. Há relato de abertura
+  de CNPJ em outra data. São eventos distintos e podem conviver; o site só afirma o
+  que estiver em documento.
+- **Situação cadastral do CNPJ.** Não verificada em fonte oficial. Base comercial
+  não é comprovante, nem para afirmar regularidade nem para afirmar irregularidade.
+  Nenhum assistente escreve no site, no registro ou em qualquer texto que o CNPJ
+  esteja inapto ou regular sem o comprovante da Receita Federal.
+- **Representação.** Quem representa o Instituto e com que poderes depende de ata de
+  eleição e posse registrada. Enquanto não houver, o site não afirma cargo nem
+  mandato de ninguém, e nenhum assistente supõe que Leonardo representa o Instituto.
+- **Art. 39, III da Lei nº 13.019/2014.** Trata de vedação à celebração de parceria
+  em certas situações de dirigente. O alcance depende do cargo, da esfera e do grau
+  de parentesco, e exige leitura de advogado junto com as demais vedações da lei.
+  Não presuma impedimento nem ausência dele.
+- **Relação com o Instituto Mearim.** A natureza do vínculo precisa ser confirmada
+  antes de o site chamar de parceria.
+- **Fotografias.** Autoria, data e autorização de uso de imagem, conforme o
+  `INVENTARIO-FOTOS.md`.
+- **Ficha do livro.** Edição, ISBN, editora e número de QR Codes a confirmar.
+- **Número de WhatsApp.** Não informado. Enquanto não houver, o site não exibe botão
+  de WhatsApp, e a nota de privacidade fala apenas em e-mail.
+- **Documentos do Kit.** Estatuto registrado, Cartão CNPJ e Apresentação
+  Institucional ainda não existem como arquivo liberado para publicação.
