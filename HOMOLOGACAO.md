@@ -17,8 +17,9 @@ Atualizado em 23/12/2026, após a revisão de prioridade 0.
 - [ ] **Fotografias.** Cada imagem no ar conferida no `INVENTARIO-FOTOS.md`:
       origem, autoria e base de uso. Nenhuma pessoa identificável sem autorização.
       Nenhuma criança ou adolescente identificável
-- [ ] **Mídia pendente fora do ar.** Ramos `pagina-de-legado` e
-      `lancamento-e-canais` apagados no GitHub
+- [ ] **Mídia pendente fora do ar.** Os ramos `pagina-de-legado` e
+      `lancamento-e-canais` guardam as fotos retiradas. Leonardo decidiu em
+      23/12 mantê-los por enquanto; a decisão volta antes de publicar
 - [ ] **Arquivos internos fora do ar.** Cloudflare Pages apontando para `public`;
       conferir por endereço direto que `AGENTS.md`, `REGISTRO.md`,
       `INVENTARIO-FOTOS.md` e este arquivo não abrem

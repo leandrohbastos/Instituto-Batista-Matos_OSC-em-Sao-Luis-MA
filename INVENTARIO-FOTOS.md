@@ -67,5 +67,6 @@ As fotografias retiradas desta versão continuam acessíveis nos ramos
 desta revisão. Ramo enviado fica ao alcance de quem souber o endereço, mesmo sem a
 proposta ter sido aprovada.
 
-Para que deixem de estar acessíveis, esses dois ramos precisam ser apagados no
-GitHub — decisão do responsável.
+Para que deixem de estar acessíveis, esses dois ramos precisariam ser apagados no
+GitHub. **Em 23/12 Leonardo decidiu mantê-los por enquanto.** Nenhum assistente os
+apaga; a decisão volta antes de o site ser publicado.

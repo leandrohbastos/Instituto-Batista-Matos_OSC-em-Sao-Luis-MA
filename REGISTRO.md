@@ -58,8 +58,11 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
       e a situação cadastral
 - [ ] Confirmar a representação do Instituto: ata de eleição e posse registrada
 - [ ] Liberar ou recusar as fotografias pendentes do `INVENTARIO-FOTOS.md`
-- [ ] Apagar no GitHub os ramos `pagina-de-legado` e `lancamento-e-canais`, que
-      carregam fotos de pessoas identificáveis retiradas desta revisão
+- [ ] Decidir sobre os ramos `pagina-de-legado` e `lancamento-e-canais`, que
+      carregam fotos de pessoas identificáveis retiradas desta revisão.
+      **Em 23/12 Leonardo decidiu mantê-los por enquanto.** Nenhum assistente os
+      apaga. Enquanto existirem, essas fotos seguem ao alcance de quem souber o
+      endereço do repositório, que é público
 - [ ] Mudar no Cloudflare Pages o diretório de saída para `public`
 
 ### Dependem do responsável — não impedem, mas limitam
