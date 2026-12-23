@@ -139,12 +139,12 @@ main:focus { outline: none; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
   min-height: 44px; padding: 10px 20px; max-width: 100%; text-align: center;
-  border: 1px solid var(--brand); border-radius: 6px;
-  background: var(--brand); color: #fff;
+  border: 1px solid var(--heading); border-radius: 6px;
+  background: var(--heading); color: #fff;
   font-weight: 600; font-size: 15px; text-decoration: none;
 }
-.btn:hover { box-shadow: 0 0 0 2px var(--brand); }
-.btn--ghost { background: transparent; color: var(--brand); }
+.btn:hover { box-shadow: 0 0 0 2px var(--heading); }
+.btn--ghost { background: transparent; color: var(--heading); }
 .btn__icon { width: 17px; height: 17px; flex-shrink: 0; }
 
 /* 7. CARTÕES E BLOCOS ------------------------------------------------------ */
