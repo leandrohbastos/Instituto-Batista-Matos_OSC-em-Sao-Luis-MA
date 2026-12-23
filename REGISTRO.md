@@ -52,11 +52,10 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 - [ ] Produzir os três documentos do Kit em PDF
 
 ### Podem ser feitas por assistente
-- [ ] Trocar o ícone de 32 px: o retrato não é legível nesse tamanho; usar só o
-      anel com o arco
-- [ ] Citar a Lei nº 13.709/2018 ao fim da nota de privacidade do rodapé
-- [ ] Unificar o sufixo de versão do favicon, hoje `?v=20261222b` em algumas
-      páginas e `?v=20261222e` em outras
+- [x] Trocar o ícone de 32 px — feito, aguardando revisão (23/12, Claude)
+- [x] Citar a Lei nº 13.709/2018 na nota de privacidade — idem
+- [x] Unificar o sufixo de versão do favicon — idem
+- [x] Regerar `og.png` e `apple-touch-icon.png` na paleta azulejo — idem
 
 ---
 
@@ -64,7 +63,22 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
-### 2026-12-23 · Claude
+### 2026-12-23 · Claude · ícones e privacidade
+
+Ramo `ajustes-icones-e-privacidade`, aguardando revisão.
+
+Achado principal, além do combinado: a identidade foi redesenhada para o azul
+azulejo de São Luís, mas `og.png` e `apple-touch-icon.png` ficaram na paleta
+verde anterior. São as duas imagens que representam o Instituto fora do site —
+a prévia do link no WhatsApp e o ícone na tela inicial do celular. Regeradas.
+
+Fica a regra, agora escrita no `AGENTS.md`: imagem não herda variável de CSS.
+Ao mexer na paleta, essas duas precisam ser refeitas à mão.
+
+O favicon passou a usar a marca simplificada, só o anel com o arco. O retrato
+tem detalhe demais para 16 px. Decisão de marca, reversível se Leonardo preferir.
+
+### 2026-12-23 · Claude · regras e registro
 
 Primeira leitura do repositório. Criei `AGENTS.md` com as regras do projeto e este
 arquivo de registro, mais `CLAUDE.md` e `GEMINI.md`, que só apontam para o

@@ -83,30 +83,44 @@ as páginas**. Sufixos diferentes fazem o navegador guardar cópias duplicadas.
 Definida em variáveis no topo de `assets/style.css`. Para mudar a identidade,
 mude os valores lá — nunca escreva cor fixa no HTML.
 
-| Variável | Claro | Escuro | Uso |
-|---|---|---|---|
-| `--brand` | `#0f4c47` | `#7fcfc5` | Verde institucional, botões |
-| `--brand2` | `#1d6b64` | `#9ddbd2` | Verde de apoio |
-| `--sand` | `#8c4a1c` | `#edb876` | Terracota: rótulos e barra das notas |
-| `--bg` | `#f8f4ec` | `#111816` | Fundo |
-| `--card` | `#ffffff` | `#1a2321` | Cartões |
-| `--line` | `#ddd5c7` | `#2e3936` | Bordas |
-| `--ink` | `#17211f` | `#eceae4` | Texto |
-| `--ink2` | `#52615e` | `#a9b5b3` | Texto secundário |
+A paleta é o **azulejo de São Luís**: o azul dos azulejos portugueses do centro
+histórico, com a telha e o barro como cor de apoio.
 
-- **Largura de leitura:** 820 px.
-- **Tipografia:** títulos em serifa (Georgia), texto em fonte do sistema. Nenhuma
-  fonte baixada da internet.
-- **Marca:** retrato em círculo com arco terracota aberto à direita. Três versões:
-  horizontal sobre claro, negativa sobre escuro, selo quadrado.
-- **Ícones:** SVG escrito dentro da página, com `aria-hidden="true"` quando
-  decorativo. Nenhuma biblioteca de ícones.
+| Variável | Valor | Uso |
+|---|---|---|
+| `--brand` | `#1f6e8c` | Azul azulejo. Botões, links, marca |
+| `--brand2` | `#3b8ca8` | Azul de apoio |
+| `--sand` | `#9a5e32` | Telha e barro. Rótulos e destaques |
+| `--heading` | `#0f4c47` | Títulos |
+| `--bg` | `#fafbfd` | Fundo |
+| `--card` | `#ffffff` | Superfície elevada |
+| `--soft` | `#eff4f7` | Superfície sutil |
+| `--line` | `#d8e3e8` | Divisórias |
+| `--ink` | `#17211f` | Texto |
+| `--ink2` | `#52615e` | Texto secundário |
 
-**Acessibilidade, a preservar sempre:** link "Pular para o conteúdo", foco visível,
-`prefers-color-scheme`, `prefers-reduced-motion`, alvo de toque de 44 px no mínimo
-e contraste mínimo de 4,5:1 para texto.
+- **Larguras:** `--max` 1180 px na página institucional, `--max-doc` 820 px em
+  `/kit` e no 404, onde a leitura é corrida.
+- **Tipografia:** títulos em serifa (Georgia), texto em fonte do sistema,
+  endereços de e-mail em fonte monoespaçada. Nenhuma fonte baixada da internet.
+- **Modo escuro:** o site é **claro apenas**, por decisão de projeto. O HTML
+  declara `color-scheme: light`. Não reintroduza regras de modo escuro sem
+  combinar antes.
+- **Marca:** retrato em círculo com arco de telha aberto à direita.
+  `logo-ibm-horizontal.svg` é a versão em uso. `logo-ibm-negativa.svg` existe
+  para fundo escuro e hoje fica oculta.
+- **Ícones de interface:** SVG escrito dentro da página, com `aria-hidden="true"`
+  quando decorativo. Nenhuma biblioteca de ícones.
+- **Ícones do navegador:** `favicon.svg` e os PNG de 16 e 32 px usam a marca
+  simplificada, só o anel com o arco, porque o retrato não se lê nesses tamanhos.
+  O retrato fica no `apple-touch-icon.png`, a 180 px, e no `og.png`.
+- **Prévia do link:** `og.png`, 1200×630. Ao mudar a paleta, **regere também o
+  `og.png` e o `apple-touch-icon.png`** — são imagens, não herdam as variáveis do
+  CSS, e representam o Instituto fora do site.
 
----
+**Acessibilidade, a preservar sempre:** link "Pular para o conteúdo", foco visível
+(`focus-visible`), `prefers-reduced-motion`, alvo de toque de 44 px no mínimo e
+contraste mínimo de 4,5:1 para texto.
 
 ## 5. Regras de texto
 
