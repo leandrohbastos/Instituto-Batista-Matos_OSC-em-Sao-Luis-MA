@@ -31,7 +31,9 @@ Atualizado em 23/12/2026, após a revisão de prioridade 0.
 
 - [ ] **Atividades e parcerias.** O que o site afirma confere com o que existe;
       relação com o Instituto Mearim definida
-- [ ] **Ficha do livro.** Edição, ISBN, editora, créditos e número de QR Codes
+- [x] **Ficha do livro.** Conferida no miolo e na capa em 23/12: ISBN
+      978-65-02-02794-3, Filos Editora, edição custeada pelos autores, um único
+      QR Code no fim do livro. Créditos de capa, revisão e ilustração conferidos
 - [ ] **Portal do livro.** O que está no ar confere com o que a página promete
 - [ ] **E-mail institucional.** Mensagem enviada e recebida, de fora da organização
 - [ ] **Instagram do Instituto** abre sem precisar de login

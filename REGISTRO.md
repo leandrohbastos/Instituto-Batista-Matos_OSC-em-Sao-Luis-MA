@@ -96,6 +96,39 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-23 · Claude · prioridade 1 da Rodada 3
+
+Mesmo ramo `revisao-pos-auditoria`. Itens da prioridade 1 que não dependiam de
+documento nem de decisão:
+
+- **Primeira dobra.** Subtítulo "Educação, cidadania e desenvolvimento
+  comunitário" sob o nome, e uma linha discreta levando ao livro e ao legado,
+  que antes só apareciam no rodapé e no meio da página.
+- **DES-MANCHAR com ficha própria.** O livro e o aplicativo deixam de ser dois
+  parágrafos parecidos. Cada um ganha etiqueta de situação: "Material pronto" e
+  "Em desenvolvimento". É a distinção que o site não pode borrar, e era o que a
+  auditoria pedia no item 7.
+- **Quem pode cooperar.** Entrou na ficha da proposta, remetendo à Lei
+  nº 13.019/2014 para a forma de adesão.
+- **Card de transparência.** Os dois cards não são mais igualados em altura. O
+  botão ficava empurrado para o fim e abria um vão no meio do card.
+
+Não foi feito, de propósito:
+
+- **Sumário recolhível** (sugerido no item 7). O sumário é alvo direto do menu:
+  quem clica em "Ver sumário" cairia num bloco fechado. Fica aberto.
+- **Imagem de atividade atual na primeira dobra** (item 6). Não existe foto de
+  atividade comprovada e autorizada. A auditoria diz que não é obrigatório
+  preencher o espaço, e foto de mandato não serve.
+
+Cuidado registrado: a primeira versão deste texto dizia "Nenhuma execução
+iniciada até esta data". Era afirmação de ausência sem comprovação, do mesmo tipo
+que a auditoria mandou tirar do kit. Trocada antes do commit.
+
+Conferido depois da mudança: contraste em todas as páginas (sem falha), larguras
+de 320 a 1280 px (sem transbordo), ordem de tabulação e foco visível, âncoras e
+links.
+
 ### 2026-12-23 · Claude · domínio do livro registrado
 
 - Leonardo confirmou que comprou `omapadapele.com.br` em nome dele, para o livro.
