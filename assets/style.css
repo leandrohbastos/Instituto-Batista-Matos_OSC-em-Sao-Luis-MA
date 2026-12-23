@@ -20,20 +20,6 @@
   --max-doc: 820px;    /* leitura de /kit e 404    */
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ink:   #e8eef2;
-    --ink2:  #a3b4be;
-    --bg:    #0f181d;
-    --card:  #17242b;
-    --soft:  #131e24;
-    --line:  #273944;
-    --brand: #79c1dc;
-    --brand2:#9cd3e7;
-    --sand:  #e6b385;
-  }
-}
-
 /* 2. BASE ------------------------------------------------------------------ */
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 7rem; }
@@ -88,10 +74,6 @@ main:focus { outline: none; }
 .brand-link { display: inline-flex; align-items: center; text-decoration: none; }
 .brand-mark { display: block; height: 42px; width: auto; }
 .brand-mark--dark { display: none; }
-@media (prefers-color-scheme: dark) {
-  .brand-mark--light { display: none; }
-  .brand-mark--dark { display: block; }
-}
 
 .nav ul {
   display: flex; flex-wrap: wrap; align-items: center; gap: 2px 14px;
@@ -162,11 +144,6 @@ main:focus { outline: none; }
 .btn:hover { box-shadow: 0 0 0 2px var(--brand); }
 .btn--ghost { background: transparent; color: var(--brand); }
 .btn__icon { width: 17px; height: 17px; flex-shrink: 0; }
-
-@media (prefers-color-scheme: dark) {
-  .btn { color: #0f181d; }
-  .btn--ghost { color: var(--brand); }
-}
 
 /* 7. CARTÕES E BLOCOS ------------------------------------------------------ */
 .card {
