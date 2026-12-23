@@ -342,3 +342,123 @@ main:focus { outline: none; }
   .brand-mark--light { display: block !important; }
   .brand-mark--dark { display: none !important; }
 }
+
+/* ==========================================================================
+   PÁGINA DE LEGADO — fotografia e movimento
+   Todo o movimento é CSS puro: nenhum JavaScript, conforme as regras do
+   projeto. Tudo aqui degrada com elegância em navegador antigo, e nada se
+   move para quem pediu menos animação no sistema.
+   ========================================================================== */
+
+/* Imagem do topo da página de legado. ---------------------------------- */
+.retrato {
+  width: 100%; max-width: 300px; height: auto;
+  border-radius: 10px; display: block;
+}
+
+/* Par antes-e-depois. No celular empilha; a partir de 620px fica lado a
+   lado, que é quando a comparação funciona de verdade. ------------------ */
+.antes-depois {
+  display: grid; gap: 12px; margin: 0 0 14px;
+}
+@media (min-width: 620px) {
+  .antes-depois { grid-template-columns: 1fr 1fr; }
+}
+.antes-depois figure { margin: 0; }
+.antes-depois img {
+  width: 100%; height: auto; display: block;
+  border-radius: 8px; border: 1px solid var(--line);
+}
+.antes-depois figcaption {
+  font-size: 13px; color: var(--ink2); margin-top: 6px;
+  text-transform: uppercase; letter-spacing: .08em; font-weight: 600;
+}
+
+/* Faixa de fotos que desliza na horizontal, com encaixe. Substitui o
+   carrossel: sem script, e o dedo faz o trabalho. ----------------------- */
+.faixa {
+  display: grid; grid-auto-flow: column; grid-auto-columns: 78%;
+  gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
+  padding-bottom: 10px; -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+@media (min-width: 620px) { .faixa { grid-auto-columns: 44%; } }
+@media (min-width: 900px) { .faixa { grid-auto-columns: 31%; } }
+.faixa figure { margin: 0; scroll-snap-align: start; }
+.faixa img {
+  width: 100%; height: auto; display: block;
+  border-radius: 8px; border: 1px solid var(--line);
+}
+.faixa figcaption { font-size: 13.5px; color: var(--ink2); margin-top: 7px; }
+
+/* Linha do tempo da trajetória. ---------------------------------------- */
+.linha { list-style: none; margin: 0; padding: 0; }
+.linha li {
+  border-left: 2px solid var(--line);
+  padding: 0 0 20px 20px; position: relative;
+}
+.linha li::before {
+  content: ""; position: absolute; left: -6px; top: 7px;
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--sand);
+}
+.linha li:last-child { border-left-color: transparent; padding-bottom: 0; }
+.linha b { display: block; color: var(--heading); }
+
+/* Nota de atribuição: separa o que é obra de Batista Matos do que é do
+   Instituto. Destaque forte de propósito. ------------------------------- */
+.atribuicao {
+  background: var(--soft); border: 1px solid var(--line);
+  border-left: 4px solid var(--sand);
+  border-radius: 8px; padding: 18px 20px; margin: 28px 0;
+  font-size: 15.5px; color: var(--ink2);
+}
+.atribuicao b { color: var(--ink); }
+
+/* Revelação suave ao rolar, acionada pela própria rolagem do navegador.
+   `animation-timeline` dispensa JavaScript. Onde não houver suporte, o
+   bloco @supports é ignorado e o conteúdo aparece normalmente. ---------- */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .revela {
+      animation: surgir linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 28%;
+    }
+    @keyframes surgir {
+      from { opacity: 0; transform: translateY(14px); }
+      to   { opacity: 1; transform: none; }
+    }
+  }
+}
+
+/* ==========================================================================
+   CANAIS DE DIVULGAÇÃO
+   Links simples para perfis externos. Nenhum conteúdo de terceiros é
+   carregado: incorporar feed do Instagram exigiria script externo, o que
+   quebraria a política de segurança e a promessa do rodapé. Link apenas.
+   ========================================================================== */
+
+.canais { margin: 0 0 6px; }
+.canais__titulo {
+  font: 600 12px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  letter-spacing: .14em; text-transform: uppercase;
+  color: var(--sand); margin: 0 0 10px;
+}
+.canais ul {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.canais a {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px;                      /* alvo de toque confortável */
+  padding: 9px 15px;
+  border: 1px solid var(--line); border-radius: 7px;
+  background: var(--card); color: var(--brand);
+  text-decoration: none; font-size: 14.5px; font-weight: 600;
+}
+.canais a:hover, .canais a:focus-visible {
+  border-color: var(--brand); background: var(--soft);
+}
+.canais svg { width: 18px; height: 18px; flex: none; }
+.canais small { display: block; font-weight: 400; color: var(--ink2); font-size: 12.5px; }
