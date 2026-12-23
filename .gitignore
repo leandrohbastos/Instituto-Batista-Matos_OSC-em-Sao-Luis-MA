@@ -11,3 +11,6 @@ desktop.ini
 # Dependências / temporários
 node_modules/
 *.log
+
+# PDFs gráficos brutos (acima do limite de 25 MiB do Cloudflare Pages)
+Livro MapadaPele M de Corte 5mm.pdf
