@@ -431,3 +431,34 @@ main:focus { outline: none; }
     }
   }
 }
+
+/* ==========================================================================
+   CANAIS DE DIVULGAÇÃO
+   Links simples para perfis externos. Nenhum conteúdo de terceiros é
+   carregado: incorporar feed do Instagram exigiria script externo, o que
+   quebraria a política de segurança e a promessa do rodapé. Link apenas.
+   ========================================================================== */
+
+.canais { margin: 0 0 6px; }
+.canais__titulo {
+  font: 600 12px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  letter-spacing: .14em; text-transform: uppercase;
+  color: var(--sand); margin: 0 0 10px;
+}
+.canais ul {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.canais a {
+  display: inline-flex; align-items: center; gap: 8px;
+  min-height: 44px;                      /* alvo de toque confortável */
+  padding: 9px 15px;
+  border: 1px solid var(--line); border-radius: 7px;
+  background: var(--card); color: var(--brand);
+  text-decoration: none; font-size: 14.5px; font-weight: 600;
+}
+.canais a:hover, .canais a:focus-visible {
+  border-color: var(--brand); background: var(--soft);
+}
+.canais svg { width: 18px; height: 18px; flex: none; }
+.canais small { display: block; font-weight: 400; color: var(--ink2); font-size: 12.5px; }
