@@ -7,17 +7,18 @@
 
 /* 1. VARIÁVEIS DE COR E MEDIDA --------------------------------------------- */
 :root {
-  --ink:     #18242b;  /* texto principal          */
-  --ink2:    #51626c;  /* texto secundário         */
-  --bg:      #fafbfd;  /* fundo luminoso           */
-  --card:    #ffffff;  /* superfície elevada       */
-  --soft:    #eff4f7;  /* superfície sutil         */
-  --line:    #d8e3e8;  /* divisórias finas         */
-  --brand:   #1f6e8c;  /* azul azulejo São Luís    */
-  --brand2:  #3b8ca8;  /* azul apoio               */
-  --sand:    #9a5e32;  /* telha/barro suave        */
-  --max:     1180px;   /* largura máxima desktop   */
-  --max-doc: 820px;    /* leitura de /kit e 404    */
+  --ink:     #17211f;  /* texto principal (verde original)  */
+  --ink2:    #52615e;  /* texto secundário (verde original) */
+  --heading: #0f4c47;  /* títulos (verde institucional)     */
+  --bg:      #fafbfd;  /* fundo luminoso                    */
+  --card:    #ffffff;  /* superfície elevada                */
+  --soft:    #eff4f7;  /* superfície sutil                  */
+  --line:    #d8e3e8;  /* divisórias finas                  */
+  --brand:   #1f6e8c;  /* azul azulejo São Luís             */
+  --brand2:  #3b8ca8;  /* azul apoio                        */
+  --sand:    #9a5e32;  /* telha/barro suave                 */
+  --max:     1180px;   /* largura máxima desktop            */
+  --max-doc: 820px;    /* leitura de /kit e 404             */
 }
 
 /* 2. BASE ------------------------------------------------------------------ */
@@ -39,6 +40,7 @@ h1, h2, h3, h4 {
   font-weight: 600;
   line-height: 1.22;
   letter-spacing: -.012em;
+  color: var(--heading);
   margin: 0;
 }
 
@@ -155,8 +157,8 @@ main:focus { outline: none; }
 .card--compact { padding: 18px; }
 .card--soft { background: var(--soft); padding: 16px; }
 .card h3 { font-size: 18px; margin-bottom: 8px; }
-.card h4 { font-size: 15.5px; margin-bottom: 6px; color: var(--brand); }
-.card--compact h3 { color: var(--brand); font-size: 16.5px; margin-bottom: 6px; }
+.card h4 { font-size: 15.5px; margin-bottom: 6px; color: var(--heading); }
+.card--compact h3 { color: var(--heading); font-size: 16.5px; margin-bottom: 6px; }
 .card--compact p, .card--soft p { font-size: 14.5px; color: var(--ink2); line-height: 1.55; }
 
 /* Missão / Visão / Valores */
@@ -182,7 +184,7 @@ main:focus { outline: none; }
   background: var(--soft); border: 1px solid var(--line);
   border-radius: 6px; padding: 16px;
 }
-.solution-split__item h4 { font-size: 15.5px; color: var(--ink); margin-bottom: 6px; }
+.solution-split__item h4 { font-size: 15.5px; color: var(--heading); margin-bottom: 6px; }
 .solution-split__item p { font-size: 14.5px; color: var(--ink2); line-height: 1.55; }
 
 .proposal-meta-grid { display: grid; grid-template-columns: 1fr; gap: 12px 20px; font-size: 14.5px; color: var(--ink2); }
