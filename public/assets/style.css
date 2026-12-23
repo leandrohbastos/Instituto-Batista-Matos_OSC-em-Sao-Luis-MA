@@ -374,22 +374,17 @@ main:focus { outline: none; }
   text-transform: uppercase; letter-spacing: .08em; font-weight: 600;
 }
 
-/* Faixa de fotos que desliza na horizontal, com encaixe. Substitui o
-   carrossel: sem script, e o dedo faz o trabalho. ----------------------- */
-.faixa {
-  display: grid; grid-auto-flow: column; grid-auto-columns: 78%;
-  gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory;
-  padding-bottom: 10px; -webkit-overflow-scrolling: touch;
-  scrollbar-width: thin;
-}
-@media (min-width: 620px) { .faixa { grid-auto-columns: 44%; } }
-@media (min-width: 900px) { .faixa { grid-auto-columns: 31%; } }
-.faixa figure { margin: 0; scroll-snap-align: start; }
-.faixa img {
+/* Fotografia isolada, quando não há par de comparação. Substituiu a tira
+   horizontal deslizante, que exigia arrastar e não oferecia alternativa por
+   teclado. ------------------------------------------------------------- */
+.foto-solo { margin: 0 0 14px; max-width: 560px; }
+.foto-solo img {
   width: 100%; height: auto; display: block;
   border-radius: 8px; border: 1px solid var(--line);
 }
-.faixa figcaption { font-size: 13.5px; color: var(--ink2); margin-top: 7px; }
+.foto-solo figcaption {
+  font-size: 13.5px; color: var(--ink2); margin-top: 7px;
+}
 
 /* Linha do tempo da trajetória. ---------------------------------------- */
 .linha { list-style: none; margin: 0; padding: 0; }
