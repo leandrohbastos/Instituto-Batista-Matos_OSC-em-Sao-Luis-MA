@@ -7,30 +7,30 @@
 
 /* 1. VARIÁVEIS DE COR E MEDIDA --------------------------------------------- */
 :root {
-  --ink:     #17211f;  /* texto principal          */
-  --ink2:    #52615e;  /* texto secundário         */
-  --bg:      #f8f4ec;  /* fundo creme/areia        */
+  --ink:     #18242b;  /* texto principal          */
+  --ink2:    #51626c;  /* texto secundário         */
+  --bg:      #fafbfd;  /* fundo luminoso           */
   --card:    #ffffff;  /* superfície elevada       */
-  --soft:    #f1ece1;  /* superfície sutil         */
-  --line:    #ddd5c7;  /* divisórias finas         */
-  --brand:   #0f4c47;  /* verde petróleo           */
-  --brand2:  #1d6b64;  /* verde apoio              */
-  --sand:    #8c4a1c;  /* ocre terroso / rótulos   */
+  --soft:    #eff4f7;  /* superfície sutil         */
+  --line:    #d8e3e8;  /* divisórias finas         */
+  --brand:   #1f6e8c;  /* azul azulejo São Luís    */
+  --brand2:  #3b8ca8;  /* azul apoio               */
+  --sand:    #9a5e32;  /* telha/barro suave        */
   --max:     1180px;   /* largura máxima desktop   */
   --max-doc: 820px;    /* leitura de /kit e 404    */
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --ink:   #eceae4;
-    --ink2:  #a9b5b3;
-    --bg:    #111816;
-    --card:  #1a2321;
-    --soft:  #161f1d;
-    --line:  #2e3936;
-    --brand: #7fcfc5;
-    --brand2:#9ddbd2;
-    --sand:  #edb876;
+    --ink:   #e8eef2;
+    --ink2:  #a3b4be;
+    --bg:    #0f181d;
+    --card:  #17242b;
+    --soft:  #131e24;
+    --line:  #273944;
+    --brand: #79c1dc;
+    --brand2:#9cd3e7;
+    --sand:  #e6b385;
   }
 }
 
@@ -164,7 +164,7 @@ main:focus { outline: none; }
 .btn__icon { width: 17px; height: 17px; flex-shrink: 0; }
 
 @media (prefers-color-scheme: dark) {
-  .btn { color: #111816; }
+  .btn { color: #0f181d; }
   .btn--ghost { color: var(--brand); }
 }
 
