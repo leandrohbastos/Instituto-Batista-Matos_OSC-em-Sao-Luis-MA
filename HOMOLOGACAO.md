@@ -38,25 +38,30 @@ Atualizado em 23/12/2026, após a revisão de prioridade 0.
       HTTP 404, não 200
 - [ ] **Cabeçalhos.** Política de segurança, HTTPS e TLS conferidos no site no ar
 
-## Técnico — feito nesta revisão
+## Técnico — verificado
 
 - [x] Sem JavaScript, sem recurso carregado de terceiro, sem atributo `style`
 - [x] Todas as imagens com texto alternativo e dimensão declarada
 - [x] Nenhuma âncora quebrada, nenhuma imagem faltando
-- [x] Sem transbordo horizontal em 390 px e em 1280 px
 - [x] Sufixo de versão unificado por recurso
 - [x] `robots.txt` e `noindex` coerentes entre si
+- [x] **Contraste.** Todo texto renderizado medido contra o fundo real nas seis
+      páginas. Nenhuma falha
+- [x] **Conteúdo sempre visível.** Blocos que surgem ao rolar aparecem inteiros na
+      impressão e onde a animação não roda
+- [x] **Larguras.** 320, 390, 620, 768, 900 e 1280 px, sem transbordo horizontal
+- [x] **Âncoras.** Nenhuma encoberta pelo cabeçalho, em nenhuma largura
+- [x] **Teclado.** Ordem de tabulação na sequência visual, foco visível em todos
+      os itens
+- [x] **Alvos de toque.** Links isolados com 44 px. Links dentro de frase ficam
+      como estão, pela exceção da WCAG 2.2
 
 ## Técnico — ainda aberto
 
-- [ ] **Contraste.** `.eyebrow--brand` está em cerca de 3,8:1 sobre branco, abaixo
-      do mínimo de 4,5:1 para texto comum
-- [ ] **Blocos que começam invisíveis.** `.revela` usa opacidade zero até a
-      rolagem. Garantir que o conteúdo apareça sempre, inclusive na impressão
-- [ ] **Larguras e zoom.** 320, 390, 620, 768, 900 e 1280 px, com zoom de 200%
-- [ ] **Teclado e leitor de tela.** Ordem de navegação, foco visível e topo fixo
-      que não encubra âncora nem foco
+- [ ] **Leitor de tela.** Não dá para testar daqui
 - [ ] **Aparelho real.** Pelo menos dois, um Android e um iPhone
+- [ ] **Zoom de 200% no navegador.** Conferido por largura equivalente, não pelo
+      zoom de verdade
 
 ## Revisão humana
 

@@ -63,9 +63,15 @@ main:focus { outline: none; }
 .skip-link:focus { transform: translateY(0); }
 
 .site-header {
-  position: sticky; top: 0; z-index: 20;
+  position: static;
   background: var(--bg);
   border-bottom: 1px solid var(--line);
+}
+/* Grudado no topo só onde cabe numa linha. Em tela estreita o cabeçalho
+   quebra em duas ou três linhas e chegava a ocupar perto de um quinto do
+   visor do celular em toda rolagem. A volta ao topo fica no rodapé. ----- */
+@media (min-width: 620px) {
+  .site-header { position: sticky; top: 0; z-index: 20; }
 }
 .site-header__inner {
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
@@ -113,7 +119,10 @@ main:focus { outline: none; }
   letter-spacing: .12em; text-transform: uppercase;
   color: var(--sand); margin: 0;
 }
-.eyebrow--brand { color: var(--brand2); }
+/* O azul de apoio da-se cerca de 3,8:1 sobre branco, abaixo dos 4,5:1 que a
+   WCAG 2.2 pede para texto comum. Este rotulo e pequeno e em caixa alta, entao
+   usa o azul principal, que da 5,7:1. ----------------------------------- */
+.eyebrow--brand { color: var(--brand); }
 
 .fact-list {
   list-style: none; margin: 6px 0 0; padding: 12px 0 0;
@@ -411,19 +420,33 @@ main:focus { outline: none; }
 .atribuicao b { color: var(--ink); }
 
 /* Revelação suave ao rolar, acionada pela própria rolagem do navegador.
-   `animation-timeline` dispensa JavaScript. Onde não houver suporte, o
-   bloco @supports é ignorado e o conteúdo aparece normalmente. ---------- */
+   `animation-timeline` dispensa JavaScript.
+
+   Cuidado deliberado: a animação parte de opacidade zero. Se ela não rodasse,
+   o conteúdo sumiria em vez de simplesmente não se mover. Por isso vale só
+   para tela, termina cedo no percurso, e há uma regra de impressão logo
+   abaixo que devolve o conteúdo. Onde não houver suporte, o bloco @supports é
+   ignorado e o conteúdo aparece normalmente. --------------------------- */
 @supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
+  @media screen and (prefers-reduced-motion: no-preference) {
     .revela {
       animation: surgir linear both;
       animation-timeline: view();
-      animation-range: entry 10% cover 28%;
+      animation-range: entry 5% cover 20%;
     }
     @keyframes surgir {
       from { opacity: 0; transform: translateY(14px); }
       to   { opacity: 1; transform: none; }
     }
+  }
+}
+
+/* Rede de segurança: na impressão o conteúdo aparece sempre, inteiro. */
+@media print {
+  .revela {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
 
@@ -457,3 +480,33 @@ main:focus { outline: none; }
 }
 .canais svg { width: 18px; height: 18px; flex: none; }
 .canais small { display: block; font-weight: 400; color: var(--ink2); font-size: 12.5px; }
+
+/* ==========================================================================
+   ALVOS DE TOQUE E RODAPÉ DE PÁGINAS
+   Link isolado — voltar, ir ao topo, lista de páginas — recebe altura de
+   toque confortável. Link dentro de frase fica como está: a WCAG 2.2 o
+   excetua do tamanho mínimo, e aumentá-lo quebraria o ritmo do parágrafo.
+   ========================================================================== */
+.back-top a, a.toque, .paginas a, .mono-email a {
+  display: inline-flex; align-items: center; min-height: 44px;
+}
+.paginas { margin: 0 0 4px; }
+.paginas ul {
+  list-style: none; margin: 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 0 20px;
+}
+.paginas a { font-size: 14.5px; }
+
+/* Caminhos de contato por público. Sem formulário: cada item é um e-mail com
+   o assunto já preenchido. ---------------------------------------------- */
+.contato-lista { list-style: none; margin: 12px 0 14px; padding: 0; }
+.contato-lista li { border-top: 1px solid var(--line); }
+.contato-lista a {
+  display: block; padding: 11px 0 10px;
+  font-weight: 600; text-decoration: none; color: var(--brand);
+}
+.contato-lista a:hover { text-decoration: underline; }
+.contato-lista small {
+  display: block; font-weight: 400; color: var(--ink2);
+  font-size: 13px; margin-top: 2px;
+}

@@ -74,25 +74,68 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 ### Podem ser feitas por assistente — ainda abertas
 
-Vieram da auditoria independente de 23/12 e **não foram feitas nesta rodada**, que
-tratou só da prioridade 0.
+- [ ] Enxugar a página de legado, que segue longa no celular (prioridade 2)
+- [ ] Preparar estrutura estática de iniciativas e notícias com data e situação
+      real, quando houver material confiável (prioridade 2)
+- [ ] Plano de manutenção: quem aprova publicação, atualiza documentos e revisa
+      links (prioridade 2)
 
-- [ ] Contraste: `.eyebrow--brand` usa `--brand2` (#3b8ca8), que dá cerca de 3,8:1
-      sobre branco, abaixo dos 4,5:1 de texto comum. Trocar por `--brand` (#1f6e8c)
-      e conferir os demais estados
-- [ ] Blocos com `.revela` começam invisíveis e só aparecem com a rolagem. Se a
-      animação não rodar, o conteúdo some. Garantir que o conteúdo apareça sempre,
-      inclusive na impressão
-- [ ] Testar em 320, 390, 620, 768, 900 e 1280 px, com zoom de 200%, navegação por
-      teclado e leitor de tela. O topo fixo pode encobrir âncora e foco
-- [ ] Enxugar a página de legado, que está longa no celular
-- [ ] Revisar o menu e os caminhos de contato por público
+### Só dá para testar com o site no ar ou em aparelho real
+
+- [ ] Leitor de tela e dois aparelhos, um Android e um iPhone
+- [ ] Código HTTP 404 em endereço inexistente
+- [ ] Envio e recebimento do e-mail institucional
+- [ ] Cabeçalhos de segurança, HTTPS e TLS no domínio
 
 ---
 
 ## Histórico
 
 Mais recente primeiro.
+
+### 2026-12-23 · Claude · prioridade 1: acessibilidade, navegação e testes
+
+Mesmo ramo `revisao-pos-auditoria`, acrescentado à proposta #6.
+
+**Contraste.** Medi o contraste de todo texto renderizado contra o fundo real, nas
+seis páginas. Uma única falha, a mesma que a auditoria apontou: o rótulo
+`.eyebrow--brand` usava o azul de apoio, 3,8:1 sobre branco. Passou para o azul
+principal, 5,7:1. Depois da troca, nenhuma falha.
+
+**Conteúdo que podia sumir.** Os blocos com `.revela` partem de opacidade zero e só
+aparecem com a rolagem. Se a animação não rodasse, o conteúdo desapareceria em vez
+de apenas não se mover. A animação agora vale só para tela, termina mais cedo no
+percurso, e há uma regra de impressão que devolve o conteúdo. Conferido: na
+impressão a opacidade é 1.
+
+**Topo fixo.** No celular o cabeçalho ocupava de 111 a 153 px — perto de um quinto
+do visor, em toda rolagem. Agora ele só gruda no topo a partir de 620 px. Abaixo
+disso rola junto com a página, e a volta ao topo fica no rodapé.
+
+**Menu.** De seis itens para quatro: Instituto, Propostas, Transparência, Contato.
+Eixos e Rede continuam no site, alcançados pela rolagem. O cabeçalho encolheu de
+153 px para 111 px em 390 px de largura.
+
+**Primeira dobra.** O botão principal passou a ser "Propor parceria", que é o que
+se espera de um gestor que chega ao site. "Conhecer propostas" ficou em segundo.
+
+**Contato por público.** Três caminhos, cada um com o assunto do e-mail já
+preenchido: gestor público ou secretaria, empresa ou escola, documentos
+institucionais. Sem formulário, como manda a política de segurança.
+
+**Rodapé.** Lista das outras páginas do site, porque Livro e Legado saíram do menu.
+
+**Alvos de toque.** Link isolado — voltar, ir ao topo, lista de páginas, endereço
+de e-mail em linha própria — passou a ter 44 px de altura. Link dentro de frase
+ficou como estava: a WCAG 2.2 o excetua, e aumentá-lo quebraria o parágrafo.
+
+**Testes feitos.** Em 320, 390, 620, 768, 900 e 1280 px: nenhum transbordo
+horizontal em nenhuma página. Nenhuma âncora encoberta pelo cabeçalho. Ordem de
+tabulação na sequência visual, com foco visível em todos os itens. Todos os links
+internos, âncoras e imagens resolvem.
+
+**O que não dá para testar daqui:** leitor de tela, aparelho real, código HTTP 404,
+envio de e-mail e cabeçalhos no domínio. Estão listados nas pendências.
 
 ### 2026-12-23 · Claude · revisão após auditoria independente (prioridade 0)
 
