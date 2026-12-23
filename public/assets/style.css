@@ -422,11 +422,11 @@ main:focus { outline: none; }
 /* Revelação suave ao rolar, acionada pela própria rolagem do navegador.
    `animation-timeline` dispensa JavaScript.
 
-   Cuidado deliberado: a animação parte de opacidade zero. Se ela não rodasse,
-   o conteúdo sumiria em vez de simplesmente não se mover. Por isso vale só
-   para tela, termina cedo no percurso, e há uma regra de impressão logo
-   abaixo que devolve o conteúdo. Onde não houver suporte, o bloco @supports é
-   ignorado e o conteúdo aparece normalmente. --------------------------- */
+   A animação move, e só move. Não mexe em opacidade de propósito: quando um
+   bloco parte de opacidade zero, qualquer falha na linha do tempo — navegador
+   que reconhece a propriedade mas não aplica, impressão, leitor que percorre a
+   página sem rolar — deixa o conteúdo invisível em vez de apenas parado. Aqui
+   o pior caso é o texto não deslizar. --------------------------------- */
 @supports (animation-timeline: view()) {
   @media screen and (prefers-reduced-motion: no-preference) {
     .revela {
@@ -435,19 +435,14 @@ main:focus { outline: none; }
       animation-range: entry 5% cover 20%;
     }
     @keyframes surgir {
-      from { opacity: 0; transform: translateY(14px); }
-      to   { opacity: 1; transform: none; }
+      from { transform: translateY(14px); }
+      to   { transform: none; }
     }
   }
 }
 
-/* Rede de segurança: na impressão o conteúdo aparece sempre, inteiro. */
 @media print {
-  .revela {
-    animation: none !important;
-    opacity: 1 !important;
-    transform: none !important;
-  }
+  .revela { animation: none !important; transform: none !important; }
 }
 
 /* ==========================================================================
