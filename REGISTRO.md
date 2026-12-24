@@ -96,6 +96,25 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · conjunto de ações de Janeiro Roxo 2027 para auditoria
+
+- Documento com treze ações possíveis, para o responsável auditar com ChatGPT e
+  Gemini: https://claude.ai/artifact/Hau8Nf9XQAgEqvpb7UAEyy
+- Códigos T (território), C (comunicação), I (institucional), R (registro), para
+  as três auditorias se referirem às mesmas ações. Traz critérios de pontuação e
+  método de comparação, para convergirem em vez de cada uma trazer lista nova.
+- **Restrição que derruba o óbvio:** janeiro é férias escolares, e o método do
+  livro é escolar. Quem trabalha em janeiro são agentes comunitários de saúde,
+  equipes de unidade básica e secretarias. Anotar para não propor oficina em
+  escola em janeiro.
+- **Critério de escolha registrado:** o IBM não tem atuação própria registrada, e
+  o art. 33 exige experiência prévia de quem assina. Por isso uma ação pequena com
+  lista de presença e foto datada vale mais que três grandes sem registro. A ação
+  R1, o relatório, é a recomendação principal.
+- O documento repete as regras de atribuição e enquadramento como limite também
+  **para o que os auditores propuserem** — inclusive a proibição de triagem,
+  exame ou busca ativa de caso, que seria atendimento e cabe ao município.
+
 ### 2026-12-24 · Claude · imagens sumidas na prévia: era o sufixo `?v=`
 
 - O responsável relatou que as imagens novas não apareciam na prévia. Eram
