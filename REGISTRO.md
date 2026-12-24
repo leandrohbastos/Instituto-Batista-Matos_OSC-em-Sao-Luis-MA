@@ -96,6 +96,27 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · estatuto do Instituto Mearim conferido
+
+- O responsável enviou o estatuto registrado. **O Instituto Mearim está
+  juridicamente constituído**, ao contrário do que eu havia suposto: estatuto de
+  30/03/2026, registrado no 2º Ofício Extrajudicial de Arari em 29/04/2026, livro
+  A-29, registro nº 2460. Falta o CNPJ, não a existência jurídica.
+- O card do Mearim, na seção Atuação em rede, passa a dizer o que ele é:
+  associação civil sem fins econômicos constituída em 2026, com atuação em saúde
+  pública, educação, cultura e salvaguarda patrimonial.
+- **Descoberta que muda o entendimento do arranjo:** o obstáculo de fundo não é só
+  o CNPJ, é o **tempo de existência** exigido para parcerias do MROSC, comprovado
+  por cadastro ativo no CNPJ. O Mearim é de 2026. O IBM é de 2021. Por isso o IBM
+  é quem pode assinar. Anotado no `AGENTS.md`, porque é uma explicação legítima e
+  defensável diante de um parecerista.
+- **Leonardo assina o estatuto do Mearim como Presidente da Diretoria Executiva.**
+  Anotado, com a ressalva de que isso nada diz sobre a representação do IBM, que
+  segue pendente, e com o encaminhamento ao advogado caso ele dirija as duas.
+- **Alerta de dado pessoal:** o estatuto registrado do Mearim traz o CPF do
+  presidente. O arquivo não entrou no repositório e não pode entrar. Conferido:
+  não há CPF em nenhum arquivo do repositório.
+
 ### 2026-12-24 · Claude · correção de atribuição entre IBM e Instituto Mearim
 
 - O responsável esclareceu o arranjo: o **Instituto Mearim articula** as ações e

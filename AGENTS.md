@@ -352,11 +352,32 @@ Três consequências para o texto do site:
   declarações e prêmios costumam servir), e se a **atuação em rede** prevista na
   própria lei resolve o caso, com uma OSC celebrante e outra executante não
   celebrante.
-- **Situação jurídica do Instituto Mearim.** Falta saber se ele existe como
-  associação com estatuto e ata e só aguarda o CNPJ, ou se ainda não foi
-  constituído. Disso depende se o site pode manter o card que o apresenta como
-  "organização independente", ao lado do IBM. Enquanto não se souber, o card fica
-  como está, mas isso precisa ser confirmado antes de o site ir ao ar.
+- **Situação jurídica do Instituto Mearim — resolvido em 24/12/2026.** Ele **está
+  constituído**. Estatuto assinado em Arari – MA em 30/03/2026 e registrado no
+  Cartório do 2º Ofício Extrajudicial de Arari, Registro Civil de Pessoas
+  Jurídicas, livro A-29, registro nº 2460, protocolo nº 1651, em 29/04/2026.
+  Associação civil sem fins econômicos, natureza de OSC, sede provisória em Arari,
+  finalidades de saúde pública, educação, cultura, pesquisa científica e
+  salvaguarda patrimonial. O que falta é o CNPJ, não a existência jurídica. O card
+  do site pode apresentá-lo como associação constituída em 2026.
+- **Tempo de existência, e por que o arranjo faz sentido.** Além do CNPJ, as
+  parcerias do MROSC exigem tempo mínimo de existência comprovado por cadastro
+  ativo no CNPJ: na esfera federal são três anos, nos estados costumam ser dois, e
+  cada município fixa o seu. O Mearim é de 2026. Mesmo com CNPJ amanhã, levaria
+  anos para cumprir esse requisito sozinho. O IBM, constituído em 07/08/2021, já
+  tem o tempo. **É esse o motivo de fundo do arranjo**, e não só o CNPJ. Vale
+  registrar porque é uma razão legítima e explicável a um parecerista.
+- **Leonardo preside o Instituto Mearim.** Ele assina o estatuto como Presidente da
+  Diretoria Executiva. **Isso não diz nada sobre o IBM**: a pendência de
+  representação do IBM, acima, continua aberta. Mas se ele ocupar cargo de direção
+  nas duas, isso precisa ser olhado por advogado junto com o art. 39 da Lei
+  nº 13.019/2014 e com a política de conflito de interesses que o próprio estatuto
+  do Mearim prevê no art. 27. Não presumir impedimento nem ausência dele.
+- **CPF no estatuto do Mearim.** O documento registrado traz o CPF do presidente.
+  **Esse arquivo não pode ir para `public/`**, nem para o Kit, nem para o
+  repositório. Se um dia o estatuto do Mearim for publicado, é preciso versão sem
+  dado pessoal. A mesma regra vale para o estatuto do IBM. Conferido em 24/12/2026:
+  nenhum CPF está no repositório.
 - **A lei de Arari — resolvido em 24/12/2026.** É a **Lei Municipal nº 143, de 25
   de setembro de 2023**, de Arari – MA: "Estabelece Diretrizes para Implementação
   do Programa de Orientação, Conscientização, Prevenção e Combate da Hanseníase no
