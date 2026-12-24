@@ -1,29 +1,18 @@
 # Regras do Workspace — Instituto Batista Matos
 
-## Arquitetura e Stack
-- **Tipo:** Site institucional estático (JAMstack) para **Cloudflare Pages**.
-- **Stack:** HTML5 semântico + CSS3 puro (`assets/style.css`) + SVGs/PNGs otimizados. Zero JavaScript, zero build step, zero framework, zero dependências externas.
-- **Publicação:** Raiz do repositório (`.`) como diretório de saída no Cloudflare Pages.
+As regras deste projeto foram unificadas em **`AGENTS.md`**, na raiz do repositório,
+para que Claude e Antigravity sigam a mesma fonte. Antes havia duas listas quase
+iguais, e uma delas ficaria desatualizada.
 
-## Estrutura de Arquivos
-- `index.html` — página única institucional.
-- `kit/index.html` — página de documentos institucionais (`/kit/`).
-- `assets/style.css` — folha de estilo única (mobile-first, dark mode automático, print CSS).
-- `assets/logo-ibm-horizontal.svg` / `assets/logo-ibm-negativa.svg` — logos (light/dark).
-- `favicon.svg`, `favicon-32x32.png`, `apple-touch-icon.png`, `og.png` (1200×630) — ícones e Open Graph na raiz.
+Leia `../AGENTS.md`. O andamento do trabalho fica em `../REGISTRO.md`.
 
-## Convenções e Restrições
-- **Proibido:** servidores contínuos (Node/Python/PHP/Ruby), Docker, bancos locais, upload de arquivos local, CDNs/fontes/scripts de terceiros desnecessários.
-- **Caminhos:** relativos (`assets/...` na raiz, `../assets/...` em subpastas) ou absolutos a partir da raiz.
-- **Segurança:** manter `_headers` (CSP, HSTS, `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy`) quando criado; remover metadados/comentários internos antes de deploy.
-- **Performance:** manter repo leve (<25 MB), imagens em WebP/SVG/PNG otimizados, ícones SVG inline.
-- **Acessibilidade:** preservar `skip-link`, `focus-visible`, `prefers-color-scheme`, `prefers-reduced-motion`, alvos de toque ≥44px e contraste WCAG AA+.
+Este arquivo guarda apenas o que for específico do Antigravity.
 
-## Verificação Local
-- Não há pipeline de build/testes npm. Servir estático localmente para QA visual:
-  - `npx --yes serve .` ou `python -m http.server 8080`
-- Checar dimensões de assets, links internos/âncoras e headers após deploy no Cloudflare Pages.
+## Específico do Antigravity
 
-## MCPs Recomendados
-- `playwright` — QA visual/responsivo (mobile/desktop/dark mode/print) e checagem de links.
-- `context7` — apenas se adicionar libs/APIs externas futuramente.
+- **O site fica em `public/`.** É esse o diretório publicado. Arquivos de regra,
+  registro e trabalho ficam fora dele, de propósito.
+- **Verificação visual local:** `npx --yes serve public` ou
+  `python3 -m http.server 8080 --directory public`.
+- **Extensões úteis:** `playwright`, para conferir aparência em diferentes tamanhos
+  de tela e para checar links. O site é claro apenas: não há modo escuro a conferir.
