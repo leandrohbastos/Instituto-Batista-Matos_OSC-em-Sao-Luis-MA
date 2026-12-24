@@ -105,9 +105,15 @@ Mais recente primeiro.
   à janela, na chuva. Sai `ilustracao-abertura-livro.webp`.
 - Lição anotada no `INVENTARIO-FOTOS.md`: comparar a ilustração com a capa antes
   de publicar. Semelhança não basta; aqui era identidade.
-- Pendente com o responsável: fotografia dele com Pedro Neto. Leonardo autorizou a
-  própria imagem, mas a de Pedro Neto é dele, e precisa de autorização registrada
-  antes de a foto entrar em `public/` ou na prévia, que é pública.
+- Pendente com o responsável: fotografia dele com Pedro Neto. Procurei na pasta do
+  Drive com 25 fotos do lançamento de 11/12/2026. **Não há foto só dos dois.** Nas
+  duas em que ambos aparecem há mais gente: uma diante do banner, com uma terceira
+  pessoa no meio, e a mesa de abertura, com cinco pessoas.
+- Três autorizações faltam antes de qualquer uma entrar em `public/` ou na prévia,
+  que é pública: a de Pedro Neto, a das demais pessoas retratadas e a do fotógrafo.
+  As fotos são de produção profissional, e o crédito de autoria é obrigatório no
+  `INVENTARIO-FOTOS.md`. Leonardo autoriza a própria imagem, não a dos outros.
+- As fotos **não** foram copiadas para o repositório.
 
 ### 2026-12-23 · Claude · prioridade 1 da Rodada 3
 
