@@ -96,6 +96,26 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · kit de registro de Janeiro Roxo pronto
+
+- Três formulários para imprimir antes de 04/01/2027, conforme o Plano-Mestre:
+  lista de presença, termo de entrega de exemplares e autorização de uso de
+  imagem. https://claude.ai/artifact/7irb9hYcvZDz2gjh4Z3ZHf
+- A **lista de presença** traz a declaração de atuação que separa o papel de autor
+  e articulador do contrato de prestação de serviços de saúde com o município.
+  Sem ela no papel, uma atividade educativa na rede pode ser lida depois como hora
+  contratada ou como atendimento.
+- O **termo de entrega** exige carimbo da unidade. Assinatura sozinha prova que
+  alguém recebeu; o carimbo prova que uma unidade pública recebeu.
+- A **autorização de imagem** é só para maiores de 18 anos, de propósito: a regra
+  de nenhuma criança ou adolescente identificável continua valendo.
+- **Regra registrada sobre a guarda:** os formulários preenchidos têm dado pessoal
+  de terceiros e **nunca entram no repositório**, nem fora de `public/`. O que pode
+  ser publicado é o relatório consolidado sem os anexos, com data, local, tipo de
+  atividade e número de participantes.
+- O modelo do relatório consolidado não foi feito ainda: só faz sentido quando
+  houver atividade para relatar.
+
 ### 2026-12-24 · Claude · leitura do Plano-Mestre auditado e correção do art. 33
 
 - O responsável enviou o **Plano-Mestre Intermunicipal de Janeiro Roxo 2027**,
