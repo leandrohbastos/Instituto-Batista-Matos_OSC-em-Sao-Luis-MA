@@ -96,6 +96,30 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · datas corrigidas e novos fatos do livro
+
+- **Correção de data.** As legendas diziam 4 e 5 de **novembro**. Os materiais dos
+  próprios eventos dizem **dezembro**: o cartaz da sessão solene da ALAC marca
+  04/12/26, 19h, no Colégio Arariense, e a publicação da Academia Vitoriense de
+  12/12 diz "no último dia 5, à noite". Bate com as fotos, que chegaram ao Drive
+  em 11 e 12 de dezembro. O responsável havia informado novembro de memória.
+- **Nomes completos das instituições**, agora com fonte: Academia Arariense de
+  Letras, Artes e Ciências (cartaz) e Academia Vitoriense — Instituto de
+  Literatura, História e Geografia, Artes e Ciências (publicação da própria
+  academia). O auditório é o Padre Sergio Ielmetti, do Instituto Nossa Senhora de
+  Nazaré.
+- **São Luís datado.** A 19ª Feira do Livro de São Luís foi de 18 a 27 de setembro
+  de 2026, na Praça Maria Aragão, com Humberto de Campos como patrono. A legenda
+  diz "setembro de 2026" porque o dia exato do lançamento ainda não foi informado.
+- **Entra uma linha nova:** a obra foi apresentada em 25/11/2026 no Diálogos pela
+  Baixada, programa da UFMA no campus do Bacanga, com transmissão pela
+  universidade. Fonte: o cartaz do programa.
+- **Não entrou, e depende do responsável:** a implantação do Comitê Gestor do
+  Programa Municipal de Enfrentamento da Hanseníase em Arari. É o fato mais forte
+  do conjunto para o diálogo com o poder público, mas antes é preciso saber a data,
+  qual o papel do Instituto e dos autores nisso, e se o comitê já está formalizado
+  em ato municipal. Enquanto não houver, o site não cita.
+
 ### 2026-12-24 · Claude · seção de lançamentos na página do livro
 
 - Entra a seção **Lançamentos** em `/livro/`, com três fotos, uma por cidade, e a

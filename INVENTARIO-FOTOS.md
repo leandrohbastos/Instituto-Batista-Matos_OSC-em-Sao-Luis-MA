@@ -74,14 +74,22 @@ conferidos por ele antes de o site ir ao ar.
 
 | Arquivo | Origem | O que mostra | Base para o uso |
 |---|---|---|---|
-| `lancamento-arari.webp` | Lançamento em Arari, 04/11/2026 | Quatro pessoas diante do banner da obra, duas com medalha da academia | Autorização informada pelo responsável, 24/12/2026 |
-| `lancamento-vitoria-academia.webp` | Lançamento em Vitória do Mearim, 05/11/2026 | Três pessoas diante do banner, uma segurando o exemplar | Autorização informada pelo responsável, 24/12/2026 |
-| `lancamento-sao-luis.webp` | Lançamento na Feira do Livro de São Luís | Cinco pessoas diante do banner, ao ar livre | Autorização informada pelo responsável, 24/12/2026 |
-| `lancamento-vitoria-equipe.webp` | Lançamento em Vitória do Mearim, 05/11/2026 | Equipe Saúde dos Jotas, com camisetas da capa e exemplares | Autorização informada pelo responsável, 24/12/2026 |
+| `lancamento-arari.webp` | Sessão solene da ALAC, Colégio Arariense, Arari, 04/12/2026 | Quatro pessoas diante do banner da obra, duas com medalha da academia | Autorização informada pelo responsável, 24/12/2026 |
+| `lancamento-vitoria-academia.webp` | Sessão solene da Academia Vitoriense, Auditório Padre Sergio Ielmetti, 05/12/2026 | Três pessoas diante do banner, uma segurando o exemplar | Autorização informada pelo responsável, 24/12/2026 |
+| `lancamento-sao-luis.webp` | 19ª Feira do Livro de São Luís, Praça Maria Aragão, setembro de 2026 | Cinco pessoas diante do banner, ao ar livre | Autorização informada pelo responsável, 24/12/2026 |
+| `lancamento-vitoria-equipe.webp` | Sessão solene da Academia Vitoriense, Vitória do Mearim, 05/12/2026 | Equipe Saúde dos Jotas, com camisetas da capa e exemplares | Autorização informada pelo responsável, 24/12/2026 |
 
-**Faltam dois dados:** a data do lançamento de São Luís e a autoria de cada
-fotografia. As de Vitória do Mearim são de produção profissional, e o crédito do
-fotógrafo é devido. Enquanto não houver, a página não cita autoria fotográfica.
+**Datas conferidas em 24/12/2026** nos materiais dos próprios eventos: cartaz da
+sessão solene da ALAC (04/12/26, 19h, Colégio Arariense) e publicação da Academia
+Vitoriense de 12/12 ("no último dia 5, à noite"). O responsável havia informado
+novembro; valem os documentos. A 19ª Feira do Livro de São Luís foi de 18 a 27 de
+setembro de 2026, conforme a Prefeitura de São Luís e a imprensa local.
+
+**Faltam dois dados:** o dia exato do lançamento em São Luís, dentro da feira (uma
+foto do mesmo conjunto traz 20/09/2026 na câmera, mas não é a que está na página),
+e a autoria de cada fotografia. As de Vitória do Mearim são de produção
+profissional, e o crédito do fotógrafo é devido. Enquanto não houver, a página não
+cita autoria fotográfica.
 
 A figura é um desenho de personagem fictício, visto de costas. Não é fotografia de
 criança real, e por isso não recai na regra que proíbe criança identificável. A
