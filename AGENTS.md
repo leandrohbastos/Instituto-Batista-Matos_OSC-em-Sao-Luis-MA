@@ -358,6 +358,49 @@ nº 381, Caratatiua, CEP 65036-645, São Luís – MA**.
   **Liana Maria Ramalho Ferreira Matos**, como presidente. Isso é o que o documento
   diz; não comprova mandato vigente hoje. O site **não afirma cargo nem mandato de
   ninguém**, e nenhum assistente supõe que Leonardo representa o IBM.
+### A presidência mudou e a mudança não está formalizada — 24/12/2026
+
+Informado pelo responsável: **a presidência do IBM já não é de Liana Maria Ramalho
+Ferreira Matos**, mas a documentação dessa mudança **ainda não foi atualizada no
+CNPJ junto à Receita Federal**.
+
+**Isto é a pendência mais urgente do projeto, e absorve a do Cartão CNPJ**: o
+Cartão que for emitido hoje trará o responsável antigo.
+
+São **dois atos distintos**, e é preciso saber quais faltam:
+
+1. **Registro da ata de eleição e posse no Cartório de Registro Civil de Pessoas
+   Jurídicas** (art. 121 da Lei nº 6.015/1973). É o registro que dá publicidade e
+   torna a nova diretoria oponível a terceiros. Sem ele, perante quem for conferir,
+   a diretoria anterior continua sendo a que consta.
+2. **Atualização do quadro de administradores na Receita Federal**, que é o que
+   muda o nome do responsável no Cartão CNPJ. Normalmente se faz com base na ata
+   já registrada.
+
+**Por que trava uma parceria.** O art. 34 da Lei nº 13.019/2014 exige da OSC, entre
+os documentos para celebrar parceria, a **cópia da ata de eleição do quadro
+dirigente atual** (inciso V) e a **relação nominal atualizada dos dirigentes**
+(inciso VI). Sem ata registrada da diretoria vigente, não há como atender a esses
+dois incisos. O mesmo vale para programas de benefício, que pedem comprovação de
+quem é o representante legal.
+
+**Cuidado que não se atropela:** quadro de administradores desatualizado **não é**
+o mesmo que CNPJ inapto ou irregular. A situação cadastral continua não verificada,
+e nenhum assistente afirma nada sobre ela sem o comprovante da Receita Federal.
+
+**Efeito no site: nenhum.** O site não nomeia dirigente nem afirma mandato de
+ninguém. Essa decisão, que já estava tomada, é o que mantém o site correto apesar
+da pendência. **Não mudar isso.**
+
+**Perguntas para o responsável:**
+
+1. A ata de eleição e posse da diretoria atual **existe e está registrada em
+   cartório**? Ou falta também o registro, e não só a Receita Federal?
+2. Quem compõe a diretoria atual e **qual a data da posse**? Disso depende saber
+   quando vence o mandato de quatro anos (art. 28 do estatuto).
+3. A 1ª alteração do estatuto, de 11/01/2025, **está registrada**? O art. 40
+   condiciona a vigência ao registro.
+
 - **Art. 39, III da Lei nº 13.019/2014.** Texto vigente, conferido em 24/12/2026:
   fica impedida de celebrar parceria a OSC que "tenha como dirigente membro de
   Poder ou do Ministério Público, ou dirigente de órgão ou entidade da

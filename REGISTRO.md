@@ -96,6 +96,22 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · presidência mudou e não está formalizada
+
+- O responsável informou que **a presidência do IBM já não é de Liana Maria
+  Ramalho Ferreira Matos**, e que a mudança **não foi atualizada no CNPJ**.
+- Registrada no `AGENTS.md` como a pendência mais urgente, com a distinção entre
+  os dois atos que faltam (registro da ata em cartório, pelo art. 121 da Lei
+  nº 6.015/1973, e atualização do quadro de administradores na Receita Federal).
+- **Por que trava parceria:** o art. 34, V e VI da Lei nº 13.019/2014 exige a ata
+  de eleição do quadro dirigente **atual** e a relação nominal **atualizada** dos
+  dirigentes. Texto conferido em 24/12/2026.
+- **O site não precisou mudar.** Como ele não nomeia dirigente nem afirma mandato
+  de ninguém, nada no ar ficou incorreto. Essa regra passa a ter um motivo a mais
+  para existir: não tocar.
+- Anotado também que quadro de administradores desatualizado **não é** CNPJ inapto.
+  A situação cadastral continua não verificada.
+
 ### 2026-12-24 · Claude · estatuto do IBM lido e resumido no AGENTS
 
 - Recebida a **1ª alteração do Estatuto do IBM**, de 11/01/2025. Resumo da
