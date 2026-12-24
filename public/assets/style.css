@@ -531,6 +531,33 @@ main:focus { outline: none; }
   font-size: 13px; margin-top: 2px;
 }
 
+/* Ilustração panorâmica do miolo. É arte de página dupla: nasce larga para que a
+   dobra do livro não corte ninguém, e por isso tem o centro mais vazio. ------- */
+.ilustracao-larga { margin: 20px 0 4px; }
+.ilustracao-larga img {
+  width: 100%; height: auto; display: block;
+  border-radius: 8px; border: 1px solid var(--line);
+}
+.ilustracao-larga figcaption,
+.lancamentos figcaption,
+.foto-larga figcaption { font-size: 13.5px; color: var(--ink2); margin-top: 7px; }
+
+/* Fotos dos lançamentos. Uma coluna no celular; as três viram linha a partir de
+   620 px. align-items: start porque as alturas são diferentes de propósito. --- */
+.lancamentos { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: start; margin-bottom: 22px; }
+.lancamentos figure, .foto-larga { margin: 0; }
+.lancamentos img, .foto-larga img {
+  width: 100%; height: auto; display: block;
+  border-radius: 8px; border: 1px solid var(--line);
+}
+.foto-larga { margin-bottom: 16px; }
+
+@media (min-width: 620px) {
+  /* Precisa vir depois da regra de uma coluna, não na consulta de mídia lá de
+     cima: a última regra do arquivo é a que vale. --------------------------- */
+  .lancamentos { grid-template-columns: repeat(3, 1fr); }
+}
+
 /* Ilustração do livro reproduzida na página. Formato retrato, por isso é mais
    estreita que a .foto-solo: a 560 px ela ocuparia uma tela inteira no celular.
    A autoria vai na legenda, porque a obra é dos autores, não do Instituto. --- */

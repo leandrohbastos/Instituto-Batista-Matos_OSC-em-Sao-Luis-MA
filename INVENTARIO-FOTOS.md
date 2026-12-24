@@ -55,10 +55,33 @@ Safyra Bastos, reproduzidos com autorização do autor em 23/12/2026.
 | Arquivo | Origem | O que mostra | Base para o uso |
 |---|---|---|---|
 | `ilustracao-capitulo-1.webp` | Página 16 do miolo da obra | Personagem fictício José Bento, de perfil, à janela, olhando a chuva sobre o campo alagado | Autorização do autor e coilustrador, 24/12/2026 |
+| `ilustracao-cartografia.webp` | Miolo da obra, cena da cartografia social | Alunos e professores em volta do mapa da comunidade, com as manchas vermelhas | Autorização do autor e coilustrador, 24/12/2026 |
 
 A ilustração da página 10 **não pode ser usada junto com a capa**: é a mesma arte.
 A capa acrescenta só o título e os nomes dos autores sobre o desenho. Antes de
 publicar qualquer ilustração do miolo, compare com a capa.
+
+A `ilustracao-cartografia.webp` é arte de página dupla. Nasce mais larga, com o
+centro mais vazio, para que a dobra do livro não corte ninguém na montagem. O PDF
+do miolo que está em mãos traz uma versão mais estreita da mesma cena; a larga é a
+da edição atual, conforme o autor em 24/12/2026.
+
+## Fotografias dos lançamentos
+
+Enviadas pelo responsável em 24/12/2026. Ele informou que **as pessoas retratadas
+já autorizaram o uso da imagem**. Os nomes e cargos não entram nesta versão: serão
+conferidos por ele antes de o site ir ao ar.
+
+| Arquivo | Origem | O que mostra | Base para o uso |
+|---|---|---|---|
+| `lancamento-arari.webp` | Lançamento em Arari, 04/11/2026 | Quatro pessoas diante do banner da obra, duas com medalha da academia | Autorização informada pelo responsável, 24/12/2026 |
+| `lancamento-vitoria-academia.webp` | Lançamento em Vitória do Mearim, 05/11/2026 | Três pessoas diante do banner, uma segurando o exemplar | Autorização informada pelo responsável, 24/12/2026 |
+| `lancamento-sao-luis.webp` | Lançamento na Feira do Livro de São Luís | Cinco pessoas diante do banner, ao ar livre | Autorização informada pelo responsável, 24/12/2026 |
+| `lancamento-vitoria-equipe.webp` | Lançamento em Vitória do Mearim, 05/11/2026 | Equipe Saúde dos Jotas, com camisetas da capa e exemplares | Autorização informada pelo responsável, 24/12/2026 |
+
+**Faltam dois dados:** a data do lançamento de São Luís e a autoria de cada
+fotografia. As de Vitória do Mearim são de produção profissional, e o crédito do
+fotógrafo é devido. Enquanto não houver, a página não cita autoria fotográfica.
 
 A figura é um desenho de personagem fictício, visto de costas. Não é fotografia de
 criança real, e por isso não recai na regra que proíbe criança identificável. A

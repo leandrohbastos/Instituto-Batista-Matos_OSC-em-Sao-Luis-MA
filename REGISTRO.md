@@ -96,15 +96,37 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
-### 2026-12-24 · Claude · fotos dos lançamentos e uma imagem que não é do livro
+### 2026-12-24 · Claude · seção de lançamentos na página do livro
+
+- Entra a seção **Lançamentos** em `/livro/`, com três fotos, uma por cidade, e a
+  foto da equipe Saúde dos Jotas em largura cheia. Item novo no menu da página.
+- Entra a ilustração da cartografia social, em faixa larga, no fim da Apresentação.
+- A página inicial passa a dizer que o livro foi lançado em Arari, em Vitória do
+  Mearim e na Feira do Livro de São Luís. Sai do campo da proposta e entra no da
+  realização, que é o que um gestor procura.
+- A nota ao lado da seção diz que os lançamentos são eventos da autoria da obra e
+  das instituições que os sediaram, e que o Instituto não os organizou. Sem isso o
+  site estaria se apropriando de evento alheio.
+- **Lacunas marcadas:** data do lançamento de São Luís; nome exato da academia de
+  letras de Vitória do Mearim; nomes e cargos das pessoas; autoria das fotos.
+- O ano dos lançamentos foi lido como 2026, pela edição de 2026 e pela data de
+  câmera de uma das fotos de São Luís (20/09/2026). Confirmar com o responsável.
+- Armadilha do CSS, anotada: a regra de três colunas tinha sido escrita na consulta
+  de mídia que fica no alto do arquivo, antes da regra de uma coluna. Vale a
+  última regra do arquivo, não a mais específica. A consulta de mídia precisa vir
+  depois do bloco que ela modifica.
+
+### 2026-12-24 · Claude · fotos dos lançamentos e a ilustração de página dupla
 
 - Leonardo enviou 11 fotos de três lançamentos: Vitória do Mearim e Arari, em
   eventos das academias de letras, e São Luís, na Feira do Livro.
-- **Uma das imagens não é ilustração do livro.** Ele a descreveu como tal. É a
-  ilustração da página 62 (alunos e professora em volta do mapa com manchas
-  vermelhas) espelhada e alargada, com figuras acrescentadas à direita. O livro
-  traz a cena só uma vez, em formato de meia página. Não pode ser legendada como
-  ilustração da obra.
+- **Correção de um erro meu.** Escrevi aqui que uma das imagens não era do livro,
+  porque o PDF do miolo traz a cena da cartografia social em meia página e a
+  imagem enviada é bem mais larga. O autor esclareceu em 24/12 que a larga é a da
+  edição atual: é arte de página dupla, que nasce alargada e com o centro vazio
+  para a dobra do livro não cortar ninguém na montagem. A imagem entra como
+  ilustração da obra. Lição: diferença entre o PDF em mãos e o impresso não é
+  prova de que a arte não seja do livro — perguntar ao autor antes de concluir.
 - Nenhuma foto entrou no repositório. Antes disso faltam: nomes e cargos corretos
   de quem aparece, nome e data de cada evento, autoria de cada fotografia e
   autorização de uso de imagem de cada pessoa identificável.
