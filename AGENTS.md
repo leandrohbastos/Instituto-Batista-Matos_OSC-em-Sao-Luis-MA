@@ -318,11 +318,22 @@ Estas não são tarefas de assistente. Estão aqui para que nenhum dos dois as
   em certas situações de dirigente. O alcance depende do cargo, da esfera e do grau
   de parentesco, e exige leitura de advogado junto com as demais vedações da lei.
   Não presuma impedimento nem ausência dele.
-- **Relação com o Instituto Mearim.** Em 24/12/2026 o responsável descreveu as
-  ações nos municípios como feitas "através do Instituto Mearim, em parceria com o
-  Instituto Batista Matos". Falta saber se existe instrumento assinado. Enquanto
-  não houver, o site diz "junto com" e mantém as duas como organizações
-  independentes. A palavra "parceria" só entra com o instrumento e a data.
+- **Relação com o Instituto Mearim.** O responsável confirmou em 24/12/2026 que
+  **não existe documento** formalizando a parceria. O site diz "junto com" e
+  mantém as duas como organizações independentes. A palavra "parceria" só entra
+  com o instrumento e a data.
+- **A lei de Arari.** O site diz que a minuta toma como referência a legislação já
+  aprovada em Arari, mas **não cita número nem ano**, porque não foram informados.
+  Número de lei se verifica na fonte. Com a lei em mãos, citar número, ano e ementa
+  é o que transforma a afirmação em algo que um gestor confere sozinho.
+- **Nomes de vereadores no site.** O responsável informou que colaborou na lei de
+  Arari junto com uma vereadora da época. O site **não nomeia** nenhum parlamentar.
+  O Instituto leva o nome de um ex-vereador, e nomear políticos aproxima o texto de
+  linguagem de campanha, que as regras de texto proíbem. Além disso, administrações
+  e composições de câmara mudam. Só entra nome por decisão expressa do responsável.
+- **Minuta levada às câmaras.** Apresentada a vereadores, não protocolada como
+  projeto de lei. O site diz isso com todas as letras. Se alguma câmara protocolar,
+  o texto muda e passa a citar o número do projeto e a data.
 - **Instrumentos com prefeituras.** O site diz que o Instituto fomenta ações em
   Penalva, Vitória do Mearim e Arari. Isso é articulação, não parceria celebrada.
   Se houver termo de fomento, de colaboração ou acordo de cooperação com alguma

@@ -96,6 +96,22 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · a minuta de lei entra em Atuação em rede
+
+- Novo bloco: o Instituto Mearim e o IBM levam a vereadores uma **minuta de lei
+  municipal** de enfrentamento da hanseníase, referenciada na legislação já
+  aprovada em Arari. Municípios já procurados: São Luís, Raposa, São José de
+  Ribamar, Matinha, Viana, Vitória do Mearim e Penalva.
+- A nota ao fim do bloco diz que **minuta não é projeto em tramitação** e que cada
+  câmara decide se apresenta, altera ou rejeita. Sem isso, um leitor entenderia que
+  há sete projetos de lei em andamento, o que não foi afirmado.
+- **Confirmado e anotado:** não existe documento formalizando a parceria com o
+  Instituto Mearim. O site segue com "junto com".
+- **Duas coisas deliberadamente fora:** o número da lei de Arari, que não foi
+  informado, e o nome da vereadora que colaborou na lei. Nomear parlamentar num
+  site de instituição que leva o nome de um ex-vereador puxa o texto para o terreno
+  da campanha, e administrações mudam. Ambas anotadas no `AGENTS.md`.
+
 ### 2026-12-24 · Claude · atuação nos municípios entra na página inicial
 
 - A seção **Atuação em rede** ganha o bloco "Onde já há movimento": o Instituto
