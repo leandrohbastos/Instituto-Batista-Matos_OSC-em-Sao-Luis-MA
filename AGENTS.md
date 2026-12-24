@@ -314,10 +314,19 @@ Estas não são tarefas de assistente. Estão aqui para que nenhum dos dois as
 - **Representação.** Quem representa o Instituto e com que poderes depende de ata de
   eleição e posse registrada. Enquanto não houver, o site não afirma cargo nem
   mandato de ninguém, e nenhum assistente supõe que Leonardo representa o Instituto.
-- **Art. 39, III da Lei nº 13.019/2014.** Trata de vedação à celebração de parceria
-  em certas situações de dirigente. O alcance depende do cargo, da esfera e do grau
-  de parentesco, e exige leitura de advogado junto com as demais vedações da lei.
-  Não presuma impedimento nem ausência dele.
+- **Art. 39, III da Lei nº 13.019/2014.** Texto vigente, conferido em 24/12/2026:
+  fica impedida de celebrar parceria a OSC que "tenha como dirigente membro de
+  Poder ou do Ministério Público, ou dirigente de órgão ou entidade da
+  administração pública da mesma esfera governamental na qual será celebrado o
+  termo de colaboração ou de fomento, estendendo-se a vedação aos respectivos
+  cônjuges ou companheiros, bem como parentes em linha reta, colateral ou por
+  afinidade, até o segundo grau".
+  Duas distinções que importam e que nenhum assistente deve atropelar: a vedação
+  alcança **dirigente** de órgão ou entidade pública, não todo servidor público; e
+  é limitada à **mesma esfera** em que a parceria será celebrada. Quem é dirigente
+  do IBM, se ocupa cargo de direção em administração municipal, e em qual
+  município, é questão de fato e de advogado. **Não presuma impedimento nem
+  ausência dele**, e não escreva nada no site que afirme cargo de ninguém.
 ### O arranjo entre o IBM e o Instituto Mearim — leia antes de escrever qualquer texto
 
 Informado pelo responsável em 24/12/2026, e decisivo para o tom de todo o site:

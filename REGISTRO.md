@@ -96,6 +96,17 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · art. 39, III com o texto conferido
+
+- A pendência do art. 39, III passa a trazer o texto vigente do dispositivo,
+  conferido na fonte, com duas distinções que mudam a análise: a vedação alcança
+  **dirigente** de órgão ou entidade pública, e não todo servidor; e vale para a
+  **mesma esfera** em que a parceria será celebrada.
+- Isso não resolve a pendência, resolve o enunciado dela. Continua sendo questão de
+  advogado, agora com a pergunta certa: o dirigente do IBM ocupa cargo de direção
+  em administração municipal, e em qual município.
+- Nenhuma mudança no site. O site continua sem afirmar cargo de ninguém.
+
 ### 2026-12-24 · Claude · estatuto do Instituto Mearim conferido
 
 - O responsável enviou o estatuto registrado. **O Instituto Mearim está
