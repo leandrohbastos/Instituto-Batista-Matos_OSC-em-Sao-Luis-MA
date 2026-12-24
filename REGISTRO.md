@@ -96,6 +96,23 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · o projeto de lei de São Luís cita o livro
+
+- O responsável enviou o texto de um projeto de lei da Câmara Municipal de São
+  Luís sobre a Política Municipal de Orientação, Conscientização, Prevenção e
+  Combate à Hanseníase. **A justificativa cita "O mapa da pele" nominalmente, com
+  os dois autores**, ao defender que o debate chegue às salas de aula.
+- Entrou em dois lugares: na seção Atuação em rede, na página inicial, e na página
+  do livro, junto da apresentação na UFMA. É o argumento mais forte do site: não é
+  o Instituto dizendo que o livro é útil, é um documento legislativo dizendo.
+- **Sem número de projeto.** O arquivo veio nomeado "PL 05.2026", mas o documento
+  não traz número nem data de protocolo, e nome de arquivo não é número de
+  projeto. O site diz "projeto de lei" sem número até a confirmação.
+- **O nome do vereador autor não entrou**, pela regra já anotada sobre parlamentares.
+- **Não entrou** a informação de que em Arari, Vitória do Mearim e Penalva o texto
+  aguarda sanção. Arari já tem a Lei nº 143/2023 sancionada, o que deixa a
+  informação ambígua. Pendência aberta no `AGENTS.md`, com o que falta por município.
+
 ### 2026-12-24 · Claude · a lei de Arari entra citada
 
 - O responsável enviou o Diário Oficial de Arari. A lei é a **Lei Municipal nº 143,

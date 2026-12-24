@@ -339,11 +339,25 @@ Estas não são tarefas de assistente. Estão aqui para que nenhum dos dois as
   divulgação do comitê, de dezembro de 2026, fala em "Programa Municipal de
   Enfrentamento da Hanseníase". O site usa cada nome onde ele aparece e **não
   afirma que são o mesmo programa**. Confirmar com o município.
-- **"Avaliada em câmara".** O responsável informou que a minuta já foi avaliada
-  nas câmaras de Vitória do Mearim, Penalva, São Luís, Raposa e Viana. Falta saber
-  o que foi essa avaliação: leitura por assessoria, debate em sessão ou protocolo
-  como projeto. Enquanto não se souber, o site diz apenas "apresentada a
-  vereadores". Protocolo vira número de projeto e data, e aí entra no site.
+- **O projeto de lei de São Luís.** O responsável enviou em 24/12/2026 o texto de
+  um projeto de lei da Câmara Municipal de São Luís, em papel timbrado da Casa,
+  que estabelece diretrizes para a Política Municipal de Orientação,
+  Conscientização, Prevenção e Combate à Hanseníase. **A justificativa cita a obra
+  "O mapa da pele", nominalmente, com os dois autores.** É o fato mais verificável
+  que o site tem. O que falta: **número e ano do projeto**, data de protocolo e
+  situação atual na Casa. O arquivo chegou nomeado "PL 05.2026", mas o documento
+  não traz número nem data, e nome de arquivo não é número de projeto. Por isso o
+  site fala em "projeto de lei" sem número. Com o número e a data, citar.
+- **Autoria do projeto de São Luís.** O documento traz o nome do vereador autor.
+  O site **não o nomeia**, pela mesma razão das demais menções a parlamentares.
+  A autoria é pública e consta do próprio projeto.
+- **"Aguarda sanção" em Arari, Vitória do Mearim e Penalva.** O responsável
+  informou em 24/12/2026 que nesses três municípios o texto aguarda apenas a sanção
+  da prefeitura. **Não entrou no site.** Arari já tem a Lei nº 143/2023 sancionada,
+  o que torna a informação ambígua: pode ser um segundo texto, pode ser engano.
+  Antes de publicar, é preciso, por município: número do projeto, data da aprovação
+  na câmara e situação. "Aprovado, aguardando sanção" é afirmação forte e checável;
+  publicá-la errada custa caro.
 - **Nomes de vereadores no site.** O responsável informou que colaborou na lei de
   Arari junto com uma vereadora da época. O site **não nomeia** nenhum parlamentar.
   O Instituto leva o nome de um ex-vereador, e nomear políticos aproxima o texto de
