@@ -26,12 +26,13 @@ registre o motivo. É isso que evita que um desfaça o trabalho do outro por eng
 
 ## Estado atual
 
-**Site no ar:** ainda não, e **não deve ir ao ar** antes das pendências de documento
-abaixo. Veja a entrada de 23/12 sobre a auditoria.
+**Site no ar:** branch `main` atualizada em 24/12/2026 com `revisao-pos-auditoria`
+por autorização expressa de Leonardo. `teste-de-publicacao` foi ignorado e não
+entrou em `main`.
 
-**Diretório publicado:** `public/`. Tudo fora dele é interno e não vai ao ar. Isso
-exige, antes da primeira publicação, mudar no Cloudflare Pages o diretório de saída
-de raiz para `public`.
+**Diretório publicado:** `public/`. Tudo fora dele é interno e não vai ao ar.
+**Ação obrigatória no Cloudflare Pages:** confirmar/alterar o diretório de saída
+(`Build output directory`) de raiz para `public`.
 
 **Páginas:** institucional (`/`), livro (`/livro/`), memória de Batista Matos
 (`/legado/`), documentos (`/kit/`), privacidade (`/privacidade/`) e erro (`404.html`).
@@ -95,6 +96,21 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 ## Histórico
 
 Mais recente primeiro.
+
+### 2026-12-24 · Antigravity · merge de `revisao-pos-auditoria` em `main`
+
+- Por autorização expressa do responsável, `origin/revisao-pos-auditoria`
+  (`dd0150f`, 35 commits) foi mesclada em `main` (fast-forward) e publicada em
+  `origin/main`.
+- O ramo `origin/teste-de-publicacao` (`caaa8cd`) foi ignorado conforme
+  solicitado e não entrou em produção.
+- Auditoria técnica antes do push: 6 páginas HTML em `public/` sem referências
+  ou âncoras quebradas, todas as imagens com `alt`/`width`/`height`, zero JS/CDN
+  externo, zero segredos ou comentários internos em `public/`, peso total
+  `1,07 MB` (maior arquivo `143 KB`).
+- **Pendência crítica imediata:** garantir no painel do Cloudflare Pages que o
+  **Build output directory** esteja configurado como **`public`** (para não
+  expor arquivos internos da raiz e evitar 404).
 
 ### 2026-12-24 · Claude · marcador temporário para testar a publicação
 
