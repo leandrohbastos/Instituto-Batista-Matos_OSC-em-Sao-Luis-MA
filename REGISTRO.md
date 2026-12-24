@@ -96,6 +96,24 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · fotos dos lançamentos e uma imagem que não é do livro
+
+- Leonardo enviou 11 fotos de três lançamentos: Vitória do Mearim e Arari, em
+  eventos das academias de letras, e São Luís, na Feira do Livro.
+- **Uma das imagens não é ilustração do livro.** Ele a descreveu como tal. É a
+  ilustração da página 62 (alunos e professora em volta do mapa com manchas
+  vermelhas) espelhada e alargada, com figuras acrescentadas à direita. O livro
+  traz a cena só uma vez, em formato de meia página. Não pode ser legendada como
+  ilustração da obra.
+- Nenhuma foto entrou no repositório. Antes disso faltam: nomes e cargos corretos
+  de quem aparece, nome e data de cada evento, autoria de cada fotografia e
+  autorização de uso de imagem de cada pessoa identificável.
+- Só uma foto traz data na câmera: 20/09/2026, Galaxy S25 Ultra, no grupo da Feira
+  do Livro. As demais chegaram sem dados, provavelmente por reenvio em aplicativo.
+- A definir com o responsável: os lançamentos são eventos das academias de letras
+  e da Feira do Livro, e da autoria do livro. Não são ações do Instituto, e o site
+  não pode apresentá-los como tal.
+
 ### 2026-12-24 · Claude · troca da ilustração do livro
 
 - **Erro corrigido.** A ilustração da página 10, que entrei ontem, é a mesma arte
