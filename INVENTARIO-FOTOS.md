@@ -54,7 +54,11 @@ Safyra Bastos, reproduzidos com autorização do autor em 23/12/2026.
 
 | Arquivo | Origem | O que mostra | Base para o uso |
 |---|---|---|---|
-| `ilustracao-abertura-livro.webp` | Página 10 do miolo da obra | Personagem fictício José Bento, de costas, diante de um campo alagado da Baixada Maranhense | Autorização do autor e coilustrador, 23/12/2026 |
+| `ilustracao-capitulo-1.webp` | Página 16 do miolo da obra | Personagem fictício José Bento, de perfil, à janela, olhando a chuva sobre o campo alagado | Autorização do autor e coilustrador, 24/12/2026 |
+
+A ilustração da página 10 **não pode ser usada junto com a capa**: é a mesma arte.
+A capa acrescenta só o título e os nomes dos autores sobre o desenho. Antes de
+publicar qualquer ilustração do miolo, compare com a capa.
 
 A figura é um desenho de personagem fictício, visto de costas. Não é fotografia de
 criança real, e por isso não recai na regra que proíbe criança identificável. A

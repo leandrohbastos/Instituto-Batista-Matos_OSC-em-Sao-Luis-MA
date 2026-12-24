@@ -96,6 +96,19 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · troca da ilustração do livro
+
+- **Erro corrigido.** A ilustração da página 10, que entrei ontem, é a mesma arte
+  da capa: a capa é esse desenho com o título por cima. A página do livro exibia
+  a mesma imagem duas vezes. Leonardo viu e avisou.
+- Entra no lugar `ilustracao-capitulo-1.webp`, da página 16: José Bento de perfil
+  à janela, na chuva. Sai `ilustracao-abertura-livro.webp`.
+- Lição anotada no `INVENTARIO-FOTOS.md`: comparar a ilustração com a capa antes
+  de publicar. Semelhança não basta; aqui era identidade.
+- Pendente com o responsável: fotografia dele com Pedro Neto. Leonardo autorizou a
+  própria imagem, mas a de Pedro Neto é dele, e precisa de autorização registrada
+  antes de a foto entrar em `public/` ou na prévia, que é pública.
+
 ### 2026-12-23 · Claude · prioridade 1 da Rodada 3
 
 Mesmo ramo `revisao-pos-auditoria`. Itens da prioridade 1 que não dependiam de
