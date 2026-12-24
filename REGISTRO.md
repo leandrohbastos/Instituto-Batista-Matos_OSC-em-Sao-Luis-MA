@@ -96,6 +96,19 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · marcador temporário para testar a publicação
+
+- Ramo **`teste-de-publicacao`**, proposta **#7**. Acrescenta ao cabeçalho da
+  página inicial um parágrafo `TESTE DE PUBLICAÇÃO · 24/12/2026 10:40` e o estilo
+  correspondente, entre comentários `TEMPORÁRIO` no `style.css`.
+- **É temporário e precisa ser revertido** assim que o teste terminar. Se outro
+  assistente encontrar o marcador no ar sem este registro ter sido fechado,
+  pergunte ao responsável antes de remover.
+- Serve para descobrir se o Cloudflare está publicando. **Atenção ao diretório
+  publicado:** se o projeto ainda apontar para a raiz em vez de `public/`, o
+  marcador não vai aparecer, e isso é a resposta do teste, não um erro do código.
+- Conferido a 390 px e 1280 px, sem transbordo. Só a página inicial foi tocada.
+
 ### 2026-12-24 · Claude · o registro da ata é dúvida declarada, não lacuna
 
 - O responsável informou que **não sabe afirmar** se a ata da diretoria atual já
