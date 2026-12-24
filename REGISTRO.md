@@ -96,6 +96,22 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · documento de regularização e papéis (Claude Doc)
+
+- Gerado documento para o responsável levar à presidência do IBM, ao advogado e ao
+  contador: checklist dos documentos, perguntas por destinatário, como ele se
+  apresenta aos municípios e pauta de assembleia única.
+  https://claude.ai/artifact/EYh3Sff888joxaJEnrSd5K
+- **Fato novo registrado:** o responsável atua como **médico** em Arari, Vitória do
+  Mearim e Penalva, sem cargo de direção em administração municipal. Isso importa
+  ao art. 39, III da Lei nº 13.019/2014, cuja vedação alcança **dirigente** de
+  órgão ou entidade pública. O documento levanta a questão ao advogado e **não
+  conclui** por impedimento nem por ausência dele.
+- **Regra firmada:** o título de "diretor de projetos do IBM" **não existe antes da
+  ata que o cria**. Nenhum texto, do site ou de ofício, pode atribuí-lo antes disso.
+  O documento traz duas versões de apresentação, com a ata como divisor.
+- O documento é interno, não entra em `public/` nem no Kit. Não há CPF nele.
+
 ### 2026-12-24 · Claude · presidência mudou e não está formalizada
 
 - O responsável informou que **a presidência do IBM já não é de Liana Maria
