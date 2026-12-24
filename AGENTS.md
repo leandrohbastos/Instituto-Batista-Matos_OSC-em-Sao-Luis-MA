@@ -318,8 +318,19 @@ Estas não são tarefas de assistente. Estão aqui para que nenhum dos dois as
   em certas situações de dirigente. O alcance depende do cargo, da esfera e do grau
   de parentesco, e exige leitura de advogado junto com as demais vedações da lei.
   Não presuma impedimento nem ausência dele.
-- **Relação com o Instituto Mearim.** A natureza do vínculo precisa ser confirmada
-  antes de o site chamar de parceria.
+- **Relação com o Instituto Mearim.** Em 24/12/2026 o responsável descreveu as
+  ações nos municípios como feitas "através do Instituto Mearim, em parceria com o
+  Instituto Batista Matos". Falta saber se existe instrumento assinado. Enquanto
+  não houver, o site diz "junto com" e mantém as duas como organizações
+  independentes. A palavra "parceria" só entra com o instrumento e a data.
+- **Instrumentos com prefeituras.** O site diz que o Instituto fomenta ações em
+  Penalva, Vitória do Mearim e Arari. Isso é articulação, não parceria celebrada.
+  Se houver termo de fomento, de colaboração ou acordo de cooperação com alguma
+  prefeitura, ele muda o texto e entra na seção de transparência.
+- **Comitê Gestor de Arari.** Instalado pela Prefeitura em 01/12/2026, conforme o
+  responsável e a peça de divulgação do município. Falta o ato que o formalizou
+  (decreto, portaria ou lei) e a autorização de uso da imagem das pessoas da foto
+  da reunião, que são servidores e representantes convidados. A foto não entrou.
 - **Fotografias.** Autoria, data e autorização de uso de imagem, conforme o
   `INVENTARIO-FOTOS.md`.
 - **Ficha do livro.** ISBN 978-65-02-02794-3. O impresso tem **um** QR Code, no

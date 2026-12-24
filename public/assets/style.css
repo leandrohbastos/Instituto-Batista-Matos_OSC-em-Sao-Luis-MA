@@ -552,6 +552,10 @@ main:focus { outline: none; }
 }
 .foto-larga { margin-bottom: 16px; }
 
+/* Subtítulo dentro de uma seção, para separar o que o Instituto procura do que
+   já está acontecendo. ------------------------------------------------------ */
+.rede-sub { font-size: 1.05rem; color: var(--heading); margin: 22px 0 8px; }
+
 @media (min-width: 620px) {
   /* Precisa vir depois da regra de uma coluna, não na consulta de mídia lá de
      cima: a última regra do arquivo é a que vale. --------------------------- */

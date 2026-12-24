@@ -96,6 +96,25 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · atuação nos municípios entra na página inicial
+
+- A seção **Atuação em rede** ganha o bloco "Onde já há movimento": o Instituto
+  fomenta ações de enfrentamento da hanseníase em **Penalva, Vitória do Mearim e
+  Arari**, junto com o Instituto Mearim, prefeituras, câmaras e academias de letras.
+  Fonte: o responsável, em 24/12/2026.
+- Entra o **Comitê Gestor do Programa Municipal de Enfrentamento da Hanseníase**,
+  instalado pela Prefeitura de Arari em **1º de dezembro de 2026**. O texto diz
+  que a iniciativa e a condução são da administração municipal. É o cuidado que
+  separa o que o município fez do que o Instituto fomentou.
+- A ficha da proposta deixa de dizer só "proposta aberta" e remete à seção de rede.
+- **Escolha de palavra, de propósito:** "junto com", não "em parceria". O
+  responsável usou "parceria" ao descrever a relação com o Instituto Mearim, mas
+  as regras do projeto pedem instrumento formalizado antes de o site usar o termo.
+  Anotado no `AGENTS.md` como pendência, com o que falta.
+- A foto da reunião do comitê **não entrou**: são servidores e convidados do
+  município, e a autorização informada pelo responsável cobria as fotos dos
+  lançamentos, não essa.
+
 ### 2026-12-24 · Claude · datas corrigidas e novos fatos do livro
 
 - **Correção de data.** As legendas diziam 4 e 5 de **novembro**. Os materiais dos
