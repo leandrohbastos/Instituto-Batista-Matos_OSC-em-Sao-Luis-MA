@@ -96,6 +96,27 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · conjunto revisado após a avaliação do Gemini
+
+- Reavaliação com foco em educação em saúde, aplicativos, livro, igrejas e
+  iniciativa privada: https://claude.ai/artifact/NWe9mVs7ZeWQGQbZF3Epqx
+- **Achado que entrou no `AGENTS.md`:** "autoexame direcionado" pode enquadrar o
+  DES-MANCHAR como dispositivo médico pela RDC nº 657/2022 da Anvisa, já que
+  triagem de sintomas é exemplo citado. A regra registrada é que o aplicativo
+  informa e encaminha, sem concluir nada sobre o usuário.
+- **Erro meu, corrigido:** eu havia posto igrejas e lideranças comunitárias (T5)
+  no canto de maior esforço e menor valor. Está errado. Em janeiro a reunião
+  religiosa já existe toda semana, enquanto a escolar não existe. Virou a
+  principal frente do mês, desdobrada em E1 (aviso lido no culto) e E2 (roda).
+- **Ações novas:** E1, E2, E3 (custeio de impressão pelo comércio local, sem
+  contrapartida de marca) e A1 (especificação educativa do aplicativo).
+- **Regra de conflito de interesses registrada no documento:** nenhuma empresa
+  ligada a dirigente, ao médico articulador ou a familiar seu deve financiar ou
+  patrocinar peça do projeto; se ocorrer, exige declaração em ata, sem marca e com
+  registro de valor.
+- **Lacuna apontada ao responsável:** quantos exemplares do livro há em estoque.
+  Limita T3 e parte das frentes.
+
 ### 2026-12-24 · Claude · kit de registro de Janeiro Roxo pronto
 
 - Três formulários para imprimir antes de 04/01/2027, conforme o Plano-Mestre:

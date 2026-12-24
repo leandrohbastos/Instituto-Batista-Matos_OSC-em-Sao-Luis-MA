@@ -220,6 +220,22 @@ disponível** e encaminha ao e-mail. Não escreva que relatórios "ficam à disp
 antes de estarem. Não crie botão que leve a arquivo inexistente nem a página
 externa incompleta: quando o destino estiver em construção, diga isso no site.
 
+### O aplicativo DES-MANCHAR e a linha do dispositivo médico
+
+Conferido em 24/12/2026. A **RDC nº 657/2022 da Anvisa** dispõe sobre a
+regularização de software como dispositivo médico, e **triagem de sintomas** é um
+dos exemplos de software que se enquadram nessa categoria e exigem regularização.
+
+**Consequência para todo texto do projeto:** o aplicativo informa, orienta e
+encaminha. **Não pontua, não classifica, não conclui, não analisa foto, não diz
+probabilidade e não guarda resposta de saúde do usuário.** Se houver sequência de
+perguntas, a tela final é a mesma para todos: procurar a unidade de saúde.
+
+O teste prático, para qualquer assistente que escreva sobre o aplicativo: **a tela
+final não muda conforme as respostas.** Nenhum texto do site, de ofício ou de
+proposta pode sugerir que o aplicativo avalia, classifica ou indica risco. Orientar
+o olhar é educação; avaliar o achado é ato clínico da rede pública.
+
 ### Material educativo sobre hanseníase
 
 Toda menção ao livro ou ao aplicativo carrega o aviso:
