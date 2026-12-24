@@ -96,6 +96,17 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · vínculo nos municípios é de médico contratado
+
+- O responsável precisou: nos três municípios ele é **médico contratado**, não
+  servidor efetivo. Anotado no `AGENTS.md`, junto ao art. 39, III.
+- O documento de regularização foi ajustado em cinco pontos: a pergunta ao advogado
+  passou de "qual é a natureza do vínculo" para "qual a forma exata de cada
+  contrato e se há cláusula que restrinja participação em organização parceira".
+- **A conclusão continua sendo do advogado.** O texto da lei alcança dirigente de
+  órgão público, não profissional contratado, mas nenhum assistente afirma aqui que
+  há ou não impedimento.
+
 ### 2026-12-24 · Claude · documento de regularização e papéis (Claude Doc)
 
 - Gerado documento para o responsável levar à presidência do IBM, ao advogado e ao

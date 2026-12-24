@@ -414,6 +414,13 @@ da pendência. **Não mudar isso.**
   do IBM, se ocupa cargo de direção em administração municipal, e em qual
   município, é questão de fato e de advogado. **Não presuma impedimento nem
   ausência dele**, e não escreva nada no site que afirme cargo de ninguém.
+  **Fato informado em 24/12/2026:** nos municípios onde atua — Arari, Vitória do
+  Mearim e Penalva — Leonardo é **médico contratado**, não servidor efetivo, e não
+  ocupa cargo de direção em nenhuma administração municipal. O texto do art. 39,
+  III alcança **dirigente** de órgão ou entidade pública, e não profissional
+  contratado; ainda assim, a conclusão é do advogado, e o que falta saber é a forma
+  exata de cada contrato e se alguma cláusula ou norma municipal restringe
+  participação em organização que celebre parceria com aquele município.
 ### O arranjo entre o IBM e o Instituto Mearim — leia antes de escrever qualquer texto
 
 Informado pelo responsável em 24/12/2026, e decisivo para o tom de todo o site:
