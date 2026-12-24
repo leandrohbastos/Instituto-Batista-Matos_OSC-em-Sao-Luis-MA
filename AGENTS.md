@@ -322,10 +322,28 @@ Estas não são tarefas de assistente. Estão aqui para que nenhum dos dois as
   **não existe documento** formalizando a parceria. O site diz "junto com" e
   mantém as duas como organizações independentes. A palavra "parceria" só entra
   com o instrumento e a data.
-- **A lei de Arari.** O site diz que a minuta toma como referência a legislação já
-  aprovada em Arari, mas **não cita número nem ano**, porque não foram informados.
-  Número de lei se verifica na fonte. Com a lei em mãos, citar número, ano e ementa
-  é o que transforma a afirmação em algo que um gestor confere sozinho.
+- **A lei de Arari — resolvido em 24/12/2026.** É a **Lei Municipal nº 143, de 25
+  de setembro de 2023**, de Arari – MA: "Estabelece Diretrizes para Implementação
+  do Programa de Orientação, Conscientização, Prevenção e Combate da Hanseníase no
+  município de Arari-MA". Publicada no Diário Oficial do Município, ano XI, nº 184,
+  de 28/09/2023, código de busca DOM18428092023, em `arari.ma.gov.br/diario`.
+  Sancionada pelo então prefeito Rui Fernandes Ribeiro Filho. O site cita número,
+  data e ementa, e **não** põe link: a consulta ao diário não respondeu em 24/12 e
+  link quebrado é pior do que citação sem link. Testar o endereço antes de linkar.
+  Do art. 2º o site usa só as diretrizes de educação e orientação (incisos II e
+  XII) e o dia municipal (art. 6º). As diretrizes de atendimento clínico e de
+  criação de serviço de saúde existem na lei, mas são obrigação do município: não
+  podem aparecer perto da descrição do que o Instituto faz.
+- **Nome do programa: há duas versões.** A lei de 2023 cria o "Programa de
+  Orientação, Conscientização, Prevenção e Combate da Hanseníase". A peça de
+  divulgação do comitê, de dezembro de 2026, fala em "Programa Municipal de
+  Enfrentamento da Hanseníase". O site usa cada nome onde ele aparece e **não
+  afirma que são o mesmo programa**. Confirmar com o município.
+- **"Avaliada em câmara".** O responsável informou que a minuta já foi avaliada
+  nas câmaras de Vitória do Mearim, Penalva, São Luís, Raposa e Viana. Falta saber
+  o que foi essa avaliação: leitura por assessoria, debate em sessão ou protocolo
+  como projeto. Enquanto não se souber, o site diz apenas "apresentada a
+  vereadores". Protocolo vira número de projeto e data, e aí entra no site.
 - **Nomes de vereadores no site.** O responsável informou que colaborou na lei de
   Arari junto com uma vereadora da época. O site **não nomeia** nenhum parlamentar.
   O Instituto leva o nome de um ex-vereador, e nomear políticos aproxima o texto de

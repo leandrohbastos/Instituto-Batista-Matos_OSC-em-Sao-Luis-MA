@@ -96,6 +96,25 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · a lei de Arari entra citada
+
+- O responsável enviou o Diário Oficial de Arari. A lei é a **Lei Municipal nº 143,
+  de 25 de setembro de 2023**. O site agora cita número, data, ementa e a
+  publicação no diário. Deixa de ser "uma lei que existe em Arari" e passa a ser
+  algo que um procurador de outra prefeitura confere sozinho.
+- Das diretrizes do art. 2º, o site usa as de educação e orientação: incluir o tema
+  nas escolas da rede municipal, com ênfase no estigma e no preconceito, e orientar
+  a população sobre sinais e sintomas. Mais o dia municipal, do art. 6º.
+- **Deixei fora de propósito** as diretrizes de atendimento médico e a criação do
+  Serviço de Atenção Integral em Hanseníase, do art. 3º. São obrigações do
+  município. Citá-las ao lado do que o Instituto faz aproximaria o IBM da descrição
+  de prestador de serviço de saúde, que é o que as regras proíbem.
+- **Sem link para o diário.** A consulta ao endereço não respondeu em 24/12.
+  Citação sem link é melhor do que link quebrado num site institucional.
+- **Duas pendências novas**, no `AGENTS.md`: o nome do programa aparece diferente
+  na lei de 2023 e na peça do comitê de 2026, e falta saber o que significou a
+  "avaliação" da minuta nas cinco câmaras.
+
 ### 2026-12-24 · Claude · a minuta de lei entra em Atuação em rede
 
 - Novo bloco: o Instituto Mearim e o IBM levam a vereadores uma **minuta de lei
