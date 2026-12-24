@@ -96,6 +96,24 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · estatuto do IBM lido e resumido no AGENTS
+
+- Recebida a **1ª alteração do Estatuto do IBM**, de 11/01/2025. Resumo da
+  governança entrou no `AGENTS.md`, em tabela: órgãos, quem representa, quem
+  assina parceria, categorias de associado, tempo de filiação, mandato.
+- **Confirma dois dados do site:** o CNPJ 44.417.225/0001-13 e o endereço da sede,
+  Rua Dr. Carlos Macieira, 381, Caratatiua. O endereço do rodapé passa a ter
+  respaldo em documento, não só em relato. O Cartão CNPJ continua pendente para a
+  data de abertura e a situação cadastral.
+- **Duas perguntas abertas**, anotadas: se essa alteração está registrada em
+  cartório (o art. 40 condiciona a vigência ao registro, e o arquivo recebido é
+  texto sem carimbo), e se o art. 30 alcança só o voto ou também a elegibilidade.
+- **O objeto do estatuto cobre o livro** (art. 2º, XIII: editar publicações e
+  difundir atividades educativas e científicas). Isso serve à comprovação de
+  experiência prévia e está anotado.
+- O estatuto do IBM **não traz CPF**. Mesmo assim não foi copiado para o
+  repositório: é documento interno até o responsável liberar.
+
 ### 2026-12-24 · Claude · art. 39, III com o texto conferido
 
 - A pendência do art. 39, III passa a trazer o texto vigente do dispositivo,

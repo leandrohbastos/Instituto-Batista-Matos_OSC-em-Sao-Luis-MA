@@ -311,9 +311,53 @@ Estas não são tarefas de assistente. Estão aqui para que nenhum dos dois as
   não é comprovante, nem para afirmar regularidade nem para afirmar irregularidade.
   Nenhum assistente escreve no site, no registro ou em qualquer texto que o CNPJ
   esteja inapto ou regular sem o comprovante da Receita Federal.
-- **Representação.** Quem representa o Instituto e com que poderes depende de ata de
-  eleição e posse registrada. Enquanto não houver, o site não afirma cargo nem
-  mandato de ninguém, e nenhum assistente supõe que Leonardo representa o Instituto.
+### O estatuto do IBM — lido em 24/12/2026
+
+Documento recebido: **1ª alteração do Estatuto do Instituto Batista Matos**,
+assinada em São Luís em **11/01/2025** pela presidente. Confirma dois dados que o
+site já usa: **CNPJ 44.417.225/0001-13** e a sede na **Rua Dr. Carlos Macieira,
+nº 381, Caratatiua, CEP 65036-645, São Luís – MA**.
+
+| Tema | O que o estatuto diz |
+|---|---|
+| Órgãos (art. 10) | Assembleia Geral, Diretoria e Conselho Fiscal |
+| Diretoria (art. 15) | Órgão de representação: Presidente, Vice-Presidente, Secretário e Tesoureiro |
+| Quem representa (art. 16, XIII) | O Presidente representa o Instituto ativa, passiva, em juízo e fora dele |
+| Quem assina parceria (art. 16, V) | O Presidente assina convênios e acordos **em conformidade com o Tesoureiro e o Conselho Fiscal** |
+| Conta bancária (art. 16, VI) | Movimentada pelo Presidente **junto com** o Tesoureiro |
+| Categorias de associado (art. 4) | Fundador, benfeitor, honorário e contribuinte |
+| Quem vota e é votado (art. 6, I e § único) | Só fundadores e contribuintes. Benfeitores e honorários **não** |
+| Admissão de contribuinte (art. 5) | Ficha cadastral analisada e aprovada pela Diretoria, com número de matrícula |
+| Tempo de filiação (art. 30) | Para votar, é preciso estar quite e inscrito como sócio **um ano antes** da convocação da eleição |
+| Mandato (art. 28) | Quatro anos, votação direta e secreta, com reeleição |
+| Conselho Fiscal (art. 20, §3º) | Três membros; **não podem acumular** outros cargos na administração |
+| Diretores de departamento (art. 16, XII) | O Presidente os escolhe em acordo com a Diretoria, apresentando à Assembleia |
+
+**Duas perguntas em aberto, para o responsável e o advogado:**
+
+1. **Essa alteração está registrada?** O art. 40 diz que o estatuto reformado
+   "entrará em vigor na data de seu registro nos órgãos competentes". O arquivo
+   recebido é texto, sem carimbo de cartório. Sem registro, vale o estatuto anterior.
+2. **O art. 30 alcança só o voto ou também a elegibilidade?** O texto fala em
+   "exercer o direito de votar". O art. 6º, I trata de "votar e ser votado" como um
+   direito só. A leitura decide se há espera de um ano para entrar na Diretoria.
+
+**Objeto estatutário (art. 2º), dois pontos que importam ao enquadramento:**
+
+- O inciso **XIII** cobre editar publicações e difundir atividades educativas e
+  científicas. **O livro cabe no objeto do estatuto** — isso ajuda na comprovação
+  de experiência prévia.
+- Os incisos **IV** (promoção gratuita da saúde) e **XXII** (assistência
+  psicossocial e à saúde) são os que mais se parecem com prestação de serviço de
+  saúde. São do estatuto e não se maquiam. O site continua descrevendo a atuação
+  real, que é educação e mobilização, e a nota ao fim dos eixos continua obrigatória.
+
+- **Representação.** Quem representa o IBM é o Presidente (art. 16, XIII), e quem
+  ocupa o cargo depende de ata de eleição e posse registrada, que **ainda não foi
+  apresentada**. A 1ª alteração do estatuto foi assinada em 11/01/2025 por
+  **Liana Maria Ramalho Ferreira Matos**, como presidente. Isso é o que o documento
+  diz; não comprova mandato vigente hoje. O site **não afirma cargo nem mandato de
+  ninguém**, e nenhum assistente supõe que Leonardo representa o IBM.
 - **Art. 39, III da Lei nº 13.019/2014.** Texto vigente, conferido em 24/12/2026:
   fica impedida de celebrar parceria a OSC que "tenha como dirigente membro de
   Poder ou do Ministério Público, ou dirigente de órgão ou entidade da
