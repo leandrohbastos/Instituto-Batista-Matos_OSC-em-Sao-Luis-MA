@@ -96,6 +96,24 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · correção de atribuição entre IBM e Instituto Mearim
+
+- O responsável esclareceu o arranjo: o **Instituto Mearim articula** as ações e
+  ainda não tem CNPJ; o **IBM tem a documentação** e é quem está legalmente
+  habilitado, mas **ainda não tem atuação prática própria**.
+- **Isso tornou errado um texto que eu mesmo escrevi hoje de manhã.** Eu havia
+  posto "o Instituto fomenta ações de enfrentamento da hanseníase" em Penalva,
+  Vitória do Mearim e Arari. Trocado por "o IBM participa de ações de
+  enfrentamento da hanseníase articuladas com o Instituto Mearim".
+- O card do Instituto Mearim ganhou uma linha dizendo que ele articula as ações no
+  território, atendendo ao pedido de que o Mearim não saia do texto.
+- Seção nova no `AGENTS.md` com as três regras de atribuição que decorrem disso, e
+  com o ponto da **experiência prévia** do art. 33 da Lei nº 13.019/2014, que é
+  requisito da organização que assina e não se empresta. Pergunta para o advogado,
+  não para assistente.
+- Pendência nova: saber se o Instituto Mearim já existe como associação aguardando
+  CNPJ ou se ainda não foi constituído. Disso depende o card que o site exibe.
+
 ### 2026-12-24 · Claude · o projeto de lei de São Luís cita o livro
 
 - O responsável enviou o texto de um projeto de lei da Câmara Municipal de São

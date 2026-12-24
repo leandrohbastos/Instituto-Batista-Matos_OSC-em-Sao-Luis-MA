@@ -318,10 +318,45 @@ Estas não são tarefas de assistente. Estão aqui para que nenhum dos dois as
   em certas situações de dirigente. O alcance depende do cargo, da esfera e do grau
   de parentesco, e exige leitura de advogado junto com as demais vedações da lei.
   Não presuma impedimento nem ausência dele.
-- **Relação com o Instituto Mearim.** O responsável confirmou em 24/12/2026 que
-  **não existe documento** formalizando a parceria. O site diz "junto com" e
-  mantém as duas como organizações independentes. A palavra "parceria" só entra
-  com o instrumento e a data.
+### O arranjo entre o IBM e o Instituto Mearim — leia antes de escrever qualquer texto
+
+Informado pelo responsável em 24/12/2026, e decisivo para o tom de todo o site:
+
+- O **Instituto Mearim de Saúde Única e Patrimônio** é quem **articula** as
+  atividades desenvolvidas até aqui. Ainda **não tem CNPJ** e por isso não pode
+  firmar nada.
+- O **IBM** tem a documentação e é **quem está legalmente habilitado hoje**, mas
+  **ainda não tem atuação prática própria**.
+- Quando o Mearim se constituir, passará a executar as atividades do projeto, e a
+  relação continua.
+
+Três consequências para o texto do site:
+
+1. **Não escreva que o IBM "realiza", "executa" ou "desenvolve" essas ações.** Ele
+   participa de ações articuladas pelo Mearim. O site usa "participa de ações
+   articuladas com". Atribuir ao IBM atuação que ele ainda não tem é o erro mais
+   caro possível aqui: é exatamente o que um avaliador de programa de benefício e
+   um parecerista de chamamento público vão checar.
+2. **Não dê protagonismo exclusivo ao IBM.** O responsável pediu expressamente que
+   o Mearim apareça, ainda que com menos intensidade, por ser quem vai executar.
+3. **"Parceria" continua fora** enquanto não houver instrumento. E não há como
+   haver: sem CNPJ, o Mearim não é pessoa jurídica e não assina.
+
+- **Experiência prévia — ponto para o advogado.** O art. 33 da Lei nº 13.019/2014
+  exige da OSC que celebra a parceria experiência prévia na realização, com
+  efetividade, do objeto ou de objeto semelhante. Essa experiência é **da
+  organização que assina**, e não se toma emprestada de outra. Como o IBM é quem
+  tem CNPJ e o Mearim é quem tem a prática, isso precisa ser enfrentado com
+  advogado, e não contornado no texto do site. Duas perguntas para levar a ele: o
+  que serve de prova de experiência prévia (relatórios de atividades, publicações,
+  declarações e prêmios costumam servir), e se a **atuação em rede** prevista na
+  própria lei resolve o caso, com uma OSC celebrante e outra executante não
+  celebrante.
+- **Situação jurídica do Instituto Mearim.** Falta saber se ele existe como
+  associação com estatuto e ata e só aguarda o CNPJ, ou se ainda não foi
+  constituído. Disso depende se o site pode manter o card que o apresenta como
+  "organização independente", ao lado do IBM. Enquanto não se souber, o card fica
+  como está, mas isso precisa ser confirmado antes de o site ir ao ar.
 - **A lei de Arari — resolvido em 24/12/2026.** É a **Lei Municipal nº 143, de 25
   de setembro de 2023**, de Arari – MA: "Estabelece Diretrizes para Implementação
   do Programa de Orientação, Conscientização, Prevenção e Combate da Hanseníase no
