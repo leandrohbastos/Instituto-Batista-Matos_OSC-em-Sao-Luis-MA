@@ -92,6 +92,24 @@ Ao chamar um arquivo com sufixo de versão (`?v=...`), **use o mesmo sufixo para
 mesmo arquivo em todas as páginas**. Sufixos diferentes fazem o navegador guardar
 cópias duplicadas do mesmo recurso.
 
+### O sufixo `?v=` e a prévia — conferido em 24/12/2026
+
+**Não remova os sufixos `?v=` do repositório.** No Cloudflare eles funcionam e são
+o que força o navegador a buscar a versão nova em vez da guardada em cache.
+
+Existe uma prévia publicada como artefato do Claude, fora do repositório, usada
+para o responsável olhar o site antes de aprovar. Nela as imagens com `?v=`
+**não carregavam**, enquanto as sem sufixo carregavam. A prévia serve arquivo por
+caminho exato.
+
+A correção é na cópia da prévia, nunca no repositório. Quem for regerar a prévia:
+copie `public/`, retire `_headers`, `robots.txt` e `sitemap.xml`, troque
+`href="pasta/"` por `href="pasta/index.html"` e **retire o sufixo `?v=...` de todo
+recurso** — nos HTML e também no `style.css`.
+
+Se um assistente vir imagem faltando na prévia, **o defeito é da prévia, não do
+site**. Confira antes servindo `public/` localmente, como descrito na seção 7.
+
 ---
 
 ## 4. Identidade visual

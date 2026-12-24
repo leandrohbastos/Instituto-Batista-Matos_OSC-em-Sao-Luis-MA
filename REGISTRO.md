@@ -96,6 +96,20 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · imagens sumidas na prévia: era o sufixo `?v=`
+
+- O responsável relatou que as imagens novas não apareciam na prévia. Eram
+  exatamente as seis com sufixo `?v=20261224`: as quatro fotos de lançamento e as
+  duas ilustrações do livro. As antigas, sem sufixo, apareciam.
+- **Não é defeito do site.** A prévia serve arquivo por caminho exato. No
+  Cloudflare o sufixo funciona e é necessário.
+- Prévia regerada a partir do estado atual de `public/`, com 43 sufixos removidos
+  **apenas na cópia** — incluindo os do `style.css` e dos logotipos. Republicada.
+  Conferido antes: três páginas com fotos, nenhuma imagem quebrada, nenhuma
+  resposta de erro.
+- Regra entrou na seção 3 do `AGENTS.md`, com o procedimento de regeração. **Nenhum
+  assistente deve remover sufixo `?v=` do repositório por causa da prévia.**
+
 ### 2026-12-24 · Claude · proposta replicável para municípios
 
 - Gerado documento de proposta replicável, para apresentar em São Luís e demais
