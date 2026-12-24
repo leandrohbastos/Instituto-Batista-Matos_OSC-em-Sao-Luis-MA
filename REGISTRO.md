@@ -96,6 +96,26 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · proposta replicável para municípios
+
+- Gerado documento de proposta replicável, para apresentar em São Luís e demais
+  municípios: https://claude.ai/artifact/PfnKitY25Bwyaxu5Jietes
+- Modelo em quatro etapas — marco legal, programa, material, território — com
+  responsável nomeado em cada uma. **As etapas 1 e 2 são do poder público** e
+  nenhuma organização de fora as executa. Isso está dito no documento.
+- **Argumento registrado para uso geral:** quando perguntarem por que duas
+  organizações e não uma, a resposta é que uma tem a prática e a outra tem o tempo
+  de existência exigido pelo MROSC. O arranjo existe para cumprir a lei, não para
+  contorná-la. É explicável a parecerista e vale dizer antes de ser perguntado.
+- O precedente de Arari entrou com **atribuição correta**: a lei e o comitê são
+  atos do município; as organizações apresentaram minuta e acompanharam. O
+  documento também diz que o percurso de Arari levou três anos.
+- São Luís: o ponto de entrada é o projeto de lei que cita o livro. O documento traz
+  `[FALTA CONFIRMAR]` no número, data e situação, conforme a regra de não inventar.
+- Também gerado, em conversa, um **prompt para organizar as ações de Janeiro Roxo
+  2027** em três frentes (território, comunicação, institucional), carregando as
+  regras de atribuição IBM/Mearim. Não foi salvo em arquivo.
+
 ### 2026-12-24 · Claude · marcador temporário para testar a publicação
 
 - Ramo **`teste-de-publicacao`**, proposta **#7**. Acrescenta ao cabeçalho da
