@@ -96,6 +96,23 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · leitura do Plano-Mestre auditado e correção do art. 33
+
+- O responsável enviou o **Plano-Mestre Intermunicipal de Janeiro Roxo 2027**,
+  resultado da auditoria externa sobre as treze ações. O arquivo não entrou no
+  repositório.
+- **Correção no `AGENTS.md`, erro meu:** o prazo mínimo de existência do art. 33
+  é 1 ano (município), 2 (estado ou DF), 3 (União), com redução possível por ato
+  do ente. O texto anterior dizia que cada município fixava o seu. O Plano-Mestre
+  estava certo nesse ponto.
+- **Conferido:** governadores eleitos em 2026 tomam posse em **6/1/2027** (EC
+  111/2021). Qualquer nota à nova gestão estadual chega num governo de dias.
+- Pontos do Plano-Mestre a corrigir antes de derivar os cinco documentos, listados
+  na conversa: o Mearim já está constituído (falta só o CNPJ); a Lei Municipal
+  nº 143/2023 de Arari não aparece; a formulação do prêmio de 2022 deve seguir a
+  da orelha do livro; pedir estoque de insumos clínicos às secretarias aproxima
+  do campo assistencial; restos de marcação (`[span_59]`) no texto.
+
 ### 2026-12-24 · Claude · conjunto de ações de Janeiro Roxo 2027 para auditoria
 
 - Documento com treze ações possíveis, para o responsável auditar com ChatGPT e

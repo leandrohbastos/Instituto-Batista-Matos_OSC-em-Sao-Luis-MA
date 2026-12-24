@@ -496,8 +496,10 @@ Três consequências para o texto do site:
   do site pode apresentá-lo como associação constituída em 2026.
 - **Tempo de existência, e por que o arranjo faz sentido.** Além do CNPJ, as
   parcerias do MROSC exigem tempo mínimo de existência comprovado por cadastro
-  ativo no CNPJ: na esfera federal são três anos, nos estados costumam ser dois, e
-  cada município fixa o seu. O Mearim é de 2026. Mesmo com CNPJ amanhã, levaria
+  ativo no CNPJ (art. 33, V, "a", conferido em 24/12/2026): **um ano** para
+  parceria com município, **dois** com estado ou Distrito Federal, **três** com a
+  União. Cada ente pode reduzir o prazo por ato específico, se nenhuma organização
+  o atingir. (Corrigido: a versão anterior dizia que "cada município fixa o seu".) O Mearim é de 2026. Mesmo com CNPJ amanhã, levaria
   anos para cumprir esse requisito sozinho. O IBM, constituído em 07/08/2021, já
   tem o tempo. **É esse o motivo de fundo do arranjo**, e não só o CNPJ. Vale
   registrar porque é uma razão legítima e explicável a um parecerista.
