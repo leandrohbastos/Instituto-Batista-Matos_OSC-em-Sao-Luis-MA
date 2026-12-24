@@ -96,6 +96,22 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · plano de regularização (Claude Doc)
+
+- Gerado o documento operacional que o responsável vai enviar à presidência do IBM
+  e ao advogado, com o que cabe ao contador:
+  https://claude.ai/artifact/TUHBFkBBLBu9B9xgnCBHx1
+- Estrutura: tabela geral de 13 itens em quatro ondas, com responsável editável;
+  seções por destinatário; desenho do caminho crítico; limites do que se afirma.
+- **A regra de ordem que o desenho fixa:** sem ata registrada em cartório, a Receita
+  não atualiza o quadro, o Cartão CNPJ sai com o responsável antigo e as certidões
+  não servem. Duas frentes correm em paralelo desde já: parecer do advogado e
+  levantamento do contador.
+- Convive com o documento anterior
+  (https://claude.ai/artifact/EYh3Sff888joxaJEnrSd5K), que trata da posição do
+  responsável junto às duas instituições. Este é o plano; aquele é o enquadramento.
+- Interno. Não entra em `public/` nem no Kit.
+
 ### 2026-12-24 · Claude · vínculo nos municípios é de médico contratado
 
 - O responsável precisou: nos três municípios ele é **médico contratado**, não
