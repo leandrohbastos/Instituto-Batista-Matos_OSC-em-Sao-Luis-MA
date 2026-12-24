@@ -401,6 +401,19 @@ da pendência. **Não mudar isso.**
 3. A 1ª alteração do estatuto, de 11/01/2025, **está registrada**? O art. 40
    condiciona a vigência ao registro.
 
+**Em 24/12/2026 o responsável informou que não sabe afirmar** se a ata da diretoria
+atual já está em cartório ou se falta apenas a atualização na Receita Federal. São
+três cenários, com esforços muito diferentes: ata registrada (falta só a Receita),
+ata existente mas sem registro (falta registrar, conferindo antes edital e quórum
+do art. 14), ou nenhuma ata da diretoria atual (é preciso assembleia).
+
+**O caminho para sair da dúvida**, registrado para que nenhum assistente fique
+especulando: certidão de inteiro teor ou de breve relato no Cartório de Registro
+Civil de Pessoas Jurídicas onde o Instituto está registrado. Ela lista os atos
+registrados com data e número, e costuma ser o documento que a Receita exige para
+atualizar o quadro de administradores. **Enquanto essa certidão não existir, nenhum
+assistente afirma em que cenário o Instituto está.**
+
 - **Art. 39, III da Lei nº 13.019/2014.** Texto vigente, conferido em 24/12/2026:
   fica impedida de celebrar parceria a OSC que "tenha como dirigente membro de
   Poder ou do Ministério Público, ou dirigente de órgão ou entidade da

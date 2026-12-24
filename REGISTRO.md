@@ -96,6 +96,17 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-24 · Claude · o registro da ata é dúvida declarada, não lacuna
+
+- O responsável informou que **não sabe afirmar** se a ata da diretoria atual já
+  está em cartório ou se falta apenas a atualização no CNPJ.
+- Entrou no plano de regularização uma seção própria, "A pergunta que decide o
+  caminho", com os três cenários e o que falta em cada um.
+- **Saída registrada no `AGENTS.md`:** certidão de inteiro teor ou de breve relato
+  no cartório de registro civil de pessoas jurídicas. Responde a pergunta e serve
+  de documento para a Receita. Até ela existir, nenhum assistente afirma em que
+  cenário o Instituto está.
+
 ### 2026-12-24 · Claude · plano de regularização (Claude Doc)
 
 - Gerado o documento operacional que o responsável vai enviar à presidência do IBM
