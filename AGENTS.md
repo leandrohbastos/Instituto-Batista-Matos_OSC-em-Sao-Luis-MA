@@ -86,6 +86,7 @@ responsável quais subdomínios existem — a inscrição é difícil de desfaze
 | `public/_headers` | Segurança e cache no Cloudflare |
 | `public/robots.txt`, `public/sitemap.xml` | Orientação a buscadores |
 | `AGENTS.md`, `REGISTRO.md`, `CLAUDE.md`, `GEMINI.md` | **Internos.** Fora do ar |
+| `MODELO-REGISTRO.md` | **Interno.** Como publicar uma ação comprovada |
 | `INVENTARIO-FOTOS.md` | **Interno.** Origem e situação de cada fotografia |
 
 Ao chamar um arquivo com sufixo de versão (`?v=...`), **use o mesmo sufixo para o
@@ -182,6 +183,22 @@ Instituto executou a obra, e a legenda não pode sugerir isso.
 ---
 
 ## 6. Regras de texto
+
+### Quatro fundamentos, quatro créditos — decidido em 25/12/2026
+
+A página inicial separa: **legado** (Batista Matos e poder público), **atuação do
+Instituto** (só o comprovado), **experiência da rede** (autores, profissionais e outras
+organizações) e **projetos** (propostas). Nunca somar um ao outro. O modelo para
+publicar ação comprovada está em `MODELO-REGISTRO.md`.
+
+- No texto editorial, escreva **"sem fins lucrativos"**. "Sem fins econômicos" só em
+  transcrição literal de documento.
+- O legado **inspira** o Instituto. Não escreva que o Instituto o continua ou o executou.
+- **Ato legislativo** entra só com número, data e fonte. O site não diz que o IBM
+  apresentou minuta, articulou ou é autor. Isso substitui o texto anterior sobre a
+  minuta levada às câmaras.
+- **Janeiro Roxo 2027** é destaque sazonal. Retirar a faixa `.sazonal` ao fim da campanha.
+- Este site não vende o livro, não anuncia preço e não recebe pagamento.
 
 ### O enquadramento institucional é o ponto mais sensível do projeto
 
@@ -577,6 +594,8 @@ Três consequências para o texto do site:
   situação atual na Casa. O arquivo chegou nomeado "PL 05.2026", mas o documento
   não traz número nem data, e nome de arquivo não é número de projeto. Por isso o
   site fala em "projeto de lei" sem número. Com o número e a data, citar.
+- **Lei de Arari, link.** A página de leis da Prefeitura respondeu em 25/12/2026 e está
+  no site: `arari.ma.gov.br/transparencia/atos-normativos-proprios/leis`.
 - **Autoria do projeto de São Luís.** O documento traz o nome do vereador autor.
   O site **não o nomeia**, pela mesma razão das demais menções a parlamentares.
   A autoria é pública e consta do próprio projeto.
@@ -587,6 +606,10 @@ Três consequências para o texto do site:
   Antes de publicar, é preciso, por município: número do projeto, data da aprovação
   na câmara e situação. "Aprovado, aguardando sanção" é afirmação forte e checável;
   publicá-la errada custa caro.
+- **Número do projeto de São Luís — encontrado em 25/12/2026.** É o **Projeto de Lei
+  nº 153/2026**, com a mesma ementa do texto recebido, no portal da Câmara. A imprensa
+  noticiou aprovação em plenário em 14/12/2026. Turno, sanção e publicação não foram
+  confirmados em fonte oficial. Vira "lei" no site só com número e publicação.
 - **Nomes de vereadores no site.** O responsável informou que colaborou na lei de
   Arari junto com uma vereadora da época. O site **não nomeia** nenhum parlamentar.
   O Instituto leva o nome de um ex-vereador, e nomear políticos aproxima o texto de

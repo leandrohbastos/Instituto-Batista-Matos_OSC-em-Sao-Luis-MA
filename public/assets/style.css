@@ -125,14 +125,6 @@ main:focus { outline: none; }
    usa o azul principal, que da 5,7:1. ----------------------------------- */
 .eyebrow--brand { color: var(--brand); }
 
-/* Subtítulo da primeira dobra: diz em três palavras o campo de atuação, antes
-   do parágrafo de apresentação. --------------------------------------------- */
-.hero__subtitle {
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.18rem; line-height: 1.35; color: var(--heading);
-  margin: 2px 0 12px;
-}
-.hero__secundario { font-size: 14.5px; color: var(--ink2); margin: 14px 0 0; }
 
 /* Etiqueta de situação. Separa material pronto de projeto em desenvolvimento,
    que é a distinção que o site não pode borrar. ----------------------------- */
@@ -632,3 +624,57 @@ main:focus { outline: none; }
   .eixos-projeto li:last-child { grid-column: 1 / -1; }
 }
 @media print { .componente { break-inside: avoid; background: #fff; } }
+
+/* ==========================================================================
+   REVISÃO DE 25/12/2026 — quatro fundamentos: legado, atuação comprovada,
+   experiência da rede e projetos.
+   ========================================================================== */
+.hero__chamada {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.3rem, 3vw, 1.7rem); line-height: 1.3; color: var(--brand);
+  margin: 0 0 14px;
+}
+/* Destaque sazonal. Retirar da página inicial ao fim de janeiro de 2027. ---- */
+.sazonal {
+  display: block; margin-top: 24px; padding: 13px 16px; max-width: 62ch;
+  background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--roxo);
+  border-radius: 6px; color: var(--ink2); font-size: 14.5px; text-decoration: none;
+}
+.sazonal b { color: var(--roxo); margin-right: 4px; }
+.sazonal:hover span { text-decoration: underline; }
+
+.legado-resumo { display: grid; gap: 20px; align-items: start; }
+.legado-resumo img { width: 150px; height: auto; display: block; border-radius: 8px; }
+.legado-resumo .lead-body { margin-bottom: 14px; }
+
+.fundamentos, .atos { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px 26px; }
+.fundamentos li { border-top: 2px solid var(--brand); padding-top: 12px; }
+.fundamentos h3 { font-size: 17.5px; margin-bottom: 6px; }
+.fundamentos p { font-size: 15px; color: var(--ink2); line-height: 1.55; margin: 0; }
+.fundamentos a { display: inline-flex; align-items: center; min-height: 44px; font-size: 14.5px; font-weight: 600; }
+#registros { scroll-margin-top: 1.5rem; }
+
+.atos { gap: 14px; margin-top: 14px; }
+.atos p { font-size: 14.5px; color: var(--ink2); }
+.atos .situacao { font-size: 12px; margin-bottom: 10px; }
+.atos .situacao--pronto { color: var(--heading); }
+.atos .situacao--obra { color: var(--sand); }
+.atos .item-meta { font-size: 13.5px; margin: 0; }
+.recursos--rede { margin-top: 12px; }
+.recursos--rede li { font-size: 15px; line-height: 1.55; }
+
+.identidade { margin: 0 0 16px; }
+.identidade div { padding: 8px 0; border-top: 1px solid var(--line); }
+.identidade dt { font-size: 12.5px; color: var(--ink2); }
+.identidade dd { margin: 0; font-size: 14.5px; font-weight: 600; color: var(--ink); }
+
+@media (min-width: 620px) {
+  .fundamentos, .atos { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .legado-resumo { grid-template-columns: 170px minmax(0, 1fr); gap: 28px; }
+  .legado-resumo img { width: 100%; }
+}
+@media (max-width: 899px) and (min-width: 620px) {
+  /* Sete itens de menu: marca em cima, menu em uma linha. */
+  .site-header__inner { gap: 0 24px; padding-top: 6px; padding-bottom: 4px; }
+}
+@media print { .sazonal { display: none; } .atos .card { background: #fff; } }

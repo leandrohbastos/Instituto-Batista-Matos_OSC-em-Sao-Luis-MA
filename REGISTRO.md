@@ -97,6 +97,21 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-25 · Claude · revisão estratégica em quatro fundamentos
+
+- Ramo **`revisao-estrategica`**, criado sobre `projeto-des-manchar`. **Contém a proposta
+  #8**: se esta entrar no `main`, a #8 fica resolvida junto.
+- Página inicial: chamada nova, faixa do Janeiro Roxo 2027, seções `#legado`, `#atuacao`
+  (com `#registros`) e `#janeiro-roxo`; `#rede` reescrita; transparência com identificação.
+- **Retirado de propósito, não recolocar sem prova:** a minuta levada a vereadores, a lista
+  de municípios onde foi apresentada e o Comitê Gestor de Arari, cujo ato formal não foi
+  localizado.
+- Projeto de lei de São Luís agora tem número: 153/2026. Lei de Arari ganhou link testado.
+- Livro: sem dados repetidos nem destaque ao custeio. O custeio segue na ficha técnica.
+- Legado: retirada a menção a disputas eleitorais; "inspira" no lugar de "dá continuidade".
+- "Sem fins lucrativos" em todas as páginas. `style.css?v=20261225b`.
+- O relatório de pendências é um documento privado do responsável, fora deste repositório.
+
 ### 2026-12-25 · Claude · decisões do responsável sobre o bloco DES-MANCHAR
 
 - **Aplicativo:** nenhuma menção a prioridade até a avaliação com o advogado.
