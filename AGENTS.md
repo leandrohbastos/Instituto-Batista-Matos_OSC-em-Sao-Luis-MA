@@ -237,12 +237,12 @@ final não muda conforme as respostas.** Nenhum texto do site, de ofício ou de
 proposta pode sugerir que o aplicativo avalia, classifica ou indica risco. Orientar
 o olhar é educação; avaliar o achado é ato clínico da rede pública.
 
-**Divergência a decidir pelo responsável — 25/12/2026.** A arquitetura do aplicativo
-de 01/10/2026, citada na proposta editorial, prevê orientar a **prioridade** e o
-**tipo de avaliação**, com um motor de triagem. Isso contraria a regra acima, que foi
-escrita por assistente em 24/12 e não por advogado. O art. 1º da RDC exclui, entre
-outros, software de bem-estar; em qual lado o aplicativo cai é questão de parecer. Até
-a decisão, o site **não menciona prioridade, triagem nem classificação**.
+**Prioridade no aplicativo: decidido em 25/12/2026, até parecer.** A arquitetura de
+01/10/2026 prevê orientar a **prioridade** e o **tipo de avaliação**, com um motor de
+triagem. O responsável decidiu que o site **não menciona prioridade, triagem nem
+classificação** até avaliar a questão com o advogado. A regra acima foi escrita por
+assistente, não por advogado, e pode mudar com o parecer. O art. 1º da RDC exclui,
+entre outros, software de bem-estar; em que lado o aplicativo cai é o que se pergunta.
 
 ### Projeto, livro e aplicativo são coisas diferentes
 
@@ -251,6 +251,9 @@ a decisão, o site **não menciona prioridade, triagem nem classificação**.
 - **Aplicativo DES-MANCHAR:** ferramenta em desenvolvimento, três percursos.
 - **Recursos complementares:** chatbot, exposição, atividades pedagógicas e
   cartografia social. Em planejamento. O chatbot não é um quarto percurso.
+
+**Exposição:** o responsável informou em 25/12/2026 que a pauta é dele e que pode ser
+citada como planejada. Não anunciar data, local nem realização sem confirmação.
 
 "DES-MANCHAR" sozinho é o projeto. Para a ferramenta, escreva "aplicativo".
 

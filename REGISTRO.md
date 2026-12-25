@@ -97,6 +97,14 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-25 · Claude · decisões do responsável sobre o bloco DES-MANCHAR
+
+- **Aplicativo:** nenhuma menção a prioridade até a avaliação com o advogado.
+- **Capa do livro na página inicial:** autorizada.
+- **Exposição:** pauta de responsabilidade de Leonardo; segue como planejada.
+- O texto da prévia já estava assim. Nenhuma página mudou. A proposta #8 aguarda a
+  aprovação para entrar no `main`.
+
 ### 2026-12-25 · Claude · DES-MANCHAR vira projeto integrado na página inicial
 
 - Ramo **`projeto-des-manchar`**, criado a partir do `main`. Traz também os seis
