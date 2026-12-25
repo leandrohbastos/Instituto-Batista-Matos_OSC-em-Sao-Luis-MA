@@ -97,6 +97,132 @@ Marque com `[x]` quando concluir e diga em que entrada do histórico isso aconte
 
 Mais recente primeiro.
 
+### 2026-12-25 · Claude · DES-MANCHAR vira projeto integrado na página inicial
+
+- Ramo **`projeto-des-manchar`**, criado a partir do `main`. Traz também os seis
+  commits de documentação que ficaram no `revisao-pos-auditoria` depois do merge.
+- Reescrito só o bloco de hanseníase em `#propostas`, conforme a proposta editorial
+  de 25/12 enviada pelo responsável: projeto, cinco eixos, livro e aplicativo em
+  cartões separados, recursos complementares e território. Âncora `#des-manchar`.
+- **Não adotado de propósito:** a frase de que o aplicativo orienta "a prioridade e o
+  tipo de avaliação". Ver a divergência registrada no `AGENTS.md`.
+- A explicação do aplicativo abre com `<details>`, elemento nativo, sem JavaScript.
+- Cor nova `--roxo`, restrita a este projeto.
+- Sufixo do `style.css` passou a `?v=20261225` em **todas** as páginas.
+- `#rede` não mudou. A situação por município, sugerida na proposta, fica pendente
+  dos documentos de cada cidade.
+
+### 2026-12-24 · Claude · conjunto revisado após a avaliação do Gemini
+
+- Reavaliação com foco em educação em saúde, aplicativos, livro, igrejas e
+  iniciativa privada: https://claude.ai/artifact/NWe9mVs7ZeWQGQbZF3Epqx
+- **Achado que entrou no `AGENTS.md`:** "autoexame direcionado" pode enquadrar o
+  DES-MANCHAR como dispositivo médico pela RDC nº 657/2022 da Anvisa, já que
+  triagem de sintomas é exemplo citado. A regra registrada é que o aplicativo
+  informa e encaminha, sem concluir nada sobre o usuário.
+- **Erro meu, corrigido:** eu havia posto igrejas e lideranças comunitárias (T5)
+  no canto de maior esforço e menor valor. Está errado. Em janeiro a reunião
+  religiosa já existe toda semana, enquanto a escolar não existe. Virou a
+  principal frente do mês, desdobrada em E1 (aviso lido no culto) e E2 (roda).
+- **Ações novas:** E1, E2, E3 (custeio de impressão pelo comércio local, sem
+  contrapartida de marca) e A1 (especificação educativa do aplicativo).
+- **Regra de conflito de interesses registrada no documento:** nenhuma empresa
+  ligada a dirigente, ao médico articulador ou a familiar seu deve financiar ou
+  patrocinar peça do projeto; se ocorrer, exige declaração em ata, sem marca e com
+  registro de valor.
+- **Lacuna apontada ao responsável:** quantos exemplares do livro há em estoque.
+  Limita T3 e parte das frentes.
+
+### 2026-12-24 · Claude · kit de registro de Janeiro Roxo pronto
+
+- Três formulários para imprimir antes de 04/01/2027, conforme o Plano-Mestre:
+  lista de presença, termo de entrega de exemplares e autorização de uso de
+  imagem. https://claude.ai/artifact/7irb9hYcvZDz2gjh4Z3ZHf
+- A **lista de presença** traz a declaração de atuação que separa o papel de autor
+  e articulador do contrato de prestação de serviços de saúde com o município.
+  Sem ela no papel, uma atividade educativa na rede pode ser lida depois como hora
+  contratada ou como atendimento.
+- O **termo de entrega** exige carimbo da unidade. Assinatura sozinha prova que
+  alguém recebeu; o carimbo prova que uma unidade pública recebeu.
+- A **autorização de imagem** é só para maiores de 18 anos, de propósito: a regra
+  de nenhuma criança ou adolescente identificável continua valendo.
+- **Regra registrada sobre a guarda:** os formulários preenchidos têm dado pessoal
+  de terceiros e **nunca entram no repositório**, nem fora de `public/`. O que pode
+  ser publicado é o relatório consolidado sem os anexos, com data, local, tipo de
+  atividade e número de participantes.
+- O modelo do relatório consolidado não foi feito ainda: só faz sentido quando
+  houver atividade para relatar.
+
+### 2026-12-24 · Claude · leitura do Plano-Mestre auditado e correção do art. 33
+
+- O responsável enviou o **Plano-Mestre Intermunicipal de Janeiro Roxo 2027**,
+  resultado da auditoria externa sobre as treze ações. O arquivo não entrou no
+  repositório.
+- **Correção no `AGENTS.md`, erro meu:** o prazo mínimo de existência do art. 33
+  é 1 ano (município), 2 (estado ou DF), 3 (União), com redução possível por ato
+  do ente. O texto anterior dizia que cada município fixava o seu. O Plano-Mestre
+  estava certo nesse ponto.
+- **Conferido:** governadores eleitos em 2026 tomam posse em **6/1/2027** (EC
+  111/2021). Qualquer nota à nova gestão estadual chega num governo de dias.
+- Pontos do Plano-Mestre a corrigir antes de derivar os cinco documentos, listados
+  na conversa: o Mearim já está constituído (falta só o CNPJ); a Lei Municipal
+  nº 143/2023 de Arari não aparece; a formulação do prêmio de 2022 deve seguir a
+  da orelha do livro; pedir estoque de insumos clínicos às secretarias aproxima
+  do campo assistencial; restos de marcação (`[span_59]`) no texto.
+
+### 2026-12-24 · Claude · conjunto de ações de Janeiro Roxo 2027 para auditoria
+
+- Documento com treze ações possíveis, para o responsável auditar com ChatGPT e
+  Gemini: https://claude.ai/artifact/Hau8Nf9XQAgEqvpb7UAEyy
+- Códigos T (território), C (comunicação), I (institucional), R (registro), para
+  as três auditorias se referirem às mesmas ações. Traz critérios de pontuação e
+  método de comparação, para convergirem em vez de cada uma trazer lista nova.
+- **Restrição que derruba o óbvio:** janeiro é férias escolares, e o método do
+  livro é escolar. Quem trabalha em janeiro são agentes comunitários de saúde,
+  equipes de unidade básica e secretarias. Anotar para não propor oficina em
+  escola em janeiro.
+- **Critério de escolha registrado:** o IBM não tem atuação própria registrada, e
+  o art. 33 exige experiência prévia de quem assina. Por isso uma ação pequena com
+  lista de presença e foto datada vale mais que três grandes sem registro. A ação
+  R1, o relatório, é a recomendação principal.
+- O documento repete as regras de atribuição e enquadramento como limite também
+  **para o que os auditores propuserem** — inclusive a proibição de triagem,
+  exame ou busca ativa de caso, que seria atendimento e cabe ao município.
+
+### 2026-12-24 · Claude · imagens sumidas na prévia: era o sufixo `?v=`
+
+- O responsável relatou que as imagens novas não apareciam na prévia. Eram
+  exatamente as seis com sufixo `?v=20261224`: as quatro fotos de lançamento e as
+  duas ilustrações do livro. As antigas, sem sufixo, apareciam.
+- **Não é defeito do site.** A prévia serve arquivo por caminho exato. No
+  Cloudflare o sufixo funciona e é necessário.
+- Prévia regerada a partir do estado atual de `public/`, com 43 sufixos removidos
+  **apenas na cópia** — incluindo os do `style.css` e dos logotipos. Republicada.
+  Conferido antes: três páginas com fotos, nenhuma imagem quebrada, nenhuma
+  resposta de erro.
+- Regra entrou na seção 3 do `AGENTS.md`, com o procedimento de regeração. **Nenhum
+  assistente deve remover sufixo `?v=` do repositório por causa da prévia.**
+
+### 2026-12-24 · Claude · proposta replicável para municípios
+
+- Gerado documento de proposta replicável, para apresentar em São Luís e demais
+  municípios: https://claude.ai/artifact/PfnKitY25Bwyaxu5Jietes
+- Modelo em quatro etapas — marco legal, programa, material, território — com
+  responsável nomeado em cada uma. **As etapas 1 e 2 são do poder público** e
+  nenhuma organização de fora as executa. Isso está dito no documento.
+- **Argumento registrado para uso geral:** quando perguntarem por que duas
+  organizações e não uma, a resposta é que uma tem a prática e a outra tem o tempo
+  de existência exigido pelo MROSC. O arranjo existe para cumprir a lei, não para
+  contorná-la. É explicável a parecerista e vale dizer antes de ser perguntado.
+- O precedente de Arari entrou com **atribuição correta**: a lei e o comitê são
+  atos do município; as organizações apresentaram minuta e acompanharam. O
+  documento também diz que o percurso de Arari levou três anos.
+- São Luís: o ponto de entrada é o projeto de lei que cita o livro. O documento traz
+  `[FALTA CONFIRMAR]` no número, data e situação, conforme a regra de não inventar.
+- Também gerado, em conversa, um **prompt para organizar as ações de Janeiro Roxo
+  2027** em três frentes (território, comunicação, institucional), carregando as
+  regras de atribuição IBM/Mearim. Não foi salvo em arquivo.
+
 ### 2026-12-24 · Antigravity · merge de `revisao-pos-auditoria` em `main`
 
 - Por autorização expressa do responsável, `origin/revisao-pos-auditoria`

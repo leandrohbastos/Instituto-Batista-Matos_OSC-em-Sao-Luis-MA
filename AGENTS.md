@@ -92,6 +92,24 @@ Ao chamar um arquivo com sufixo de versão (`?v=...`), **use o mesmo sufixo para
 mesmo arquivo em todas as páginas**. Sufixos diferentes fazem o navegador guardar
 cópias duplicadas do mesmo recurso.
 
+### O sufixo `?v=` e a prévia — conferido em 24/12/2026
+
+**Não remova os sufixos `?v=` do repositório.** No Cloudflare eles funcionam e são
+o que força o navegador a buscar a versão nova em vez da guardada em cache.
+
+Existe uma prévia publicada como artefato do Claude, fora do repositório, usada
+para o responsável olhar o site antes de aprovar. Nela as imagens com `?v=`
+**não carregavam**, enquanto as sem sufixo carregavam. A prévia serve arquivo por
+caminho exato.
+
+A correção é na cópia da prévia, nunca no repositório. Quem for regerar a prévia:
+copie `public/`, retire `_headers`, `robots.txt` e `sitemap.xml`, troque
+`href="pasta/"` por `href="pasta/index.html"` e **retire o sufixo `?v=...` de todo
+recurso** — nos HTML e também no `style.css`.
+
+Se um assistente vir imagem faltando na prévia, **o defeito é da prévia, não do
+site**. Confira antes servindo `public/` localmente, como descrito na seção 7.
+
 ---
 
 ## 4. Identidade visual
@@ -114,6 +132,7 @@ histórico, com a telha e o barro como cor de apoio.
 | `--line` | `#d8e3e8` | Divisórias |
 | `--ink` | `#17211f` | Texto |
 | `--ink2` | `#52615e` | Texto secundário |
+| `--roxo` | `#6b4a8e` | Só no projeto DES-MANCHAR: filete, rótulo e números |
 
 - **Larguras:** `--max` 1180 px na página institucional, `--max-doc` 820 px em
   `/kit` e no 404, onde a leitura é corrida.
@@ -201,6 +220,39 @@ Enquanto um documento não estiver publicado, a página diz que ele **não está
 disponível** e encaminha ao e-mail. Não escreva que relatórios "ficam à disposição"
 antes de estarem. Não crie botão que leve a arquivo inexistente nem a página
 externa incompleta: quando o destino estiver em construção, diga isso no site.
+
+### O aplicativo DES-MANCHAR e a linha do dispositivo médico
+
+Conferido em 24/12/2026. A **RDC nº 657/2022 da Anvisa** dispõe sobre a
+regularização de software como dispositivo médico, e **triagem de sintomas** é um
+dos exemplos de software que se enquadram nessa categoria e exigem regularização.
+
+**Consequência para todo texto do projeto:** o aplicativo informa, orienta e
+encaminha. **Não pontua, não classifica, não conclui, não analisa foto, não diz
+probabilidade e não guarda resposta de saúde do usuário.** Se houver sequência de
+perguntas, a tela final é a mesma para todos: procurar a unidade de saúde.
+
+O teste prático, para qualquer assistente que escreva sobre o aplicativo: **a tela
+final não muda conforme as respostas.** Nenhum texto do site, de ofício ou de
+proposta pode sugerir que o aplicativo avalia, classifica ou indica risco. Orientar
+o olhar é educação; avaliar o achado é ato clínico da rede pública.
+
+**Divergência a decidir pelo responsável — 25/12/2026.** A arquitetura do aplicativo
+de 01/10/2026, citada na proposta editorial, prevê orientar a **prioridade** e o
+**tipo de avaliação**, com um motor de triagem. Isso contraria a regra acima, que foi
+escrita por assistente em 24/12 e não por advogado. O art. 1º da RDC exclui, entre
+outros, software de bem-estar; em qual lado o aplicativo cai é questão de parecer. Até
+a decisão, o site **não menciona prioridade, triagem nem classificação**.
+
+### Projeto, livro e aplicativo são coisas diferentes
+
+- **Projeto DES-MANCHAR:** a estratégia inteira, com cinco eixos. É proposta.
+- **O Mapa da Pele:** livro publicado, obra dos autores.
+- **Aplicativo DES-MANCHAR:** ferramenta em desenvolvimento, três percursos.
+- **Recursos complementares:** chatbot, exposição, atividades pedagógicas e
+  cartografia social. Em planejamento. O chatbot não é um quarto percurso.
+
+"DES-MANCHAR" sozinho é o projeto. Para a ferramenta, escreva "aplicativo".
 
 ### Material educativo sobre hanseníase
 
@@ -478,8 +530,10 @@ Três consequências para o texto do site:
   do site pode apresentá-lo como associação constituída em 2026.
 - **Tempo de existência, e por que o arranjo faz sentido.** Além do CNPJ, as
   parcerias do MROSC exigem tempo mínimo de existência comprovado por cadastro
-  ativo no CNPJ: na esfera federal são três anos, nos estados costumam ser dois, e
-  cada município fixa o seu. O Mearim é de 2026. Mesmo com CNPJ amanhã, levaria
+  ativo no CNPJ (art. 33, V, "a", conferido em 24/12/2026): **um ano** para
+  parceria com município, **dois** com estado ou Distrito Federal, **três** com a
+  União. Cada ente pode reduzir o prazo por ato específico, se nenhuma organização
+  o atingir. (Corrigido: a versão anterior dizia que "cada município fixa o seu".) O Mearim é de 2026. Mesmo com CNPJ amanhã, levaria
   anos para cumprir esse requisito sozinho. O IBM, constituído em 07/08/2021, já
   tem o tempo. **É esse o motivo de fundo do arranjo**, e não só o CNPJ. Vale
   registrar porque é uma razão legítima e explicável a um parecerista.
