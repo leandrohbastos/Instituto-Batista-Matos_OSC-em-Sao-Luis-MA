@@ -86,11 +86,30 @@ responsável quais subdomínios existem — a inscrição é difícil de desfaze
 | `public/_headers` | Segurança e cache no Cloudflare |
 | `public/robots.txt`, `public/sitemap.xml` | Orientação a buscadores |
 | `AGENTS.md`, `REGISTRO.md`, `CLAUDE.md`, `GEMINI.md` | **Internos.** Fora do ar |
+| `MODELO-REGISTRO.md` | **Interno.** Como publicar uma ação comprovada |
 | `INVENTARIO-FOTOS.md` | **Interno.** Origem e situação de cada fotografia |
 
 Ao chamar um arquivo com sufixo de versão (`?v=...`), **use o mesmo sufixo para o
 mesmo arquivo em todas as páginas**. Sufixos diferentes fazem o navegador guardar
 cópias duplicadas do mesmo recurso.
+
+### O sufixo `?v=` e a prévia — conferido em 24/12/2026
+
+**Não remova os sufixos `?v=` do repositório.** No Cloudflare eles funcionam e são
+o que força o navegador a buscar a versão nova em vez da guardada em cache.
+
+Existe uma prévia publicada como artefato do Claude, fora do repositório, usada
+para o responsável olhar o site antes de aprovar. Nela as imagens com `?v=`
+**não carregavam**, enquanto as sem sufixo carregavam. A prévia serve arquivo por
+caminho exato.
+
+A correção é na cópia da prévia, nunca no repositório. Quem for regerar a prévia:
+copie `public/`, retire `_headers`, `robots.txt` e `sitemap.xml`, troque
+`href="pasta/"` por `href="pasta/index.html"` e **retire o sufixo `?v=...` de todo
+recurso** — nos HTML e também no `style.css`.
+
+Se um assistente vir imagem faltando na prévia, **o defeito é da prévia, não do
+site**. Confira antes servindo `public/` localmente, como descrito na seção 7.
 
 ---
 
@@ -114,6 +133,7 @@ histórico, com a telha e o barro como cor de apoio.
 | `--line` | `#d8e3e8` | Divisórias |
 | `--ink` | `#17211f` | Texto |
 | `--ink2` | `#52615e` | Texto secundário |
+| `--roxo` | `#6b4a8e` | Só no projeto DES-MANCHAR: filete, rótulo e números |
 
 - **Larguras:** `--max` 1180 px na página institucional, `--max-doc` 820 px em
   `/kit` e no 404, onde a leitura é corrida.
@@ -164,6 +184,22 @@ Instituto executou a obra, e a legenda não pode sugerir isso.
 
 ## 6. Regras de texto
 
+### Quatro fundamentos, quatro créditos — decidido em 25/12/2026
+
+A página inicial separa: **legado** (Batista Matos e poder público), **atuação do
+Instituto** (só o comprovado), **experiência da rede** (autores, profissionais e outras
+organizações) e **projetos** (propostas). Nunca somar um ao outro. O modelo para
+publicar ação comprovada está em `MODELO-REGISTRO.md`.
+
+- No texto editorial, escreva **"sem fins lucrativos"**. "Sem fins econômicos" só em
+  transcrição literal de documento.
+- O legado **inspira** o Instituto. Não escreva que o Instituto o continua ou o executou.
+- **Ato legislativo** entra só com número, data e fonte. O site não diz que o IBM
+  apresentou minuta, articulou ou é autor. Isso substitui o texto anterior sobre a
+  minuta levada às câmaras.
+- **Janeiro Roxo 2027** é destaque sazonal. Retirar a faixa `.sazonal` ao fim da campanha.
+- Este site não vende o livro, não anuncia preço e não recebe pagamento.
+
 ### O enquadramento institucional é o ponto mais sensível do projeto
 
 **Nunca descreva o IBM como hospital, clínica, laboratório, prestador de serviço de
@@ -201,6 +237,42 @@ Enquanto um documento não estiver publicado, a página diz que ele **não está
 disponível** e encaminha ao e-mail. Não escreva que relatórios "ficam à disposição"
 antes de estarem. Não crie botão que leve a arquivo inexistente nem a página
 externa incompleta: quando o destino estiver em construção, diga isso no site.
+
+### O aplicativo DES-MANCHAR e a linha do dispositivo médico
+
+Conferido em 24/12/2026. A **RDC nº 657/2022 da Anvisa** dispõe sobre a
+regularização de software como dispositivo médico, e **triagem de sintomas** é um
+dos exemplos de software que se enquadram nessa categoria e exigem regularização.
+
+**Consequência para todo texto do projeto:** o aplicativo informa, orienta e
+encaminha. **Não pontua, não classifica, não conclui, não analisa foto, não diz
+probabilidade e não guarda resposta de saúde do usuário.** Se houver sequência de
+perguntas, a tela final é a mesma para todos: procurar a unidade de saúde.
+
+O teste prático, para qualquer assistente que escreva sobre o aplicativo: **a tela
+final não muda conforme as respostas.** Nenhum texto do site, de ofício ou de
+proposta pode sugerir que o aplicativo avalia, classifica ou indica risco. Orientar
+o olhar é educação; avaliar o achado é ato clínico da rede pública.
+
+**Prioridade no aplicativo: decidido em 25/12/2026, até parecer.** A arquitetura de
+01/10/2026 prevê orientar a **prioridade** e o **tipo de avaliação**, com um motor de
+triagem. O responsável decidiu que o site **não menciona prioridade, triagem nem
+classificação** até avaliar a questão com o advogado. A regra acima foi escrita por
+assistente, não por advogado, e pode mudar com o parecer. O art. 1º da RDC exclui,
+entre outros, software de bem-estar; em que lado o aplicativo cai é o que se pergunta.
+
+### Projeto, livro e aplicativo são coisas diferentes
+
+- **Projeto DES-MANCHAR:** a estratégia inteira, com cinco eixos. É proposta.
+- **O Mapa da Pele:** livro publicado, obra dos autores.
+- **Aplicativo DES-MANCHAR:** ferramenta em desenvolvimento, três percursos.
+- **Recursos complementares:** chatbot, exposição, atividades pedagógicas e
+  cartografia social. Em planejamento. O chatbot não é um quarto percurso.
+
+**Exposição:** o responsável informou em 25/12/2026 que a pauta é dele e que pode ser
+citada como planejada. Não anunciar data, local nem realização sem confirmação.
+
+"DES-MANCHAR" sozinho é o projeto. Para a ferramenta, escreva "aplicativo".
 
 ### Material educativo sobre hanseníase
 
@@ -478,8 +550,10 @@ Três consequências para o texto do site:
   do site pode apresentá-lo como associação constituída em 2026.
 - **Tempo de existência, e por que o arranjo faz sentido.** Além do CNPJ, as
   parcerias do MROSC exigem tempo mínimo de existência comprovado por cadastro
-  ativo no CNPJ: na esfera federal são três anos, nos estados costumam ser dois, e
-  cada município fixa o seu. O Mearim é de 2026. Mesmo com CNPJ amanhã, levaria
+  ativo no CNPJ (art. 33, V, "a", conferido em 24/12/2026): **um ano** para
+  parceria com município, **dois** com estado ou Distrito Federal, **três** com a
+  União. Cada ente pode reduzir o prazo por ato específico, se nenhuma organização
+  o atingir. (Corrigido: a versão anterior dizia que "cada município fixa o seu".) O Mearim é de 2026. Mesmo com CNPJ amanhã, levaria
   anos para cumprir esse requisito sozinho. O IBM, constituído em 07/08/2021, já
   tem o tempo. **É esse o motivo de fundo do arranjo**, e não só o CNPJ. Vale
   registrar porque é uma razão legítima e explicável a um parecerista.
@@ -520,6 +594,8 @@ Três consequências para o texto do site:
   situação atual na Casa. O arquivo chegou nomeado "PL 05.2026", mas o documento
   não traz número nem data, e nome de arquivo não é número de projeto. Por isso o
   site fala em "projeto de lei" sem número. Com o número e a data, citar.
+- **Lei de Arari, link.** A página de leis da Prefeitura respondeu em 25/12/2026 e está
+  no site: `arari.ma.gov.br/transparencia/atos-normativos-proprios/leis`.
 - **Autoria do projeto de São Luís.** O documento traz o nome do vereador autor.
   O site **não o nomeia**, pela mesma razão das demais menções a parlamentares.
   A autoria é pública e consta do próprio projeto.
@@ -530,6 +606,10 @@ Três consequências para o texto do site:
   Antes de publicar, é preciso, por município: número do projeto, data da aprovação
   na câmara e situação. "Aprovado, aguardando sanção" é afirmação forte e checável;
   publicá-la errada custa caro.
+- **Número do projeto de São Luís — encontrado em 25/12/2026.** É o **Projeto de Lei
+  nº 153/2026**, com a mesma ementa do texto recebido, no portal da Câmara. A imprensa
+  noticiou aprovação em plenário em 14/12/2026. Turno, sanção e publicação não foram
+  confirmados em fonte oficial. Vira "lei" no site só com número e publicação.
 - **Nomes de vereadores no site.** O responsável informou que colaborou na lei de
   Arari junto com uma vereadora da época. O site **não nomeia** nenhum parlamentar.
   O Instituto leva o nome de um ex-vereador, e nomear políticos aproxima o texto de
